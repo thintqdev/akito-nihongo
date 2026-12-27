@@ -6,6 +6,8 @@ import "./globals.css";
 import { AutoSync } from "@/components/auto-sync";
 
 export const metadata: Metadata = {
+  applicationName: "Akito Nihongo",
+  appleWebApp: { capable: true, title: "Akito", statusBarStyle: "default" },
   title: { default: "Akito Nihongo: học tiếng Nhật N3, N2, N1", template: "%s | Akito Nihongo" },
   description: "Học tiếng Nhật trung cao cấp theo lộ trình từng cấp N3, N2, N1 cùng Neko-chan, cô mèo tam thể làm trưởng ga.",
 };
