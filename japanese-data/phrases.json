@@ -1,0 +1,8 @@
+[
+{"id": "business_mail", "nameVi": "Email công việc", "level": 2, "phraseIds": ["s0527", "s0528", "s0529", "s0530", "s0531", "s0532", "s0533", "s0534", "s0535"]},
+{"id": "business_phone", "nameVi": "Điện thoại công việc", "level": 2, "phraseIds": ["s0536", "s0537", "s0538", "s0539", "s0540", "s0541", "s0542", "s0543"]},
+{"id": "interview", "nameVi": "Phỏng vấn xin việc", "level": 2, "phraseIds": ["s0544", "s0545", "s0546", "s0547", "s0548", "s0549", "s0550", "s0551"]},
+{"id": "meeting", "nameVi": "Họp & thảo luận", "level": 1, "phraseIds": ["s0552", "s0553", "s0554", "s0555", "s0556", "s0557", "s0558", "s0559"]},
+{"id": "daily", "nameVi": "Đời sống hằng ngày", "level": 3, "phraseIds": ["s0560", "s0561", "s0562", "s0563", "s0564", "s0565", "s0566", "s0567", "s0568", "s0569"]},
+{"id": "services", "nameVi": "Thủ tục & dịch vụ", "level": 3, "phraseIds": ["s0570", "s0571", "s0572", "s0573", "s0574", "s0575", "s0576", "s0577"]}
+]

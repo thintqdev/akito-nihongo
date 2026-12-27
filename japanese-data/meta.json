@@ -1,0 +1,57 @@
+{
+  "name": "Japanese Learning Dataset N3-N1",
+  "version": "1.0.0",
+  "sourceLanguage": "vi",
+  "targetLanguage": "ja",
+  "counts": {
+    "vocabulary": {
+      "total": 4809,
+      "N3": 1902,
+      "N2": 1005,
+      "N1": 1902
+    },
+    "vocabularyExtended": {
+      "total": 3450,
+      "N3": 878,
+      "N2": 986,
+      "N1": 1586
+    },
+    "kanji": {
+      "total": 1966,
+      "N3": 367,
+      "N2": 367,
+      "N1": 1232
+    },
+    "grammar": {
+      "total": 263,
+      "N3": 75,
+      "N2": 96,
+      "N1": 92
+    },
+    "sentences": {
+      "total": 625,
+      "N3": 186,
+      "N2": 235,
+      "N1": 204
+    },
+    "quizzes": {
+      "total": 15857,
+      "N3": 5752,
+      "N2": 3395,
+      "N1": 6710
+    },
+    "lessons": {
+      "total": 318,
+      "N3": 120,
+      "N2": 77,
+      "N1": 121
+    },
+    "topics": 44,
+    "conjugations": 1562,
+    "phrases": 51,
+    "dialogues": 8,
+    "keigo": 24,
+    "verbPairs": 97,
+    "idiomsProverbs": 95
+  }
+}

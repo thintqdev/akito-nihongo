@@ -1,0 +1,14 @@
+{
+  "vocabulary.json": {
+    "v2542": { "reading": "ふてい", "furigana": [{ "text": "不定", "furigana": "ふてい" }] },
+    "v2924": { "reading": "まぎゃく", "furigana": [{ "text": "真逆", "furigana": "まぎゃく" }] }
+  },
+  "quizzes/n2.json": {
+    "q06991": { "explanationVi": "不定（ふてい）= bất định" },
+    "q06992": { "explanationVi": "不定（ふてい）= bất định" },
+    "q06993": { "options": ["ふてい", "ふでい", "ふうてい", "ぶてい"], "explanationVi": "不定（ふてい）= bất định" },
+    "q08081": { "explanationVi": "真逆（まぎゃく）= hoàn toàn trái ngược" },
+    "q08082": { "explanationVi": "真逆（まぎゃく）= hoàn toàn trái ngược" },
+    "q08083": { "options": ["まぎゃく", "まきゃく", "しんぎゃく", "まさぎゃく"], "explanationVi": "真逆（まぎゃく）= hoàn toàn trái ngược" }
+  }
+}
