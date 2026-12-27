@@ -25,7 +25,7 @@ npm run lint
 ## Đưa lên Vercel và bật đồng bộ
 
 1. Tạo project trên Vercel từ thư mục này (không cần chỉnh lệnh build).
-2. Trong project, mở **Storage**, tạo **Upstash for Redis** và nối vào project. Vercel tự thêm `KV_REST_API_URL` và `KV_REST_API_TOKEN`.
+2. Trong project, mở **Storage**, tạo **Upstash for Redis** và nối vào project, điền **Custom Prefix** là `AKITO`. Kiểm tra trong **Settings → Environment Variables** có đủ `AKITO_KV_REST_API_URL` và `AKITO_KV_REST_API_TOKEN` (thiếu thì tự thêm). App không đọc `KV_*` không có tiền tố.
 3. Deploy lại để app nhận biến môi trường mới.
 
 Muốn chạy với kho thật ở máy: `vercel env pull .env.local`. Không có biến này thì `npm run dev` lưu tạm trong bộ nhớ, tắt server là mất.

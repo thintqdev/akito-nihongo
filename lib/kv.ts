@@ -1,8 +1,9 @@
 /** Kho của phần đồng bộ: Upstash Redis qua REST, không cần thư viện. Chỉ chạy ở server. */
 type Arg = string | number;
 
-const url = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
-const token = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
+// Có tiền tố AKITO_ và cố ý không đọc KV_* trần, để không ghi nhầm vào kho của việc khác.
+const url = process.env.AKITO_KV_REST_API_URL;
+const token = process.env.AKITO_KV_REST_API_TOKEN;
 /** Chưa nối kho thì lúc phát triển dùng tạm bộ nhớ, tắt server là mất. */
 const memory = ((globalThis as { akitoKv?: Map<string, string> }).akitoKv ??= new Map<string, string>());
 export const kvReady = !!(url && token) || process.env.NODE_ENV !== "production";
