@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
     id: "/",
     name: "Akito Nihongo",
     short_name: "Akito",
-    description: "Học tiếng Nhật N3, N2, N1 cùng Neko-chan, cô mèo trưởng ga.",
+    description: "Học tiếng Nhật từ bảng chữ cái đến N1 cùng Neko-chan, cô mèo trưởng ga.",
     lang: "vi",
     start_url: "/",
     display: "standalone",

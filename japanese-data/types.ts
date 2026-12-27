@@ -1,4 +1,4 @@
-export type Level = 1 | 2 | 3;
+export type Level = 1 | 2 | 3 | 4 | 5;
 export interface RubySegment { text: string; furigana?: string; }
 export interface Vocabulary { id: string; word: string; reading: string; furigana: RubySegment[]; meaningVi: string; level: Level; levelSource: "list" | "estimated" | "review"; partOfSpeech: "noun" | "verb" | "adj-i" | "adj-na" | "adverb" | "conjunction" | "expression" | "adnominal" | "pronoun"; transitivity: "transitive" | "intransitive" | "both" | null; isSuruVerb: boolean; isNaAdjective: boolean; topicId: string; hanViet: string | null; exampleIds: string[]; }
 export interface ExtendedVocabulary { id: string; word: string; reading: string; meaningVi: string | null; meaningEn: string; level: Level; hanViet: string | null; }

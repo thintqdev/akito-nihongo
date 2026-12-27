@@ -1,0 +1,28 @@
+# はじめまして|Lần đầu gặp mặt
+A|はじめまして。田中[たなか]です。|Rất vui được gặp bạn. Tôi là Tanaka.
+B|はじめまして。リンです。ベトナムから 来[き]ました。|Rất vui được gặp anh. Tôi là Linh. Tôi đến từ Việt Nam.
+A|リンさんは 学生[がくせい]ですか。|Bạn Linh là học sinh à?
+B|はい、日本語[にほんご]の 学生[がくせい]です。田中[たなか]さんは？|Vâng, tôi là học viên tiếng Nhật. Còn anh Tanaka?
+A|私[わたし]は 会社員[かいしゃいん]です。どうぞ よろしく。|Tôi là nhân viên công ty. Rất mong được giúp đỡ.
+B|こちらこそ、よろしく お 願[ねが]いします。|Tôi cũng vậy, rất mong được giúp đỡ.
+# 八百屋[やおや]で|Ở cửa hàng rau quả
+A|いらっしゃいませ。|Kính chào quý khách.
+B|すみません、この りんごは いくらですか。|Xin lỗi, táo này bao nhiêu tiền?
+A|一[ひと]つ 百円[ひゃくえん]です。|Một trăm yên một quả.
+B|じゃあ、三[みっ]つ ください。|Vậy cho tôi ba quả.
+A|はい、三百円[さんびゃくえん]です。|Vâng, ba trăm yên ạ.
+B|これで お 願[ねが]いします。|Tôi gửi tiền đây.
+# 道[みち]を 聞[き]く|Hỏi đường
+A|すみません、駅[えき]は どこですか。|Xin lỗi, nhà ga ở đâu ạ?
+B|この 道[みち]を まっすぐ 行[い]って ください。|Bạn hãy đi thẳng con đường này.
+A|近[ちか]いですか。|Có gần không ạ?
+B|はい、歩[ある]いて 五分[ごふん]です。銀行[ぎんこう]の 隣[となり]です。|Vâng, đi bộ năm phút. Ở cạnh ngân hàng.
+A|分[わ]かりました。ありがとう ございます。|Tôi hiểu rồi. Xin cảm ơn.
+B|いいえ、どういたしまして。|Không có gì đâu.
+# 映画[えいが]に 行[い]きませんか|Rủ đi xem phim
+A|リンさん、土曜日[どようび]は 暇[ひま]ですか。|Linh ơi, thứ bảy bạn rảnh không?
+B|はい、暇[ひま]です。どうしてですか。|Vâng, tôi rảnh. Sao vậy?
+A|一緒[いっしょ]に 映画[えいが]を 見[み]ませんか。|Cùng đi xem phim không?
+B|いいですね。何時[なんじ]に 会[あ]いますか。|Hay đấy. Mấy giờ gặp nhau?
+A|二時[にじ]に 駅[えき]の 前[まえ]で 会[あ]いましょう。|Gặp nhau trước ga lúc hai giờ nhé.
+B|分[わ]かりました。楽[たの]しみです。|Tôi hiểu rồi. Tôi rất mong đến lúc đó.

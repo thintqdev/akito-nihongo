@@ -3,7 +3,7 @@ import type { LevelSlug } from "./types";
 
 type Part = Record<string, [number, number]>;
 /** `t`: lúc hoàn thành (ms), để khi gộp hai máy biết bản nào mới hơn. */
-export type Done = { at: string; acc: number; t?: number };
+export type Done = { at: string; acc: number; t?: number; /** Bỏ qua vì đã biết, không phải học xong. */ skip?: true };
 export type Progress = {
   v: 1;
   level: LevelSlug | null;
@@ -20,7 +20,7 @@ export type Progress = {
 };
 export const EMPTY: Progress = { v: 1, level: null, goal: 30, furigana: true, done: {}, part: {}, srs: {}, days: {} };
 
-const LEVELS = ["n3", "n2", "n1"];
+const LEVELS = ["n5", "n4", "n3", "n2", "n1"];
 const num = (x: unknown): x is number => typeof x === "number" && Number.isFinite(x);
 const day = (x: unknown) => typeof x === "string" && /^\d{4}-\d\d-\d\d$/.test(x);
 const isObj = (o: unknown): o is Record<string, unknown> => !!o && typeof o === "object" && !Array.isArray(o);

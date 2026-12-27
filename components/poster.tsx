@@ -9,6 +9,27 @@ const Bullet = ({ y, c }: { y: number; c: string }) => (
 );
 
 const SCENES: Record<LevelSlug, { sky: [string, string]; art: ReactNode }> = {
+  // Sáng sớm ở Tokyo: nhà cao tầng, tháp, tàu vòng Yamanote
+  n5: { sky: ["#ffc2b4", "#fff3d6"], art: <>
+    <circle cx="252" cy="92" r="42" fill="#ee5a3f" />
+    <path d="M40 76h70a9 9 0 0 0 0-18h-12a15 15 0 0 0-28-4a11 11 0 0 0-17 4H40a9 9 0 0 0 0 18zM296 50h48a7 7 0 0 0 0-14h-9a11 11 0 0 0-21 0h-18a7 7 0 0 0 0 14z" fill="#fff" />
+    <path d="M0 230v-62h34v-26h40v40h26v-58h44v70h30v-34h34v50h46v-74h38v50h26v-30h42v74z" fill="#aab8df" />
+    <g fill="#6f83bd"><path d="M0 240v-44h28v-34h36v46h22v-28h40v60zM214 240v-78h36v24h30v-42h38v52h42v44z" /></g><g fill="#fff3c4">{[[34, 172], [48, 172], [34, 188], [48, 188], [94, 190], [108, 190], [94, 206], [222, 172], [236, 172], [222, 188], [236, 204], [288, 154], [302, 154], [288, 170], [302, 186], [330, 206], [344, 206]].map(([x, y]) => <path key={`${x}${y}`} d={`M${x} ${y}h8v8h-8z`} />)}</g>
+    <g stroke="#e2412c" strokeWidth="5" fill="none" strokeLinejoin="round"><path d="M142 236q26-60 28-142q2 82 28 142M170 94V66M160 158h20M154 186h32M147 212h46" /></g><path d="M156 142h28v8h-28zM163 112h14v6h-14z" fill="#e2412c" />
+    <path d="M0 232q90-16 190-6t170-4v58H0z" fill="#8dbb57" /><Leafy x={36} y={238} s={0.8} a="#fbc3d2" b="#f28fae" /><Leafy x={326} y={236} s={0.9} a="#fbc3d2" b="#f28fae" />
+    <g className="poster-train"><g transform="translate(0 238)"><path d="M0 0h196q8 0 9 8l1 18q0 4-4 4H0z" fill="#e9edf3" /><path d="M0 0h196q6 0 8 4H0zM0 22h205l1 5H0z" fill="#93c01f" /><g fill="#35507f">{[8, 36, 64, 92, 120, 148].map((x) => <path key={x} d={`M${x} 7h18v11h-18z`} />)}<path d="M176 7h26l1 12h-27z" /></g></g></g><path d="M0 268h360v12H0z" fill="#33405f" />
+  </> },
+  // Đông ở Hokuriku: dãy Tateyama phủ tuyết, vườn Kenrokuen với thông buộc dây 雪吊り và đèn đá Kotoji
+  n4: { sky: ["#7fa9e0", "#ffe3c7"], art: <>
+    <circle cx="292" cy="70" r="34" fill="#ee5a3f" /><path d="M150 58h76a9 9 0 0 0 0-18h-14a15 15 0 0 0-28-4a11 11 0 0 0-17 4h-17a9 9 0 0 0 0 18z" fill="#fff" opacity=".9" />
+    <path d="M-20 200L52 108l30 26l52-62l44 50l34-28l48 44l38-26l102 88z" fill="#6f8cc2" /><path d="M52 108l-28 36l18-5l12 11l14-13l14-3zM134 72l-38 46l22-6l16 15l18-15l26 10zM212 94l-26 22l18 0l12 11l14-9l14 6zM298 112l-24 17l20 1l12 9l16-7z" fill="#fff" />
+    <path d="M0 196q90-22 190-8t170-6v98H0z" fill="#e6eef7" /><path d="M150 214q70-14 210-6v40H120q0-22 30-34z" fill="#5f97bd" /><path d="M210 224h40M280 218h46M250 234h54" stroke="#d9effa" strokeWidth="2.500" strokeLinecap="round" />
+    <g stroke="#c08a3e" strokeWidth="1.500" fill="none"><path d="M88 92L30 212M88 92L48 218M88 92L68 222M88 92v130M88 92l20 130M88 92l40 126M88 92l58 120" /></g><path d="M85 88h6v146h-6z" fill="#5b3b35" /><path d="M85 88h6l-3-10z" fill="#c08a3e" />
+    <g fill="#2f7a5a"><ellipse cx="88" cy="164" rx="26" ry="9" /><ellipse cx="88" cy="186" rx="42" ry="10" /><ellipse cx="88" cy="210" rx="56" ry="12" /></g><g fill="#fff"><path d="M64 161q24-15 48 0q-24-6-48 0zM48 182q40-17 80 0q-40-7-80 0zM34 205q54-20 108 0q-54-8-108 0z" /></g>
+    <g transform="translate(232 232)" fill="#59607a"><path d="M-22-46q18-3 22-16q4 13 22 16zM-15-46h30v16h-30zM-21-30h42l-5 7h-32zM-13-23h7q-5 18-12 36h-7q8-18 12-36zM7-23h7q12 10 13 26h-7q-2-16-13-26z" /><path d="M-7-43h14v10H-7z" fill="#ffcf6e" /><path d="M-23-46Q0-57 23-46Q18-58 0-63Q-18-58-23-46z" fill="#fff" /></g>
+    <path d="M0 238q100-14 200-4t160-4v50H0z" fill="#f4f8fc" /><Bullet y={240} c="#9a4a0c" /><path d="M0 268h360v12H0z" fill="#33405f" />
+    <g fill="#fff">{[[20, 40], [120, 24], [246, 26], [330, 120], [180, 150], [340, 34], [24, 150], [262, 110], [204, 66], [312, 176], [150, 112]].map(([x, y]) => <circle key={`${x}${y}`} cx={x} cy={y} r="2.600" />)}</g>
+  </> },
   // Xuân trên tuyến Tokaido: Phú Sĩ, hoa anh đào, đồi chè
   n3: { sky: ["#8fd0ee", "#fff0d2"], art: <>
     <circle cx="282" cy="78" r="44" fill="#ee4f3a" />

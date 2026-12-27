@@ -10,7 +10,8 @@ import { NekoHead } from "./mascot";
 import { Quiz, type QuizResult } from "./quiz";
 import { Hanamaru, RailBar } from "./ride";
 
-const KINDS: { id: QuizKind; label: string; ja: string }[] = [
+const KINDS: { id: QuizKind; label: string; ja: string; only?: LevelSlug }[] = [
+  { id: "kana", label: "Chữ cái", ja: "あ", only: "n5" },
   { id: "vocab", label: "Từ vựng", ja: "語" }, { id: "reading", label: "Cách đọc", ja: "読" }, { id: "kanji", label: "Kanji", ja: "字" }, { id: "grammar", label: "Ngữ pháp", ja: "文" },
 ];
 
@@ -19,7 +20,9 @@ export function Practice() {
   const ready = useReady();
   const [chosen, setChosen] = useState<LevelSlug | null>(null);
   const level = chosen ?? p.level ?? "n3";
-  const [kinds, setKinds] = useState<QuizKind[]>(KINDS.map((k) => k.id));
+  const [picked, setKinds] = useState<QuizKind[]>(KINDS.map((k) => k.id));
+  const shown = KINDS.filter((k) => !k.only || k.only === level);
+  const kinds = picked.filter((k) => shown.some((x) => x.id === k));
   const [size, setSize] = useState(20);
   const [state, setState] = useState<"idle" | "loading" | "error">("idle");
   const [run, setRun] = useState<{ qs: Question[]; kind: Record<string, QuizKind>; key: number } | null>(null);
@@ -34,7 +37,7 @@ export function Practice() {
       const sets = pools.map((pool, i) => shuffle(pool).slice(0, Math.floor(size / pools.length) + (i < size % pools.length ? 1 : 0)));
       setResult(null);
       setProg(0);
-      setRun({ qs: sets.flat(), kind: Object.fromEntries(sets.flatMap((xs, i) => xs.map((q) => [q.id, kinds[i]]))), key: Date.now() });
+      setRun({ qs: sets.flat(), kind: Object.fromEntries(sets.flatMap((xs, i) => xs.map((q) => [q.id, kinds[i]]))), key: (run?.key ?? 0) + 1 });
       setState("idle");
       window.scrollTo(0, 0);
     } catch {
@@ -103,7 +106,7 @@ export function Practice() {
       </div>
     );
   }
-  const toggle = (k: QuizKind) => setKinds(kinds.includes(k) ? kinds.filter((x) => x !== k) : [...kinds, k]);
+  const toggle = (k: QuizKind) => setKinds(picked.includes(k) ? picked.filter((x) => x !== k) : [...picked, k]);
   const now = ready ? new Date() : null;
   return (
     <div data-line={level} className="relative">
@@ -112,8 +115,8 @@ export function Practice() {
       <section className="blackboard">
         <div className="grid gap-6 lg:max-w-[38rem]">
           <div><h1 className="text-4xl"><span lang="ja" className="mr-3 text-[#ffe08a]">小テスト</span>Luyện đề</h1><p className="mt-1">Câu hỏi ngẫu nhiên từ toàn bộ cấp độ, kể cả phần bạn chưa học.</p></div>
-          <fieldset><legend>Cấp độ</legend><div className="grid grid-cols-3 gap-3 sm:max-w-sm">{LINES.map((l) => <button key={l.slug} type="button" className="chalk text-2xl" aria-pressed={level === l.slug} onClick={() => setChosen(l.slug)}>{l.name}</button>)}</div></fieldset>
-          <fieldset><legend>Dạng câu hỏi <span className="text-base font-bold text-[#f4f1e6]">(chọn được nhiều dạng)</span></legend><div className="grid grid-cols-2 gap-3 sm:grid-cols-4">{KINDS.map((k) => <button key={k.id} type="button" className="chalk" aria-pressed={kinds.includes(k.id)} onClick={() => toggle(k.id)}><span lang="ja" aria-hidden="true" className="block font-kana text-4xl leading-tight">{k.ja}</span>{k.label}</button>)}</div></fieldset>
+          <fieldset><legend>Cấp độ</legend><div className="grid grid-cols-5 gap-2 sm:max-w-md sm:gap-3">{LINES.map((l) => <button key={l.slug} type="button" className="chalk text-2xl max-sm:px-0 max-sm:text-xl max-[359px]:text-base" aria-pressed={level === l.slug} onClick={() => setChosen(l.slug)}>{l.name}</button>)}</div></fieldset>
+          <fieldset><legend>Dạng câu hỏi <span className="text-base font-bold text-[#f4f1e6]">(chọn được nhiều dạng)</span></legend><div className={`grid grid-cols-2 gap-3 ${shown.length > 4 ? "sm:grid-cols-5" : "sm:grid-cols-4"}`}>{shown.map((k) => <button key={k.id} type="button" className="chalk" aria-pressed={kinds.includes(k.id)} onClick={() => toggle(k.id)}><span lang="ja" aria-hidden="true" className="block font-kana text-4xl leading-tight">{k.ja}</span>{k.label}</button>)}</div></fieldset>
           <fieldset><legend>Số câu</legend><div className="grid grid-cols-3 gap-3 sm:max-w-sm">{[10, 20, 40].map((n) => <button key={n} type="button" className="chalk text-2xl" aria-pressed={size === n} onClick={() => setSize(n)}>{n}</button>)}</div></fieldset>
           <div className="max-sm:sticky max-sm:bottom-20 max-sm:z-10"><button type="button" className="btn min-h-14 px-8 text-lg max-sm:w-full" disabled={!kinds.length || state === "loading"} onClick={start}>{state === "loading" ? "Đang lấy đề" : "Bắt đầu làm bài"}<ArrowRight className="size-5" /></button>
             {!kinds.length && <p className="mt-2 text-[#ffe08a]">Chọn ít nhất một dạng câu hỏi.</p>}

@@ -34,13 +34,13 @@ export function Footer() {
             <Neko mood="sleep" className="w-24 shrink-0 sm:w-28" />
             <p><b className="block text-xl font-extrabold text-[#fffaf0]"><span lang="ja" className="md:max-lg:block">またね！</span> Hẹn gặp lại</b>Mỗi ngày một ga nhỏ, rồi cũng tới nơi.</p>
           </div>
-          <nav aria-label="Các tuyến"><h2>Các tuyến</h2><ul className="grid gap-1">{LINES.map((l) => <li key={l.slug}><Link href={`/${l.slug}`} className="foot-link"><span className="foot-line" style={{ background: { n3: "#4fae78", n2: "#5b9be6", n1: "#e0779c" }[l.slug] }}>{l.name}</span>{l.route}</Link></li>)}</ul></nav>
+          <nav aria-label="Các tuyến"><h2>Các tuyến</h2><ul className="grid gap-1">{LINES.map((l) => <li key={l.slug}><Link href={`/${l.slug}`} className="foot-link"><span className="foot-line" style={{ background: { n5: "#93b83a", n4: "#e39148", n3: "#4fae78", n2: "#5b9be6", n1: "#e0779c" }[l.slug] }}>{l.name}</span>{l.route}</Link></li>)}</ul></nav>
           <nav aria-label="Các trang khác" className="max-md:hidden"><h2>Các ga khác</h2><ul className="grid grid-cols-2 gap-x-4 gap-y-1">{PAGES.map(([href, label]) => <li key={href}><Link href={href} className="foot-link">{label}</Link></li>)}</ul></nav>
         </div>
         <div className="mx-auto max-w-5xl px-4 sm:px-6">
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 border-t-2 border-dashed border-[#ffffff33] py-5">
             <p className="flex items-center gap-3"><span lang="ja" aria-hidden="true" className="maker">作</span><span>Thiết kế và phát triển bởi <b className="block text-lg leading-tight font-extrabold text-[#ffd98a] sm:inline">{AUTHOR}</b></span></p>
-            <p className="text-sm">© {new Date().getFullYear()} {AUTHOR}. <Link href="/settings" className="underline underline-offset-4 hover:text-white">Nguồn dữ liệu</Link></p>
+            <p className="text-sm">© {new Date().getFullYear()} {AUTHOR}. <Link href="/licenses" className="underline underline-offset-4 hover:text-white">Giấy phép</Link></p>
           </div>
         </div>
       </div>

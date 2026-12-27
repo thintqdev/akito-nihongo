@@ -18,13 +18,17 @@ type Word = { ja: string; read: string; vi: string };
 /** Trời đổi giờ theo vị trí của bài trong ga: chiều tà, chạng vạng, đầu hôm, khuya. */
 const SKIES = [["#2b2459", "#8f3f6c", "#f08a5d"], ["#1d2354", "#5f4489", "#d9808f"], ["#0f1a40", "#2d4784", "#7f8fc4"], ["#0a1030", "#1f2d63", "#4d5c9e"]];
 const LANDS: Record<LevelSlug, { far: string; mid: string; near: string; leaf: string }> = {
+  n5: { far: "#45508c", mid: "#2c3a6e", near: "#18244a", leaf: "#f3a3bd" },
+  n4: { far: "#5a6ba3", mid: "#3a4a7c", near: "#1f2b52", leaf: "#dfe9f7" },
   n3: { far: "#4b4a85", mid: "#2f3a68", near: "#1b2547", leaf: "#f3a3bd" },
   n2: { far: "#3f5590", mid: "#27457a", near: "#14294f", leaf: "#7cc7a0" },
   n1: { far: "#5a4a7d", mid: "#4a3359", near: "#2b1f3f", leaf: "#f08a4b" },
 };
+const CITY = [[20, 60, 90], [90, 50, 140], [150, 70, 110], [320, 56, 150], [384, 74, 96], [466, 48, 128], [740, 60, 104], [810, 54, 160], [872, 66, 118], [1090, 70, 130]];
 const CHEER: Word[] = [..."おめでとう"].map((ja) => ({ ja, read: "おめでとう", vi: "chúc mừng" }));
 
 function wordOf(x: Item): Word | null {
+  if (x.t === "kana") return { ja: x.char, read: x.romaji, vi: x.ex ? `(${x.ex.word}: ${x.ex.vi})` : "" };
   if (x.t === "word") return { ja: x.word.replace("〜", ""), read: x.reading.replace("〜", ""), vi: x.vi };
   if (x.t === "kanji") return { ja: x.kanji, read: x.hv ?? x.on[0] ?? x.kun[0] ?? "", vi: x.vi ?? x.en[0] ?? "" };
   if (x.t === "idiom") return { ja: x.ja, read: x.hv ?? "", vi: x.vi };
@@ -34,7 +38,7 @@ function wordOf(x: Item): Word | null {
 }
 /** Chọn tối đa `n` chữ ngắn, rải đều cả bài, để treo lên đèn lồng. */
 function pickWords(lesson: LessonFull, n: number): Word[] {
-  const all = lesson.sectionList.flatMap((s) => s.items).map(wordOf).filter((x): x is Word => !!x && [...x.ja].length <= 4 && /[一-龯]/.test(x.ja));
+  const all = lesson.sectionList.flatMap((s) => s.items).map((x) => ({ x: wordOf(x), abc: x.t === "kana" })).filter(({ x, abc }) => x && [...x.ja].length <= 4 && (abc || /[一-龯]/.test(x.ja))).map(({ x }) => x!);
   if (all.length < 4) return CHEER;
   const k = Math.min(n, all.length);
   return Array.from({ length: k }, (_, i) => all[Math.floor((i * all.length) / k)]);
@@ -53,6 +57,16 @@ function Land({ level }: { level: LevelSlug }) {
       {level === "n2" ? (
         <g><rect y="322" width="1200" height="140" fill="#1b3c6e" /><g stroke="#ffcf8a" strokeWidth="3" strokeLinecap="round" opacity=".55"><path d="M170 346h70M190 360h34M930 350h90M950 366h40M560 340h60" /></g>
           <g fill="#e0503a"><path d="M130 236q75 14 150 0l4 13q-79 14-158 0z" /><path d="M142 266h126v9H142zM154 246h13v96h-13zM243 246h13v96h-13z" /></g></g>
+      ) : level === "n5" ? (
+        <g>{/* Phố nhà cao tầng lên đèn quanh tuyến Yamanote */}
+          <g fill="#241f48">{CITY.map(([x, w, h]) => <path key={x} d={`M${x} 340v${-h}h${w}v${h}z`} />)}<path d="M246 340l20-150h4V120h4v70h4l20 150z" /></g>
+          <g fill="#ffcf6e">{CITY.flatMap(([x, w, h], k) => Array.from({ length: Math.floor(h / 26) }, (_, i) => (i * 7 + k * 5) % 3 ? <path key={`${x}-${i}`} d={`M${x + 8 + ((i + k) % 2) * (w - 30)} ${350 - h + i * 24}h14v9h-14z`} /> : null))}</g></g>
+      ) : level === "n4" ? (
+        <g>{/* Đêm tuyết ở Kanazawa: núi Tateyama, thông buộc dây 雪吊り, đèn đá hai chân */}
+          <path d="M40 330L190 176l50 44l66-86l74 92l44-36l140 140z" fill="#33416f" /><path d="M190 176l-40 41l24-5l16 13l20-14l30 9zM306 134l-46 60l28-7l18 16l20-17l34 8zM424 190l-20 17l24 2l14 10l18-3z" fill="#eef3fb" />
+          <g stroke="#c9a25a" strokeWidth="2" opacity=".85" fill="none"><path d="M800 152L724 316M800 152l-50 172M800 152l-24 178M800 152v180M800 152l24 178M800 152l50 172M800 152l76 164" /></g><path d="M797 146h6v196h-6z" fill="#1a1330" />
+          <g fill="#20385a"><ellipse cx="800" cy="256" rx="38" ry="12" /><ellipse cx="800" cy="286" rx="58" ry="14" /><ellipse cx="800" cy="316" rx="74" ry="15" /></g><g fill="#eef3fb"><path d="M764 252q36-20 72 0q-36-7-72 0zM744 281q56-22 112 0q-56-9-112 0zM728 310q72-24 144 0q-72-10-144 0z" /></g>
+          <g fill="#241c40"><path d="M560 262q22-3 28-20q6 17 28 20zM568 262h40v22h-40zM560 284h56l-6 9h-44zM570 293h8q-6 26-14 52h-9q9-26 15-52zM598 293h8q14 16 16 40h-9q-3-24-15-40z" /></g><path d="M578 266h20v14h-20z" fill="#ffcf6e" /><path d="M558 262q30-14 60 0q-6-16-30-22q-24 6-30 22z" fill="#eef3fb" /></g>
       ) : level === "n3" ? (
         <g fill="#241c40"><path d="M210 150v-22M150 196q40-4 60-34q20 30 60 34zM142 238q46-4 60-32h16q14 28 60 32zM134 284q50-4 64-36h24q14 32 64 36z" stroke="#241c40" strokeWidth="5" /><path d="M168 284h84v50h-84z" /><g fill="#ffcf6e"><path d="M182 298h14v18h-14zM224 298h14v18h-14zM194 220h10v9h-10zM216 220h10v9h-10z" /></g></g>
       ) : (

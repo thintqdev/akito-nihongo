@@ -1,0 +1,8 @@
+[
+{"id":"n4p_phone","nameVi":"Nói chuyện điện thoại","level":4,"phraseIds":["n4s0820","n4s0821","n4s0822","n4s0823","n4s0824","n4s0825"]},
+{"id":"n4p_work","nameVi":"Ở chỗ làm","level":4,"phraseIds":["n4s0826","n4s0827","n4s0828","n4s0829","n4s0830","n4s0831"]},
+{"id":"n4p_request","nameVi":"Nhờ vả, xin phép","level":4,"phraseIds":["n4s0832","n4s0833","n4s0834","n4s0835","n4s0836","n4s0837"]},
+{"id":"n4p_hospital","nameVi":"Khi ốm đau","level":4,"phraseIds":["n4s0838","n4s0839","n4s0840","n4s0841","n4s0842","n4s0843"]},
+{"id":"n4p_service","nameVi":"Ở quán ăn, khách sạn","level":4,"phraseIds":["n4s0844","n4s0845","n4s0846","n4s0847","n4s0848","n4s0849"]},
+{"id":"n4p_feelings","nameVi":"Chúc mừng, chia sẻ","level":4,"phraseIds":["n4s0850","n4s0851","n4s0852","n4s0853","n4s0854","n4s0855"]}
+]

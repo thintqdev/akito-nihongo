@@ -1,20 +1,20 @@
 "use client";
 import { ArrowRight, X } from "lucide-react";
 import Link from "next/link";
-import { type CSSProperties, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { fetchData } from "@/lib/client";
 import { addDays, dayKey, daysBetween, type Grade, grade } from "@/lib/srs";
 import { LINES } from "@/lib/stations";
 import { countAnswer, dueIds, gradeCard, useProgress, useReady } from "@/lib/store";
 import type { DictFile, Item } from "@/lib/types";
-import { front, ItemCard } from "./item-card";
+import { FlashCard, Ring } from "./flash-card";
 import { Bonsai, Kotatsu, Room } from "./kotatsu";
 import { skyOfHour } from "./platform";
 import { RailBar } from "./ride";
 
 const BATCH = 30;
 const WEEK = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
-const KIND: Record<Item["t"], string> = { word: "Từ vựng", kanji: "Kanji", grammar: "Ngữ pháp", idiom: "Thành ngữ", keigo: "Kính ngữ", pair: "Tự và tha động từ", phrase: "Mẫu câu" };
+const KIND: Record<Item["t"], string> = { kana: "Chữ cái", rule: "Quy tắc đọc", counter: "Cách đếm", word: "Từ vựng", kanji: "Kanji", grammar: "Ngữ pháp", idiom: "Thành ngữ", keigo: "Kính ngữ", pair: "Tự và tha động từ", phrase: "Mẫu câu" };
 type Sum = Record<Grade, number>;
 const ZERO: Sum = { again: 0, hard: 0, good: 0 };
 /** Ký hiệu chấm bài quen thuộc ở trường Nhật: ×, △, ◎. */
@@ -126,8 +126,6 @@ export function Review() {
   );
 }
 
-const Ring = () => <svg viewBox="0 0 28 44" className="flash-ring" fill="none" aria-hidden="true"><ellipse cx="14" cy="34" rx="6" ry="6" fill="var(--sunk)" stroke="var(--edge)" strokeWidth="2" /><path d="M14 36C2 34 2 4 14 3s12 24 4 30" stroke="#8b96ad" strokeWidth="4" strokeLinecap="round" /><path d="M7 12q2-6 6-7" stroke="#e8edf6" strokeWidth="2" strokeLinecap="round" /></svg>;
-
 function Session({ items, onDone, onQuit }: { items: Item[]; onDone: (r: Sum) => void; onQuit: () => void }) {
   const p = useProgress();
   const [queue, setQueue] = useState(items);
@@ -138,7 +136,6 @@ function Session({ items, onDone, onQuit }: { items: Item[]; onDone: (r: Sum) =>
   const reveal = useRef<HTMLButtonElement>(null);
   useEffect(() => { if (!open) reveal.current?.focus({ preventScroll: true }); }, [i, open]);
   const x = queue[i];
-  const f = front(x);
   const card = p.srs[x.id];
   const extra = again.has(x.id);
   const answer = (g: Grade) => {
@@ -168,27 +165,14 @@ function Session({ items, onDone, onQuit }: { items: Item[]; onDone: (r: Sum) =>
     return n === 1 ? "mai gặp lại" : `${n} ngày nữa`;
   };
   return (
-    <div data-line={card?.l} className="mx-auto grid max-w-2xl gap-5">
+    <div data-line={card?.l} className="in-review mx-auto grid max-w-2xl gap-4">
       <div aria-hidden="true" className="tatami fixed inset-0 -z-10" />
       <div className="flex items-center gap-3">
         <button type="button" onClick={onQuit} aria-label="Dừng lượt ôn" className="grid size-11 shrink-0 place-items-center rounded-full bg-card hover:text-line"><X /></button>
         <RailBar value={i} max={queue.length} label="Tiến độ lượt ôn" />
         <span className="rounded-full bg-card px-3 py-1 text-sm font-bold whitespace-nowrap">{i + 1}/{queue.length}</span>
       </div>
-      <div className="flash" data-left={Math.min(2, queue.length - 1 - i)}>
-        <Ring />
-        <div key={`${i}${open}`} className={`flash-card ${open ? "flip" : ""}`} style={{ "--dir": 1 } as CSSProperties}>
-          <p className="guil flex items-center justify-between border-b-2 border-dashed border-edge py-2.5 pr-5 pl-16 font-extrabold text-line"><span>{KIND[x.t]}</span><span>{extra ? "Luyện thêm" : card?.l.toUpperCase()}</span></p>
-          <div className="grid min-h-80 content-center p-5 sm:px-8 sm:py-7">
-            {open ? <ItemCard item={x} /> : (
-              <div className="text-center">
-                <h1 className="text-lg text-muted">{f.ask}</h1>
-                <p lang={f.ja ? "ja" : undefined} className={`mt-3 grid min-h-48 place-items-center ${f.ja ? "font-kana" : "font-extrabold"} ${f.text.length > 9 ? "text-3xl leading-relaxed" : `word-sun ${x.t === "kanji" ? "text-8xl" : f.text.length > 5 ? "text-4xl sm:text-5xl" : "text-5xl sm:text-7xl"}`}`}>{f.text}</p>
-              </div>
-            )}
-          </div>
-        </div>
-      </div>
+      <FlashCard key={`${i}${open}`} item={x} seed={i} label={KIND[x.t]} note={extra ? "Luyện thêm" : card?.l.toUpperCase()} left={queue.length - 1 - i} ask={!open} flip={open} />
       <div className="sticky bottom-20 z-10 md:bottom-4">
         {open ? (
           <div className="grid grid-cols-3 gap-2 sm:gap-3">

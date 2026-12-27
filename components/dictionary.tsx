@@ -11,8 +11,9 @@ import { Empty } from "./ui";
 
 type Row = { id: string; ja: string; sub: string; vi: string; key: string; item?: Item };
 const TABS = [
+  { id: "kana", label: "Chữ cái", ja: "仮名", color: "#587509", h: 0.9 },
   { id: "words", label: "Từ vựng", ja: "語彙", color: "#2b784c", h: 1 }, { id: "kanji", label: "Kanji", ja: "漢字", color: "#b93020", h: 0.9 }, { id: "grammar", label: "Ngữ pháp", ja: "文法", color: "#1d5fae", h: 0.96 },
-  { id: "idioms", label: "Thành ngữ", ja: "熟語", color: "#6d4a9c", h: 0.84 }, { id: "keigo", label: "Kính ngữ", ja: "敬語", color: "#a52f5b", h: 0.94 }, { id: "pairs", label: "Cặp tự/tha", ja: "自他", color: "#b06a14", h: 0.86 }, { id: "extra", label: "Từ mở rộng", ja: "増補", color: "#3c5566", h: 0.98 },
+  { id: "counters", label: "Cách đếm", ja: "数詞", color: "#8a5a2b", h: 0.88 }, { id: "idioms", label: "Thành ngữ", ja: "熟語", color: "#6d4a9c", h: 0.84 }, { id: "keigo", label: "Kính ngữ", ja: "敬語", color: "#a52f5b", h: 0.94 }, { id: "pairs", label: "Cặp tự/tha", ja: "自他", color: "#b06a14", h: 0.86 }, { id: "extra", label: "Từ mở rộng", ja: "増補", color: "#3c5566", h: 0.98 },
 ] as const;
 type Tab = (typeof TABS)[number]["id"];
 const PAGE = 60;
@@ -25,6 +26,9 @@ export const norm = (s: string) =>
 function toRow(x: Item): Row {
   const r = (ja: string, sub: string, vi: string, extra = ""): Row => ({ id: x.id, ja, sub, vi, item: x, key: norm(`${ja} ${sub} ${vi} ${extra}`) });
   switch (x.t) {
+    case "kana": return r(x.char, x.romaji, x.ex?.vi ?? "", `${x.pair} ${x.ex?.word ?? ""}`);
+    case "rule": return r(x.mark, "", x.title);
+    case "counter": return r(`〜${x.suffix}`, x.name, x.usage, x.rows.map((y) => `${y.w} ${y.r}`).join(" "));
     case "word": return r(x.word, x.reading === x.word ? "" : x.reading, x.vi, x.hv ?? "");
     case "kanji": return r(x.kanji, x.hv?.toUpperCase() ?? "", x.vi ?? x.en.join(", "), [...x.on, ...x.kun].join(" ").replace(/\./g, ""));
     case "grammar": return r(x.pattern, "", x.vi);
@@ -44,14 +48,17 @@ export function Dictionary() {
   const [limit, setLimit] = useState(PAGE);
   const [open, setOpen] = useState<Item | null>(null);
   // Cặp động từ, kính ngữ, thành ngữ mỗi loại chỉ có ở một cấp nên bỏ qua bộ lọc cấp.
-  const fixed: Partial<Record<Tab, LevelSlug>> = { pairs: "n3", keigo: "n2", idioms: "n1" };
-  const from = fixed[tab] ?? level;
+  const fixed: Partial<Record<Tab, LevelSlug>> = { kana: "n5", pairs: "n3", keigo: "n2", idioms: "n1" };
+  // Bảng đếm chỉ có ở N5 và N4, từ mở rộng chỉ có ở N3–N1.
+  const has = (l: LevelSlug) => (fixed[tab] ? l === fixed[tab] : tab === "counters" ? l === "n5" || l === "n4" : tab !== "extra" || (l !== "n5" && l !== "n4"));
+  const from = has(level) ? level : LINES.find((l) => has(l.slug))!.slug;
   const { data, error, retry } = useData<DictFile | ExtraWord[]>(`${from}/${tab === "extra" ? "extra" : "dict"}`);
   const rows = useMemo<Row[] | null>(() => {
     if (!data) return null;
     if (Array.isArray(data)) return data.map((x) => ({ id: x.id, ja: x.word, sub: x.reading === x.word ? "" : x.reading, vi: x.sameAs ? `${x.vi} (cách viết khác của ${x.sameAs})` : x.en, key: norm(`${x.word} ${x.reading} ${x.sameAs ?? ""} ${x.vi ?? ""} ${x.en}`) }));
     return tab === "extra" ? null : data[tab].map(toRow);
   }, [data, tab]);
+  const grid = tab === "kanji" || tab === "kana";
   const query = norm(useDeferredValue(q).trim());
   const found = useMemo(() => (rows && query ? rows.filter((r) => r.key.includes(query)) : rows), [rows, query]);
   const reset = () => setLimit(PAGE);
@@ -75,8 +82,8 @@ export function Dictionary() {
       {/* Ngăn hồ sơ: mỗi cấp một thẻ phân loại */}
       <section className="mt-6" aria-label="Kết quả">
         <div className="flex items-end gap-1.5 px-4" role="group" aria-label="Cấp độ">
-          {LINES.filter((l) => !fixed[tab] || l.slug === from).map((l) => <button key={l.slug} type="button" data-line={l.slug} className="divider" aria-pressed={from === l.slug} onClick={() => { if (!fixed[tab]) { setChosen(l.slug); reset(); } }}>{l.name}</button>)}
-          <p className="mb-2 ml-auto text-right text-sm whitespace-nowrap font-bold text-muted" role="status">{found ? `${found.length.toLocaleString("vi-VN")} mục` : error ? "" : "Đang tải dữ liệu"}</p>
+          {LINES.filter((l) => has(l.slug)).map((l) => <button key={l.slug} type="button" data-line={l.slug} className="divider" aria-pressed={from === l.slug} onClick={() => { if (!fixed[tab]) { setChosen(l.slug); reset(); } }}>{l.name}</button>)}
+          <p className="mb-2 ml-auto text-right text-sm max-[359px]:sr-only whitespace-nowrap font-bold text-muted" role="status">{found ? `${found.length.toLocaleString("vi-VN")} mục` : error ? "" : "Đang tải dữ liệu"}</p>
         </div>
         <div className="file">
           {fixed[tab] && found && <p className="mb-3 text-muted">{TABS.find((t) => t.id === tab)?.label} chỉ có ở cấp {from.toUpperCase()}.</p>}
@@ -85,12 +92,12 @@ export function Dictionary() {
           {found && !found.length && <Empty mood="think" title="Không tìm thấy mục nào"><p className="text-muted">Thử từ khóa ngắn hơn{fixed[tab] ? "" : ", hoặc đổi sang cấp khác"}.</p></Empty>}
           {!found && !error && <div className="min-h-96" />}
           {found && found.length > 0 && (
-            <ul className={`grid gap-3 ${tab === "kanji" ? "grid-cols-2 sm:grid-cols-3 lg:grid-cols-5" : "sm:grid-cols-2 lg:grid-cols-3"}`}>
+            <ul className={`grid gap-3 ${grid ? "grid-cols-2 sm:grid-cols-3 lg:grid-cols-5" : "sm:grid-cols-2 lg:grid-cols-3"}`}>
               {found.slice(0, limit).map((r) => {
-                const body = tab === "kanji"
-                  ? <><span lang="ja" className="genko">{r.ja}</span><b className="mt-2 block text-sm leading-tight font-extrabold text-line">{r.sub}</b><span className="line-clamp-2 leading-snug">{r.vi}</span></>
+                const body = grid
+                  ? <><span lang="ja" className={`genko ${r.ja.length > 1 ? "genko-two" : ""}`}>{r.ja}</span><b className="mt-2 block text-sm leading-tight font-extrabold text-line">{r.sub}</b><span className="line-clamp-2 leading-snug">{r.vi}</span></>
                   : <><span className="index-head"><span lang="ja" className="font-kana text-2xl leading-snug">{r.ja}</span>{r.sub && <span lang="ja" className="text-sm font-bold text-line">{r.sub}</span>}</span><span className="block pt-2 leading-snug">{r.vi}</span></>;
-                const cls = `index-card ${tab === "kanji" ? "text-center" : ""}`;
+                const cls = `index-card ${grid ? "text-center" : ""}`;
                 return <li key={r.id}>{r.item ? <button type="button" onClick={() => setOpen(r.item!)} className={cls}>{body}</button> : <div className={cls}>{body}</div>}</li>;
               })}
             </ul>

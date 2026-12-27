@@ -1,0 +1,378 @@
+# colors|Màu sắc|色
+色[いろ]|n|màu sắc|sắc|何[なん]の 色[いろ]が 好[す]きですか。|Bạn thích màu gì?
+赤[あか]|n|màu đỏ|xích|赤[あか]と 白[しろ]の 花[はな]を 買[か]いました。|Tôi đã mua hoa đỏ và trắng.
+赤[あか]い|ai|đỏ|xích|赤[あか]い りんごを 食[た]べます。|Tôi ăn quả táo đỏ.
+青[あお]|n|màu xanh da trời|thanh|信号[しんごう]は 青[あお]です。|Đèn giao thông đang xanh.
+青[あお]い|ai|xanh da trời|thanh|空[そら]が 青[あお]いです。|Bầu trời xanh.
+白[しろ]|n|màu trắng|bạch|白[しろ]が 一番[いちばん] 好[す]きです。|Tôi thích màu trắng nhất.
+白[しろ]い|ai|trắng|bạch|白[しろ]い 猫[ねこ]が います。|Có con mèo trắng.
+黒[くろ]|n|màu đen|hắc|靴[くつ]は 黒[くろ]が いいです。|Giày thì màu đen là đẹp.
+黒[くろ]い|ai|đen|hắc|黒[くろ]い 車[くるま]に 乗[の]りました。|Tôi đã đi chiếc xe đen.
+黄色[きいろ]|n|màu vàng|hoàng sắc|黄色[きいろ]の 傘[かさ]は 私[わたし]のです。|Chiếc ô màu vàng là của tôi.
+黄色[きいろ]い|ai|vàng|hoàng sắc|黄色[きいろ]い 花[はな]が 咲[さ]きました。|Hoa vàng đã nở.
+緑[みどり]|n|màu xanh lá|lục|公園[こうえん]は 緑[みどり]が 多[おお]いです。|Công viên có nhiều cây xanh.
+茶色[ちゃいろ]|n|màu nâu|trà sắc|茶色[ちゃいろ]の かばんを ください。|Cho tôi chiếc túi màu nâu.
+# places|Nơi chốn|町
+町[まち]|n|thị trấn, khu phố|đinh|この 町[まち]は 静[しず]かです。|Thị trấn này yên tĩnh.
+村[むら]|n|ngôi làng|thôn|小[ちい]さい 村[むら]に 住[す]んで いました。|Tôi từng sống ở ngôi làng nhỏ.
+国[くに]|n|đất nước, quê nhà|quốc|お 国[くに]は どこですか。|Bạn đến từ nước nào?
+外国[がいこく]|n|nước ngoài|ngoại quốc|外国[がいこく]へ 行[い]った ことが あります。|Tôi đã từng đi nước ngoài.
+日本[にほん]|n|Nhật Bản|nhật bản|日本[にほん]は 四[よっ]つの 大[おお]きい 島[しま]が あります。|Nhật Bản có bốn hòn đảo lớn.
+所[ところ]|n|nơi, chỗ|sở|ここは きれいな 所[ところ]です。|Đây là nơi rất đẹp.
+建物[たてもの]|n|tòa nhà|kiến vật|あの 高[たか]い 建物[たてもの]は 何[なん]ですか。|Tòa nhà cao kia là gì?
+店[みせ]|n|cửa hàng|điếm|この 店[みせ]は 安[やす]いです。|Cửa hàng này rẻ.
+〜屋[や]|ex|hàng, tiệm (bán gì)|ốc|花屋[はなや]で 花[はな]を 買[か]います。|Tôi mua hoa ở tiệm hoa.
+八百屋[やおや]|n|cửa hàng rau quả|bát bách ốc|八百屋[やおや]で 野菜[やさい]を 買[か]います。|Tôi mua rau ở cửa hàng rau.
+デパート|n|trung tâm thương mại||デパートで 帽子[ぼうし]を 買[か]いました。|Tôi mua mũ ở trung tâm thương mại.
+スーパー|n|siêu thị||スーパーは 九時[くじ]からです。|Siêu thị mở từ chín giờ.
+コンビニ|n|cửa hàng tiện lợi||コンビニで お 弁当[べんとう]を 買[か]います。|Tôi mua cơm hộp ở cửa hàng tiện lợi.
+銀行[ぎんこう]|n|ngân hàng|ngân hàng|銀行[ぎんこう]は 三時[さんじ]までです。|Ngân hàng mở đến ba giờ.
+郵便局[ゆうびんきょく]|n|bưu điện|bưu tiện cục|郵便局[ゆうびんきょく]で 切手[きって]を 買[か]います。|Tôi mua tem ở bưu điện.
+ポスト|n|hòm thư||手紙[てがみ]を ポストに 入[い]れました。|Tôi đã bỏ thư vào hòm thư.
+病院[びょういん]|n|bệnh viện|bệnh viện|病院[びょういん]へ 行[い]って ください。|Hãy đến bệnh viện.
+交番[こうばん]|n|đồn cảnh sát nhỏ|giao phiên|交番[こうばん]は 駅[えき]の 前[まえ]です。|Đồn cảnh sát ở trước ga.
+大使館[たいしかん]|n|đại sứ quán|đại sứ quán|ベトナム 大使館[たいしかん]は どこですか。|Đại sứ quán Việt Nam ở đâu?
+映画館[えいがかん]|n|rạp chiếu phim|ánh họa quán|映画館[えいがかん]は 新[あたら]しいです。|Rạp chiếu phim mới.
+公園[こうえん]|n|công viên|công viên|公園[こうえん]を 散歩[さんぽ]します。|Tôi đi dạo trong công viên.
+ホテル|n|khách sạn||駅[えき]の 近[ちか]くの ホテルに 泊[と]まります。|Tôi nghỉ ở khách sạn gần ga.
+プール|n|bể bơi||夏[なつ]は プールで 泳[およ]ぎます。|Mùa hè tôi bơi ở bể bơi.
+# transport|Đi lại|交通
+車[くるま]|n|xe ô tô|xa|車[くるま]で 会社[かいしゃ]へ 行[い]きます。|Tôi đi làm bằng ô tô.
+自動車[じどうしゃ]|n|ô tô|tự động xa|日本[にほん]の 自動車[じどうしゃ]は 有名[ゆうめい]です。|Ô tô Nhật nổi tiếng.
+自転車[じてんしゃ]|n|xe đạp|tự chuyển xa|自転車[じてんしゃ]に 乗[の]りますか。|Bạn có đi xe đạp không?
+電車[でんしゃ]|n|tàu điện|điện xa|電車[でんしゃ]は 速[はや]いです。|Tàu điện nhanh.
+地下鉄[ちかてつ]|n|tàu điện ngầm|địa hạ thiết|地下鉄[ちかてつ]で 行[い]きましょう。|Đi bằng tàu điện ngầm nhé.
+バス|n|xe buýt||バスが 来[き]ました。|Xe buýt đến rồi.
+タクシー|n|taxi||タクシーを 呼[よ]んで ください。|Hãy gọi taxi.
+飛行機[ひこうき]|n|máy bay|phi hành cơ|飛行機[ひこうき]で 日本[にほん]へ 行[い]きます。|Tôi đi Nhật bằng máy bay.
+駅[えき]|n|nhà ga|dịch|駅[えき]まで 歩[ある]きます。|Tôi đi bộ đến ga.
+道[みち]|n|con đường|đạo|この 道[みち]を まっすぐ 行[い]って ください。|Hãy đi thẳng con đường này.
+橋[はし]|n|cây cầu|kiều|橋[はし]を 渡[わた]ります。|Tôi đi qua cầu.
+角[かど]|n|góc đường|giác|次[つぎ]の 角[かど]を 右[みぎ]に 曲[ま]がって ください。|Hãy rẽ phải ở góc tiếp theo.
+交差点[こうさてん]|n|ngã tư, giao lộ|giao sai điểm|交差点[こうさてん]で 止[と]まって ください。|Hãy dừng ở ngã tư.
+入[い]り 口[ぐち]|n|lối vào|nhập khẩu|入[い]り 口[ぐち]は あちらです。|Lối vào ở đằng kia.
+出口[でぐち]|n|lối ra|xuất khẩu|出口[でぐち]は どこですか。|Lối ra ở đâu?
+旅行[りょこう]|n+|du lịch|lữ hành|家族[かぞく]と 旅行[りょこう]します。|Tôi đi du lịch với gia đình.
+# position|Vị trí, phương hướng|場所
+上[うえ]|n|trên|thượng|猫[ねこ]は 机[つくえ]の 上[うえ]に います。|Con mèo ở trên bàn.
+下[した]|n|dưới|hạ|ベッドの 下[した]に 靴[くつ]が あります。|Dưới giường có giày.
+中[なか]|n|bên trong|trung|かばんの 中[なか]に 本[ほん]が あります。|Trong cặp có sách.
+外[そと]|n|bên ngoài|ngoại|子供[こども]は 外[そと]で 遊[あそ]んで います。|Bọn trẻ đang chơi bên ngoài.
+前[まえ]|n|phía trước; trước khi|tiền|駅[えき]の 前[まえ]で 会[あ]いましょう。|Gặp nhau trước ga nhé.
+後[うし]ろ|n|phía sau|hậu|私[わたし]の 後[うし]ろに 誰[だれ]か います。|Có ai đó sau lưng tôi.
+後[あと]|n|sau, sau khi|hậu|食事[しょくじ]の 後[あと]で、薬[くすり]を 飲[の]みます。|Sau bữa ăn tôi uống thuốc.
+右[みぎ]|n|bên phải|hữu|右[みぎ]に 曲[ま]がります。|Rẽ phải.
+左[ひだり]|n|bên trái|tả|銀行[ぎんこう]の 左[ひだり]に 店[みせ]が あります。|Bên trái ngân hàng có cửa hàng.
+隣[となり]|n|bên cạnh, hàng xóm|lân|隣[となり]の 部屋[へや]は うるさいです。|Phòng bên cạnh ồn ào.
+横[よこ]|n|bên cạnh, chiều ngang|hoành|ドアの 横[よこ]に 椅子[いす]が あります。|Cạnh cửa có cái ghế.
+縦[たて]|n|chiều dọc|tung|名前[なまえ]を 縦[たて]に 書[か]きます。|Tôi viết tên theo chiều dọc.
+そば|n|bên cạnh, gần||いつも そばに います。|Tôi luôn ở bên bạn.
+近[ちか]く|n|gần, vùng lân cận|cận|近[ちか]くに コンビニが ありますか。|Gần đây có cửa hàng tiện lợi không?
+辺[へん]|n|vùng, khu vực|biên|この 辺[へん]は 静[しず]かです。|Khu này yên tĩnh.
+向[む]こう|n|phía bên kia|hướng|学校[がっこう]は 川[かわ]の 向[む]こうです。|Trường ở bên kia sông.
+先[さき]|n|phía trước; trước|tiên|お 先[さき]に 失礼[しつれい]します。|Tôi xin phép về trước.
+次[つぎ]|n|tiếp theo|thứ|次[つぎ]の 駅[えき]で 降[お]ります。|Tôi xuống ở ga tiếp theo.
+東[ひがし]|n|phía đông|đông|東[ひがし]の 空[そら]が 明[あか]るいです。|Bầu trời phía đông sáng.
+西[にし]|n|phía tây|tây|駅[えき]の 西[にし]に 公園[こうえん]が あります。|Phía tây ga có công viên.
+南[みなみ]|n|phía nam|nam|南[みなみ]の 島[しま]へ 行[い]きたいです。|Tôi muốn đến hòn đảo phía nam.
+北[きた]|n|phía bắc|bắc|北[きた]は 雪[ゆき]が 多[おお]いです。|Phía bắc nhiều tuyết.
+他[ほか]|n|khác, ngoài ra|tha|他[ほか]の 色[いろ]は ありますか。|Có màu khác không?
+あっち|pr|đằng kia (thân mật)||あっちへ 行[い]きましょう。|Đi đằng kia nào.
+# nature|Thiên nhiên, thời tiết|自然
+天気[てんき]|n|thời tiết|thiên khí|明日[あした]の 天気[てんき]は どうですか。|Thời tiết ngày mai thế nào?
+雨[あめ]|n|mưa|vũ|雨[あめ]が 降[ふ]って います。|Trời đang mưa.
+雪[ゆき]|n|tuyết|tuyết|雪[ゆき]は 白[しろ]くて きれいです。|Tuyết trắng và đẹp.
+風[かぜ]|n|gió|phong|今日[きょう]は 風[かぜ]が 強[つよ]いです。|Hôm nay gió mạnh.
+晴[は]れ|n|trời nắng, quang đãng|tình|明日[あした]は 晴[は]れです。|Ngày mai trời nắng.
+曇[くも]り|n|trời nhiều mây|đàm|今日[きょう]は 一日[いちにち] 曇[くも]りです。|Hôm nay cả ngày nhiều mây.
+空[そら]|n|bầu trời|không|鳥[とり]が 空[そら]を 飛[と]びます。|Chim bay trên bầu trời.
+山[やま]|n|núi|sơn|日曜日[にちようび]に 山[やま]に 登[のぼ]ります。|Chủ nhật tôi leo núi.
+川[かわ]|n|sông|xuyên|川[かわ]で 魚[さかな]を 見[み]ました。|Tôi thấy cá dưới sông.
+海[うみ]|n|biển|hải|海[うみ]で 泳[およ]ぎたいです。|Tôi muốn bơi ở biển.
+池[いけ]|n|ao, hồ|trì|公園[こうえん]に 池[いけ]が あります。|Trong công viên có hồ nước.
+木[き]|n|cây; gỗ|mộc|大[おお]きい 木[き]の 下[した]で 休[やす]みます。|Tôi nghỉ dưới gốc cây lớn.
+花[はな]|n|hoa|hoa|きれいな 花[はな]ですね。|Hoa đẹp quá nhỉ.
+春[はる]|n|mùa xuân|xuân|春[はる]に 桜[さくら]が 咲[さ]きます。|Mùa xuân hoa anh đào nở.
+夏[なつ]|n|mùa hè|hạ|日本[にほん]の 夏[なつ]は 暑[あつ]いです。|Mùa hè Nhật Bản nóng.
+秋[あき]|n|mùa thu|thu|秋[あき]は 涼[すず]しいです。|Mùa thu mát mẻ.
+冬[ふゆ]|n|mùa đông|đông|冬[ふゆ]は スキーを します。|Mùa đông tôi trượt tuyết.
+動物[どうぶつ]|n|động vật|động vật|どんな 動物[どうぶつ]が 好[す]きですか。|Bạn thích loài động vật nào?
+犬[いぬ]|n|con chó|khuyển|犬[いぬ]と 散歩[さんぽ]します。|Tôi đi dạo với chó.
+猫[ねこ]|n|con mèo|miêu|うちに 猫[ねこ]が います。|Nhà tôi có mèo.
+鳥[とり]|n|con chim|điểu|木[き]の 上[うえ]に 鳥[とり]が います。|Trên cây có con chim.
+ペット|n|thú cưng||ペットは いますか。|Bạn có nuôi thú cưng không?
+# body|Cơ thể, sức khỏe|体
+体[からだ]|n|cơ thể|thể|毎日[まいにち] 体[からだ]を 洗[あら]います。|Tôi tắm rửa mỗi ngày.
+頭[あたま]|n|đầu|đầu|頭[あたま]が 痛[いた]いです。|Tôi đau đầu.
+顔[かお]|n|khuôn mặt|nhan|朝[あさ]、顔[かお]を 洗[あら]います。|Buổi sáng tôi rửa mặt.
+目[め]|n|mắt|mục|妹[いもうと]は 目[め]が 大[おお]きいです。|Em gái tôi mắt to.
+耳[みみ]|n|tai|nhĩ|うさぎの 耳[みみ]は 長[なが]いです。|Tai thỏ dài.
+鼻[はな]|n|mũi|tị|象[ぞう]は 鼻[はな]が 長[なが]いです。|Con voi có vòi dài.
+口[くち]|n|miệng|khẩu|口[くち]を 開[あ]けて ください。|Hãy há miệng ra.
+歯[は]|n|răng|xỉ|寝[ね]る 前[まえ]に 歯[は]を 磨[みが]きます。|Tôi đánh răng trước khi ngủ.
+手[て]|n|tay|thủ|手[て]を 洗[あら]いましょう。|Rửa tay nào.
+足[あし]|n|chân|túc|足[あし]が 疲[つか]れました。|Chân tôi mỏi rồi.
+おなか|n|bụng||おなかが 痛[いた]いです。|Tôi đau bụng.
+背[せ]|n|chiều cao, lưng (cũng đọc せい)|bối|兄[あに]は 背[せ]が 高[たか]いです。|Anh trai tôi cao.
+声[こえ]|n|giọng nói|thanh|大[おお]きい 声[こえ]で 読[よ]んで ください。|Hãy đọc to lên.
+病気[びょうき]|n|bệnh|bệnh khí|父[ちち]は 病気[びょうき]です。|Bố tôi bị bệnh.
+風邪[かぜ]|n|cảm cúm|phong tà|風邪[かぜ]を 引[ひ]きました。|Tôi bị cảm rồi.
+薬[くすり]|n|thuốc|dược|この 薬[くすり]を 飲[の]んで ください。|Hãy uống thuốc này.
+元気[げんき]|an|khỏe mạnh, hoạt bát|nguyên khí|祖母[そぼ]は とても 元気[げんき]です。|Bà tôi rất khỏe.
+# verbs1|Việc làm hằng ngày|毎日のこと
+起[お]きる|v1i|thức dậy|khởi|毎朝[まいあさ] 六時[ろくじ]に 起[お]きます。|Tôi dậy lúc sáu giờ mỗi sáng.
+寝[ね]る|v1i|ngủ, đi ngủ|tẩm|十一時[じゅういちじ]に 寝[ね]ます。|Tôi đi ngủ lúc mười một giờ.
+食[た]べる|v1t|ăn|thực|すしを 食[た]べたいです。|Tôi muốn ăn sushi.
+飲[の]む|v5t|uống|ẩm|水[みず]を 飲[の]みます。|Tôi uống nước.
+する|vst|làm||今[いま]、何[なに]を して いますか。|Bạn đang làm gì vậy?
+やる|v5t|làm (thân mật)||宿題[しゅくだい]を やりましたか。|Đã làm bài tập chưa?
+行[い]く|v5i|đi|hành|明日[あした] 学校[がっこう]へ 行[い]きます。|Ngày mai tôi đến trường.
+来[く]る|vki|đến|lai|友達[ともだち]が うちに 来[き]ます。|Bạn sẽ đến nhà tôi.
+帰[かえ]る|v5i|về, trở về|quy|五時[ごじ]に 家[いえ]へ 帰[かえ]ります。|Tôi về nhà lúc năm giờ.
+出[で]かける|v1i|ra ngoài|xuất|母[はは]は 出[で]かけて います。|Mẹ tôi đang đi ra ngoài.
+働[はたら]く|v5i|làm việc|động|銀行[ぎんこう]で 働[はたら]いて います。|Tôi làm việc ở ngân hàng.
+勤[つと]める|v1i|làm việc (tại)|cần|姉[あね]は 病院[びょういん]に 勤[つと]めて います。|Chị tôi làm ở bệnh viện.
+休[やす]む|v5b|nghỉ|hưu|昨日[きのう] 学校[がっこう]を 休[やす]みました。|Hôm qua tôi nghỉ học.
+休[やす]み|n|ngày nghỉ, giờ nghỉ|hưu|休[やす]みの 日[ひ]は 何[なに]を しますか。|Ngày nghỉ bạn làm gì?
+遊[あそ]ぶ|v5i|chơi, đi chơi|du|友達[ともだち]と 遊[あそ]びます。|Tôi chơi với bạn.
+洗[あら]う|v5t|rửa, giặt|tẩy|食[た]べる 前[まえ]に 手[て]を 洗[あら]います。|Tôi rửa tay trước khi ăn.
+磨[みが]く|v5t|đánh, chải (răng), mài|ma|一日[いちにち]に 二回[にかい] 歯[は]を 磨[みが]きます。|Tôi đánh răng hai lần một ngày.
+浴[あ]びる|v1t|tắm (vòi sen)|dục|シャワーを 浴[あ]びて から 寝[ね]ます。|Tôi tắm vòi sen rồi đi ngủ.
+着[き]る|v1t|mặc (áo)|trước|着物[きもの]を 着[き]ました。|Tôi đã mặc kimono.
+はく|v5t|mặc (quần, váy), đi (giày)||靴[くつ]を はいて ください。|Hãy đi giày vào.
+かぶる|v5t|đội (mũ)||帽子[ぼうし]を かぶって います。|Tôi đang đội mũ.
+脱[ぬ]ぐ|v5t|cởi ra|thoát|ここで 靴[くつ]を 脱[ぬ]いで ください。|Hãy cởi giày ở đây.
+締[し]める|v1t|thắt, buộc chặt|đế|ネクタイを 締[し]めます。|Tôi thắt cà vạt.
+作[つく]る|v5t|làm, chế tạo|tác|ケーキを 作[つく]りました。|Tôi đã làm bánh.
+使[つか]う|v5t|dùng, sử dụng|sử|この パソコンを 使[つか]って ください。|Hãy dùng máy tính này.
+買[か]う|v5t|mua|mãi|スーパーで 卵[たまご]を 買[か]います。|Tôi mua trứng ở siêu thị.
+買[か]い 物[もの]|n+|mua sắm|mãi vật|母[はは]と 買[か]い 物[もの]に 行[い]きます。|Tôi đi mua sắm với mẹ.
+売[う]る|v5t|bán|mại|あの 店[みせ]で パンを 売[う]って います。|Cửa hàng kia bán bánh mì.
+払[はら]う|v5t|trả tiền|phất|お 金[かね]は 私[わたし]が 払[はら]います。|Tôi sẽ trả tiền.
+散歩[さんぽ]|n+|đi dạo|tản bộ|朝[あさ]、公園[こうえん]を 散歩[さんぽ]します。|Buổi sáng tôi đi dạo công viên.
+住[す]む|v5i|sống, cư trú|trú|どこに 住[す]んで いますか。|Bạn sống ở đâu?
+# verbs2|Nói, nghe, đọc, viết|話す・聞く
+話[はな]す|v5t|nói chuyện|thoại|日本語[にほんご]を 話[はな]します。|Tôi nói tiếng Nhật.
+話[はなし]|n|câu chuyện|thoại|先生[せんせい]の 話[はなし]は 面白[おもしろ]いです。|Chuyện thầy kể rất thú vị.
+言[い]う|v5t|nói|ngôn|名前[なまえ]を 言[い]って ください。|Hãy nói tên của bạn.
+聞[き]く|v5t|nghe; hỏi|văn|音楽[おんがく]を 聞[き]きます。|Tôi nghe nhạc.
+読[よ]む|v5t|đọc|độc|新聞[しんぶん]を 読[よ]みます。|Tôi đọc báo.
+書[か]く|v5t|viết|thư|漢字[かんじ]を 書[か]きます。|Tôi viết kanji.
+見[み]る|v1t|xem, nhìn|kiến|海[うみ]を 見[み]て います。|Tôi đang ngắm biển.
+見[み]せる|v1t|cho xem|kiến|その 写真[しゃしん]を 見[み]せて ください。|Cho tôi xem bức ảnh đó.
+教[おし]える|v1t|dạy; chỉ, cho biết|giáo|日本語[にほんご]を 教[おし]えて ください。|Hãy dạy tôi tiếng Nhật.
+習[なら]う|v5t|học (từ ai)|tập|ピアノを 習[なら]って います。|Tôi đang học piano.
+覚[おぼ]える|v1t|nhớ, học thuộc|giác|毎日[まいにち] 新[あたら]しい 言葉[ことば]を 覚[おぼ]えます。|Mỗi ngày tôi học thuộc từ mới.
+忘[わす]れる|v1t|quên|vong|傘[かさ]を 忘[わす]れないで ください。|Đừng quên ô nhé.
+知[し]る|v5t|biết|tri|あの 人[ひと]を 知[し]って いますか。|Bạn có biết người kia không?
+分[わ]かる|v5i|hiểu|phân|意味[いみ]が 分[わ]かりません。|Tôi không hiểu ý nghĩa.
+答[こた]える|v1i|trả lời|đáp|質問[しつもん]に 答[こた]えて ください。|Hãy trả lời câu hỏi.
+歌[うた]う|v5t|hát|ca|日本[にほん]の 歌[うた]を 歌[うた]います。|Tôi hát bài hát Nhật.
+呼[よ]ぶ|v5t|gọi|hô|先生[せんせい]を 呼[よ]んで ください。|Hãy gọi thầy giáo.
+頼[たの]む|v5t|nhờ, gọi món|lại|コーヒーを 頼[たの]みました。|Tôi đã gọi cà phê.
+かける|v1t|gọi (điện); đeo (kính)||友達[ともだち]に 電話[でんわ]を かけました。|Tôi đã gọi điện cho bạn.
+会[あ]う|v5i|gặp|hội|駅[えき]で 友達[ともだち]に 会[あ]いました。|Tôi gặp bạn ở ga.
+困[こま]る|v5i|gặp khó khăn, khó xử|khốn|お 金[かね]が なくて、困[こま]って います。|Không có tiền nên tôi đang gặp khó khăn.
+違[ちが]う|v5i|khác, sai|vi|答[こた]えが 違[ちが]います。|Câu trả lời sai rồi.
+# verbs3|Di chuyển, cho nhận, đóng mở|動く
+ある|v5i|có (đồ vật)||机[つくえ]の 上[うえ]に ペンが あります。|Trên bàn có cái bút.
+いる|v1i|có, ở (người, con vật)||部屋[へや]に 犬[いぬ]が います。|Trong phòng có con chó.
+入[はい]る|v5i|đi vào|nhập|教室[きょうしつ]に 入[はい]ります。|Tôi vào lớp.
+出[で]る|v1i|ra ngoài, rời khỏi|xuất|八時[はちじ]に 家[いえ]を 出[で]ます。|Tôi ra khỏi nhà lúc tám giờ.
+入[い]れる|v1t|cho vào, bỏ vào|nhập|本[ほん]を かばんに 入[い]れます。|Tôi bỏ sách vào cặp.
+出[だ]す|v5t|lấy ra, nộp, gửi|xuất|宿題[しゅくだい]を 出[だ]して ください。|Hãy nộp bài tập.
+乗[の]る|v5i|lên (xe), đi (xe)|thừa|バスに 乗[の]ります。|Tôi lên xe buýt.
+降[お]りる|v1i|xuống (xe)|giáng|次[つぎ]の 駅[えき]で 電車[でんしゃ]を 降[お]ります。|Tôi xuống tàu ở ga tiếp theo.
+歩[ある]く|v5i|đi bộ|bộ|毎日[まいにち] 一時間[いちじかん] 歩[ある]きます。|Mỗi ngày tôi đi bộ một tiếng.
+走[はし]る|v5i|chạy|tẩu|公園[こうえん]を 走[はし]ります。|Tôi chạy trong công viên.
+泳[およ]ぐ|v5i|bơi|vịnh|弟[おとうと]は 上手[じょうず]に 泳[およ]ぎます。|Em trai tôi bơi giỏi.
+飛[と]ぶ|v5i|bay|phi|飛行機[ひこうき]が 飛[と]んで います。|Máy bay đang bay.
+登[のぼ]る|v5i|leo, trèo|đăng|富士山[ふじさん]に 登[のぼ]りたいです。|Tôi muốn leo núi Phú Sĩ.
+渡[わた]る|v5i|băng qua|độ|道[みち]を 渡[わた]ります。|Tôi băng qua đường.
+曲[ま]がる|v5i|rẽ, cong|khúc|左[ひだり]に 曲[ま]がって ください。|Hãy rẽ trái.
+止[と]まる|v5i|dừng lại|chỉ|車[くるま]が 止[と]まりました。|Xe đã dừng lại.
+着[つ]く|v5i|đến nơi|trước|十時[じゅうじ]に 東京[とうきょう]に 着[つ]きます。|Tôi đến Tokyo lúc mười giờ.
+立[た]つ|v5i|đứng|lập|立[た]って ください。|Hãy đứng lên.
+座[すわ]る|v5i|ngồi|tọa|隣[となり]に 座[すわ]っても いいですか。|Tôi ngồi bên cạnh được không?
+開[あ]ける|v1t|mở|khai|ドアを 開[あ]けました。|Tôi đã mở cửa.
+開[あ]く|v5i|mở ra, (cửa) mở|khai|店[みせ]は 九時[くじ]に 開[あ]きます。|Cửa hàng mở lúc chín giờ.
+閉[し]める|v1t|đóng|bế|窓[まど]を 閉[し]めます。|Tôi đóng cửa sổ.
+閉[し]まる|v5i|đóng lại, (cửa) đóng|bế|ドアが 閉[し]まります。|Cửa sắp đóng.
+つける|v1t|bật (đèn, máy)||テレビを つけて ください。|Hãy bật ti vi.
+消[け]す|v5t|tắt; xóa|tiêu|寝[ね]る 前[まえ]に 電気[でんき]を 消[け]します。|Tôi tắt đèn trước khi ngủ.
+消[き]える|v1i|tắt, biến mất|tiêu|電気[でんき]が 消[き]えました。|Đèn đã tắt.
+始[はじ]まる|v5i|bắt đầu|thủy|映画[えいが]が 始[はじ]まります。|Phim sắp bắt đầu.
+終[お]わる|v5i|kết thúc|chung|仕事[しごと]は 六時[ろくじ]に 終[お]わります。|Công việc kết thúc lúc sáu giờ.
+あげる|v1t|cho, tặng||母[はは]に 花[はな]を あげます。|Tôi tặng hoa cho mẹ.
+もらう|v5t|nhận, được cho||友達[ともだち]に 本[ほん]を もらいました。|Tôi được bạn cho quyển sách.
+くれる|v1t|(ai đó) cho tôi||姉[あね]が 時計[とけい]を くれました。|Chị gái đã cho tôi đồng hồ.
+貸[か]す|v5t|cho mượn|thải|友達[ともだち]に 傘[かさ]を 貸[か]しました。|Tôi cho bạn mượn ô.
+借[か]りる|v1t|mượn, vay|tá|本[ほん]を 借[か]りても いいですか。|Tôi mượn sách được không?
+返[かえ]す|v5t|trả lại|phản|図書館[としょかん]に 本[ほん]を 返[かえ]します。|Tôi trả sách cho thư viện.
+渡[わた]す|v5t|trao, đưa|độ|先生[せんせい]に 手紙[てがみ]を 渡[わた]しました。|Tôi đã đưa thư cho thầy.
+# verbs4|Thêm nhiều động từ|動詞
+持[も]つ|v5t|cầm, có|trì|荷物[にもつ]を 持[も]ちましょうか。|Tôi cầm hành lý giúp nhé?
+待[ま]つ|v5t|chờ, đợi|đãi|ちょっと 待[ま]って ください。|Xin hãy đợi một chút.
+取[と]る|v5t|lấy|thủ|塩[しお]を 取[と]って ください。|Lấy giúp tôi lọ muối.
+撮[と]る|v5t|chụp (ảnh)|toát|ここで 写真[しゃしん]を 撮[と]っても いいですか。|Tôi chụp ảnh ở đây được không?
+置[お]く|v5t|đặt, để|trí|かばんを ここに 置[お]いて ください。|Hãy để cặp ở đây.
+切[き]る|v5t|cắt|thiết|髪[かみ]を 切[き]りました。|Tôi đã cắt tóc.
+押[お]す|v5t|ấn, đẩy|áp|ボタンを 押[お]します。|Tôi bấm nút.
+引[ひ]く|v5t|kéo; tra (từ điển)|dẫn|この ドアは 引[ひ]いて ください。|Cửa này hãy kéo vào.
+弾[ひ]く|v5t|chơi (đàn)|đàn|ギターを 弾[ひ]きます。|Tôi chơi ghi-ta.
+吸[す]う|v5t|hút, hít|hấp|兄[あに]は たばこを 吸[す]いません。|Anh tôi không hút thuốc.
+貼[は]る|v5t|dán|thiếp|壁[かべ]に 絵[え]を 貼[は]ります。|Tôi dán tranh lên tường.
+並[なら]べる|v1t|xếp, bày ra|tịnh|椅子[いす]を 並[なら]べて ください。|Hãy xếp ghế ra.
+並[なら]ぶ|v5i|xếp hàng|tịnh|店[みせ]の 前[まえ]に 人[ひと]が 並[なら]んで います。|Mọi người đang xếp hàng trước quán.
+なくす|v5t|làm mất||財布[さいふ]を なくしました。|Tôi đã làm mất ví.
+要[い]る|v5i|cần|yếu|お 金[かね]が 要[い]りますか。|Có cần tiền không?
+かかる|v5i|mất, tốn (thời gian, tiền)||駅[えき]まで 十分[じゅっぷん] かかります。|Đến ga mất mười phút.
+できる|v1i|có thể, làm được||日本語[にほんご]が 少[すこ]し できます。|Tôi biết một chút tiếng Nhật.
+なる|v5i|trở nên, trở thành||医者[いしゃ]に なりました。|Tôi đã trở thành bác sĩ.
+降[ふ]る|v5i|rơi (mưa, tuyết)|giáng|明日[あした]は 雪[ゆき]が 降[ふ]ります。|Ngày mai tuyết rơi.
+晴[は]れる|v1i|trời quang, nắng lên|tình|午後[ごご]から 晴[は]れます。|Từ chiều trời sẽ nắng.
+曇[くも]る|v5i|trời nhiều mây|đàm|空[そら]が 曇[くも]って います。|Bầu trời nhiều mây.
+吹[ふ]く|v5i|thổi|xuy|強[つよ]い 風[かぜ]が 吹[ふ]いて います。|Gió mạnh đang thổi.
+咲[さ]く|v5i|nở (hoa)|tiếu|桜[さくら]が 咲[さ]きました。|Hoa anh đào đã nở.
+鳴[な]く|v5i|kêu, hót (con vật)|minh|猫[ねこ]が 鳴[な]いて います。|Con mèo đang kêu.
+生[う]まれる|v1i|được sinh ra|sinh|妹[いもうと]は 三月[さんがつ]に 生[う]まれました。|Em gái tôi sinh tháng ba.
+死[し]ぬ|v5i|chết|tử|金魚[きんぎょ]が 死[し]にました。|Con cá vàng đã chết.
+疲[つか]れる|v1i|mệt|bì|今日[きょう]は とても 疲[つか]れました。|Hôm nay tôi rất mệt.
+# adj1|Tính từ: to nhỏ, cao thấp|形容詞1
+大[おお]きい|ai|to, lớn|đại|大[おお]きい 犬[いぬ]が います。|Có con chó to.
+小[ちい]さい|ai|nhỏ|tiểu|小[ちい]さい 家[いえ]に 住[す]んで います。|Tôi sống trong căn nhà nhỏ.
+高[たか]い|ai|cao; đắt|cao|この かばんは 高[たか]いです。|Chiếc túi này đắt.
+低[ひく]い|ai|thấp|đê|この 椅子[いす]は 低[ひく]いです。|Cái ghế này thấp.
+安[やす]い|ai|rẻ|an|もっと 安[やす]い 物[もの]は ありますか。|Có thứ nào rẻ hơn không?
+長[なが]い|ai|dài|trường|姉[あね]は 髪[かみ]が 長[なが]いです。|Chị tôi tóc dài.
+短[みじか]い|ai|ngắn|đoản|この ズボンは 短[みじか]いです。|Cái quần này ngắn.
+新[あたら]しい|ai|mới|tân|新[あたら]しい 靴[くつ]を 買[か]いました。|Tôi mua giày mới.
+古[ふる]い|ai|cũ, cổ|cổ|京都[きょうと]は 古[ふる]い 町[まち]です。|Kyoto là thành phố cổ.
+多[おお]い|ai|nhiều|đa|東京[とうきょう]は 人[ひと]が 多[おお]いです。|Tokyo đông người.
+少[すく]ない|ai|ít|thiểu|今日[きょう]は 宿題[しゅくだい]が 少[すく]ないです。|Hôm nay ít bài tập.
+広[ひろ]い|ai|rộng|quảng|この 部屋[へや]は 広[ひろ]いです。|Căn phòng này rộng.
+狭[せま]い|ai|hẹp, chật|hiệp|台所[だいどころ]が 狭[せま]いです。|Bếp chật.
+重[おも]い|ai|nặng|trọng|この 箱[はこ]は 重[おも]いです。|Cái hộp này nặng.
+軽[かる]い|ai|nhẹ|khinh|新[あたら]しい カメラは 軽[かる]いです。|Máy ảnh mới nhẹ.
+太[ふと]い|ai|to, dày (vật tròn dài)|thái|太[ふと]い ペンで 書[か]きます。|Tôi viết bằng bút nét to.
+細[ほそ]い|ai|mảnh, thon|tế|細[ほそ]い 道[みち]を 歩[ある]きます。|Tôi đi trên con đường nhỏ hẹp.
+厚[あつ]い|ai|dày|hậu|この 辞書[じしょ]は 厚[あつ]いです。|Quyển từ điển này dày.
+薄[うす]い|ai|mỏng; nhạt|bạc|薄[うす]い 本[ほん]を 読[よ]みました。|Tôi đã đọc quyển sách mỏng.
+丸[まる]い|ai|tròn|hoàn|丸[まる]い テーブルを 買[か]いました。|Tôi đã mua cái bàn tròn.
+近[ちか]い|ai|gần|cận|学校[がっこう]は 家[いえ]から 近[ちか]いです。|Trường gần nhà.
+遠[とお]い|ai|xa|viễn|駅[えき]は 遠[とお]いですか。|Ga có xa không?
+早[はや]い|ai|sớm|tảo|朝[あさ] 早[はや]い 電車[でんしゃ]に 乗[の]ります。|Tôi đi chuyến tàu sáng sớm.
+速[はや]い|ai|nhanh|tốc|新幹線[しんかんせん]は 速[はや]いです。|Tàu Shinkansen nhanh.
+遅[おそ]い|ai|chậm; muộn|trì|今日[きょう]は 帰[かえ]りが 遅[おそ]いです。|Hôm nay tôi về muộn.
+強[つよ]い|ai|mạnh|cường|風[かぜ]が 強[つよ]いですね。|Gió mạnh nhỉ.
+弱[よわ]い|ai|yếu|nhược|私[わたし]は お 酒[さけ]に 弱[よわ]いです。|Tửu lượng của tôi kém.
+若[わか]い|ai|trẻ|nhược|若[わか]い 人[ひと]が 多[おお]いです。|Có nhiều người trẻ.
+大[おお]きな|ad|to, lớn (đứng trước danh từ)|đại|大[おお]きな 声[こえ]で 話[はな]して ください。|Hãy nói to lên.
+小[ちい]さな|ad|nhỏ (đứng trước danh từ)|tiểu|小[ちい]さな 店[みせ]で 買[か]いました。|Tôi đã mua ở một cửa hàng nhỏ.
+# adj2|Tính từ: cảm giác, đánh giá|形容詞2
+いい|ai|tốt, được||いい 天気[てんき]ですね。|Trời đẹp nhỉ.
+悪[わる]い|ai|xấu, tệ|ác|天気[てんき]が 悪[わる]いです。|Thời tiết xấu.
+暑[あつ]い|ai|nóng (thời tiết)|thử|今日[きょう]は 暑[あつ]いですね。|Hôm nay nóng nhỉ.
+寒[さむ]い|ai|lạnh (thời tiết)|hàn|冬[ふゆ]は 寒[さむ]いです。|Mùa đông lạnh.
+暖[あたた]かい|ai|ấm áp|noãn|春[はる]は 暖[あたた]かいです。|Mùa xuân ấm áp.
+涼[すず]しい|ai|mát mẻ|lương|夜[よる]は 涼[すず]しいです。|Buổi tối mát mẻ.
+熱[あつ]い|ai|nóng (đồ vật)|nhiệt|熱[あつ]い お 茶[ちゃ]を 飲[の]みます。|Tôi uống trà nóng.
+冷[つめ]たい|ai|lạnh (đồ vật)|lãnh|冷[つめ]たい 水[みず]が 欲[ほ]しいです。|Tôi muốn nước lạnh.
+ぬるい|ai|âm ấm, nguội||この お 茶[ちゃ]は ぬるいです。|Trà này nguội rồi.
+明[あか]るい|ai|sáng; vui vẻ|minh|この 部屋[へや]は 明[あか]るいです。|Căn phòng này sáng.
+暗[くら]い|ai|tối|ám|外[そと]は もう 暗[くら]いです。|Bên ngoài đã tối rồi.
+おいしい|ai|ngon||この ラーメンは おいしいです。|Mì ramen này ngon.
+まずい|ai|dở, không ngon||この コーヒーは まずいです。|Cà phê này dở.
+甘[あま]い|ai|ngọt|cam|甘[あま]い お 菓子[かし]が 好[す]きです。|Tôi thích bánh kẹo ngọt.
+辛[から]い|ai|cay|tân|辛[から]い 料理[りょうり]を 食[た]べますか。|Bạn có ăn món cay không?
+楽[たの]しい|ai|vui|lạc|旅行[りょこう]は 楽[たの]しかったです。|Chuyến du lịch đã rất vui.
+面白[おもしろ]い|ai|thú vị, hài hước|diện bạch|この 映画[えいが]は 面白[おもしろ]いです。|Bộ phim này thú vị.
+つまらない|ai|chán, nhạt nhẽo||その 本[ほん]は つまらなかったです。|Quyển sách đó chán.
+難[むずか]しい|ai|khó|nan|漢字[かんじ]は 難[むずか]しいですか。|Kanji có khó không?
+易[やさ]しい|ai|dễ|dị|この テストは 易[やさ]しいです。|Bài kiểm tra này dễ.
+忙[いそが]しい|ai|bận|mang|父[ちち]は いつも 忙[いそが]しいです。|Bố tôi lúc nào cũng bận.
+痛[いた]い|ai|đau|thống|足[あし]が 痛[いた]いです。|Tôi đau chân.
+危[あぶ]ない|ai|nguy hiểm|nguy|危[あぶ]ないですから、走[はし]らないで ください。|Nguy hiểm nên đừng chạy.
+汚[きたな]い|ai|bẩn|ô|この 部屋[へや]は 汚[きたな]いです。|Căn phòng này bẩn.
+かわいい|ai|dễ thương||かわいい 猫[ねこ]ですね。|Con mèo dễ thương nhỉ.
+うるさい|ai|ồn ào||外[そと]が うるさいです。|Bên ngoài ồn ào.
+欲[ほ]しい|ai|muốn có|dục|新[あたら]しい 自転車[じてんしゃ]が 欲[ほ]しいです。|Tôi muốn có xe đạp mới.
+# adj3|Tính từ đuôi na|な形容詞
+好[す]き|an|thích|hảo|私[わたし]は 猫[ねこ]が 好[す]きです。|Tôi thích mèo.
+大好[だいす]き|an|rất thích|đại hảo|アイスクリームが 大好[だいす]きです。|Tôi rất thích kem.
+嫌[きら]い|an|ghét, không thích|hiềm|野菜[やさい]が 嫌[きら]いですか。|Bạn ghét rau à?
+嫌[いや]|an|khó chịu, không muốn|hiềm|嫌[いや]な 天気[てんき]ですね。|Thời tiết khó chịu nhỉ.
+上手[じょうず]|an|giỏi|thượng thủ|日本語[にほんご]が 上手[じょうず]ですね。|Bạn giỏi tiếng Nhật nhỉ.
+下手[へた]|an|kém, dở|hạ thủ|私[わたし]は 歌[うた]が 下手[へた]です。|Tôi hát dở.
+きれい|an|đẹp; sạch sẽ||部屋[へや]を きれいに します。|Tôi dọn phòng cho sạch.
+静[しず]か|an|yên tĩnh|tĩnh|図書館[としょかん]は 静[しず]かです。|Thư viện yên tĩnh.
+にぎやか|an|náo nhiệt||渋谷[しぶや]は にぎやかな 町[まち]です。|Shibuya là khu phố náo nhiệt.
+有名[ゆうめい]|an|nổi tiếng|hữu danh|京都[きょうと]は お 寺[てら]で 有名[ゆうめい]です。|Kyoto nổi tiếng về chùa.
+親切[しんせつ]|an|tốt bụng|thân thiết|田中[たなか]さんは 親切[しんせつ]な 人[ひと]です。|Anh Tanaka là người tốt bụng.
+便利[べんり]|an|tiện lợi|tiện lợi|地下鉄[ちかてつ]は 便利[べんり]です。|Tàu điện ngầm tiện lợi.
+暇[ひま]|an|rảnh rỗi|hạ|日曜日[にちようび]は 暇[ひま]ですか。|Chủ nhật bạn rảnh không?
+大切[たいせつ]|an|quan trọng, quý giá|đại thiết|家族[かぞく]は 大切[たいせつ]です。|Gia đình rất quan trọng.
+大丈夫[だいじょうぶ]|an|ổn, không sao|đại trượng phu|大丈夫[だいじょうぶ]ですか。|Bạn có sao không?
+大変[たいへん]|an|vất vả, nghiêm trọng|đại biến|毎日[まいにち] 大変[たいへん]ですね。|Ngày nào cũng vất vả nhỉ.
+丈夫[じょうぶ]|an|chắc, bền; khỏe|trượng phu|この 靴[くつ]は 丈夫[じょうぶ]です。|Đôi giày này bền.
+立派[りっぱ]|an|tuyệt vời, bề thế|lập phái|立派[りっぱ]な 建物[たてもの]ですね。|Tòa nhà bề thế nhỉ.
+結構[けっこう]|an|tốt, đủ rồi (từ chối lịch sự)|kết cấu|いいえ、結構[けっこう]です。|Không, tôi đủ rồi ạ.
+同[おな]じ|an|giống nhau, cùng|đồng|私[わたし]と 友達[ともだち]は 同[おな]じ クラスです。|Tôi và bạn học cùng lớp.
+# hobby|Giải trí|趣味
+音楽[おんがく]|n|âm nhạc|âm nhạc|どんな 音楽[おんがく]を 聞[き]きますか。|Bạn nghe loại nhạc nào?
+歌[うた]|n|bài hát|ca|この 歌[うた]は 有名[ゆうめい]です。|Bài hát này nổi tiếng.
+映画[えいが]|n|phim|ánh họa|土曜日[どようび]に 映画[えいが]を 見[み]ます。|Thứ bảy tôi xem phim.
+スポーツ|n|thể thao||好[す]きな スポーツは 何[なん]ですか。|Bạn thích môn thể thao nào?
+サッカー|n|bóng đá||公園[こうえん]で サッカーを します。|Tôi đá bóng ở công viên.
+ギター|n|đàn ghi-ta||兄[あに]は ギターが 上手[じょうず]です。|Anh tôi chơi ghi-ta giỏi.
+パーティー|n|bữa tiệc||土曜日[どようび]に パーティーを します。|Thứ bảy chúng tôi tổ chức tiệc.
+ニュース|n|tin tức||毎晩[まいばん] ニュースを 見[み]ます。|Tối nào tôi cũng xem tin tức.
+プレゼント|n+|quà tặng, tặng quà||誕生日[たんじょうび]の プレゼントを もらいました。|Tôi được tặng quà sinh nhật.
+# adverbs|Phó từ|副詞
+とても|av|rất||この 花[はな]は とても きれいです。|Bông hoa này rất đẹp.
+少[すこ]し|av|một chút, ít|thiểu|少[すこ]し 休[やす]みましょう。|Nghỉ một chút nào.
+ちょっと|av|một chút||ちょっと すみません。|Xin lỗi cho tôi hỏi chút.
+たくさん|av|nhiều||本[ほん]が たくさん あります。|Có rất nhiều sách.
+あまり|av|không … lắm (đi với phủ định)||テレビは あまり 見[み]ません。|Tôi không hay xem ti vi lắm.
+全部[ぜんぶ]|n|toàn bộ, tất cả|toàn bộ|全部[ぜんぶ]で いくらですか。|Tất cả bao nhiêu tiền?
+もっと|av|hơn nữa||もっと ゆっくり 話[はな]して ください。|Hãy nói chậm hơn nữa.
+一番[いちばん]|av|nhất, số một|nhất phiên|すしが 一番[いちばん] 好[す]きです。|Tôi thích sushi nhất.
+いつも|av|luôn luôn||いつも 七時[しちじ]に 起[お]きます。|Tôi luôn dậy lúc bảy giờ.
+よく|av|thường, hay; kỹ||よく この 店[みせ]に 来[き]ます。|Tôi hay đến quán này.
+時々[ときどき]|av|thỉnh thoảng|thời thời|時々[ときどき] 映画[えいが]を 見[み]ます。|Thỉnh thoảng tôi xem phim.
+多分[たぶん]|av|có lẽ|đa phân|明日[あした]は 多分[たぶん] 雨[あめ]です。|Ngày mai có lẽ mưa.
+もう|av|đã, rồi||もう ご 飯[はん]を 食[た]べました。|Tôi ăn cơm rồi.
+まだ|av|vẫn còn, chưa||宿題[しゅくだい]は まだです。|Bài tập thì vẫn chưa xong.
+また|av|lại, lần nữa||また 明日[あした]。|Hẹn mai gặp lại.
+すぐ|av|ngay lập tức||すぐ 行[い]きます。|Tôi đi ngay đây.
+ゆっくり|av|chậm rãi, thong thả||ゆっくり 歩[ある]いて ください。|Hãy đi chậm thôi.
+まっすぐ|av|thẳng||まっすぐ 行[い]って、右[みぎ]に 曲[ま]がります。|Đi thẳng rồi rẽ phải.
+一緒[いっしょ]に|av|cùng nhau|nhất tự|一緒[いっしょ]に 行[い]きましょう。|Cùng đi nào.
+初[はじ]めて|av|lần đầu tiên|sơ|初[はじ]めて 日本[にほん]に 来[き]ました。|Lần đầu tiên tôi đến Nhật.
+ちょうど|av|vừa đúng||今[いま]、ちょうど 十二時[じゅうにじ]です。|Bây giờ đúng mười hai giờ.
+だんだん|av|dần dần||だんだん 寒[さむ]く なります。|Trời lạnh dần.
+色々[いろいろ]|an|nhiều loại, đủ thứ|sắc sắc|色々[いろいろ]な 国[くに]へ 行[い]きました。|Tôi đã đi nhiều nước.
+大勢[おおぜい]|n|đông người|đại thế|公園[こうえん]に 人[ひと]が 大勢[おおぜい] います。|Công viên có đông người.
+本当[ほんとう]|n|thật, sự thật|bản đương|それは 本当[ほんとう]ですか。|Chuyện đó có thật không?
+どうぞ|av|xin mời||どうぞ、入[はい]って ください。|Xin mời vào.
+どうも|av|rất (cảm ơn, xin lỗi)||どうも ありがとう ございます。|Xin cảm ơn rất nhiều.
+# questions|Từ hỏi và từ nối|質問と接続
+何[なに]|pr|cái gì (cũng đọc なん)|hà|朝[あさ] 何[なに]を 食[た]べましたか。|Buổi sáng bạn ăn gì?
+何[なん]〜|ex|mấy, bao nhiêu …|hà|何人[なんにん] いますか。|Có mấy người?
+どう|av|như thế nào||日本[にほん]の 生活[せいかつ]は どうですか。|Cuộc sống ở Nhật thế nào?
+いかが|av|thế nào (lịch sự)||コーヒーは いかがですか。|Anh dùng cà phê không ạ?
+どうして|av|tại sao||どうして 来[き]ませんでしたか。|Tại sao bạn không đến?
+なぜ|av|vì sao||なぜ 日本語[にほんご]を 勉強[べんきょう]しますか。|Vì sao bạn học tiếng Nhật?
+はい|ex|vâng, có||はい、そうです。|Vâng, đúng vậy.
+いいえ|ex|không||いいえ、違[ちが]います。|Không, không phải.
+そして|cj|và, rồi||この 店[みせ]は 安[やす]いです。そして、おいしいです。|Quán này rẻ. Và ngon nữa.
+それから|cj|sau đó, tiếp theo||朝[あさ]ご 飯[はん]を 食[た]べて、それから 出[で]かけます。|Tôi ăn sáng, sau đó ra ngoài.
+でも|cj|nhưng||日本語[にほんご]は 難[むずか]しいです。でも、面白[おもしろ]いです。|Tiếng Nhật khó. Nhưng thú vị.
+しかし|cj|tuy nhiên (văn viết)||駅[えき]は 遠[とお]い。しかし、バスが ある。|Ga thì xa. Tuy nhiên có xe buýt.
+では|cj|vậy thì (thân mật: じゃあ)||では、始[はじ]めましょう。|Vậy thì, bắt đầu thôi.
+もしもし|ex|a lô (điện thoại)||もしもし、田中[たなか]です。|A lô, tôi là Tanaka.
+〜など|ex|vân vân, chẳng hạn||パンや 卵[たまご]などを 買[か]いました。|Tôi đã mua bánh mì, trứng, v.v.
+〜だけ|ex|chỉ||一[ひと]つだけ ください。|Cho tôi chỉ một cái thôi.
+ええ|ex|vâng, ừ||ええ、いいですよ。|Vâng, được chứ.
+じゃあ|cj|vậy thì||じゃあ、また 明日[あした]。|Vậy thì hẹn mai gặp lại.
+それでは|cj|vậy thì (lịch sự)||それでは、始[はじ]めましょう。|Vậy thì, chúng ta bắt đầu nào.

@@ -1,0 +1,44 @@
+# greetings|Chào hỏi
+おはようございます。|Chào buổi sáng.
+こんにちは。|Xin chào. (ban ngày)
+こんばんは。|Chào buổi tối.
+お 休[やす]みなさい。|Chúc ngủ ngon.
+さようなら。|Tạm biệt.
+また 明日[あした]。|Hẹn mai gặp lại.
+お 元気[げんき]ですか。|Bạn có khỏe không?
+はい、元気[げんき]です。|Vâng, tôi khỏe.
+# introduce|Giới thiệu bản thân
+はじめまして。|Rất vui được gặp bạn. (lần đầu gặp)
+リンと 申[もう]します。|Tôi tên là Linh.
+ベトナムから 来[き]ました。|Tôi đến từ Việt Nam.
+どうぞ よろしく お 願[ねが]いします。|Rất mong được giúp đỡ.
+お 名前[なまえ]は 何[なん]ですか。|Bạn tên là gì?
+お 国[くに]は どちらですか。|Bạn đến từ nước nào?
+# thanks|Cảm ơn và xin lỗi
+ありがとう ございます。|Xin cảm ơn.
+どういたしまして。|Không có gì.
+すみません。|Xin lỗi; cho tôi hỏi.
+ごめんなさい。|Tôi xin lỗi.
+失礼[しつれい]します。|Tôi xin phép.
+お 願[ねが]いします。|Làm ơn giúp tôi; nhờ bạn.
+# home|Ở nhà và khi ăn
+いただきます。|Mời mọi người. (nói trước khi ăn)
+ごちそうさまでした。|Cảm ơn vì bữa ăn. (nói sau khi ăn)
+行[い]ってきます。|Con đi đây. (người ra khỏi nhà nói)
+行[い]ってらっしゃい。|Đi cẩn thận nhé. (người ở nhà nói)
+ただいま。|Con về rồi.
+お 帰[かえ]りなさい。|Mừng bạn đã về.
+# class|Trong lớp học
+もう 一度[いちど] お 願[ねが]いします。|Xin nhắc lại một lần nữa.
+ゆっくり 話[はな]して ください。|Xin hãy nói chậm lại.
+分[わ]かりました。|Tôi hiểu rồi.
+分[わ]かりません。|Tôi không hiểu.
+これは 日本語[にほんご]で 何[なん]ですか。|Cái này tiếng Nhật gọi là gì?
+質問[しつもん]が あります。|Tôi có câu hỏi.
+# shop|Mua sắm
+いらっしゃいませ。|Kính chào quý khách.
+これを ください。|Cho tôi cái này.
+いくらですか。|Bao nhiêu tiền?
+ちょっと 高[たか]いですね。|Hơi đắt nhỉ.
+カードで 払[はら]えますか。|Tôi trả bằng thẻ được không?
+袋[ふくろ]は 要[い]りません。|Tôi không cần túi.

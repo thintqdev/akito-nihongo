@@ -1,0 +1,42 @@
+# phone|Nói chuyện điện thoại
+もしもし、田中[たなか]さんの お 宅[たく]ですか。|A lô, có phải nhà anh Tanaka không ạ?
+リンと 申[もう]しますが、山田[やまだ]さんは いらっしゃいますか。|Tôi tên là Linh, cho hỏi anh Yamada có ở đó không ạ?
+少々[しょうしょう] お 待[ま]ち ください。|Xin vui lòng đợi một chút.
+今[いま] 出[で]かけて おります。|Hiện giờ đang đi vắng ạ.
+また 後[あと]で お 電話[でんわ]します。|Tôi sẽ gọi lại sau ạ.
+伝言[でんごん]を お 願[ねが]いできますか。|Tôi nhờ nhắn lại được không ạ?
+# work|Ở chỗ làm
+お 先[さき]に 失礼[しつれい]します。|Tôi xin phép về trước.
+お 疲[つか]れ 様[さま]でした。|Anh chị vất vả rồi.
+お 世話[せわ]に なって おります。|Cảm ơn anh chị luôn giúp đỡ.
+はい、すぐに 致[いた]します。|Vâng, tôi làm ngay ạ.
+申[もう]し 訳[わけ] ありません。|Tôi vô cùng xin lỗi.
+遅[おく]れて すみません。|Xin lỗi vì đến muộn.
+# request|Nhờ vả, xin phép
+お 願[ねが]いが あるんですが。|Tôi có việc muốn nhờ…
+手伝[てつだ]って もらえませんか。|Bạn giúp tôi một tay được không?
+写真[しゃしん]を 撮[と]っても よろしいですか。|Tôi chụp ảnh được không ạ?
+もう 少[すこ]し ゆっくり 話[はな]して いただけませんか。|Anh nói chậm hơn chút được không ạ?
+ええ、いいですよ。|Vâng, được chứ.
+すみません、ちょっと 都合[つごう]が 悪[わる]いんです。|Xin lỗi, tôi hơi kẹt.
+# hospital|Khi ốm đau
+どう しましたか。|Bạn bị sao vậy?
+昨日[きのう]から 熱[ねつ]が あるんです。|Tôi bị sốt từ hôm qua.
+喉[のど]が 痛[いた]いです。|Tôi đau họng.
+食事[しょくじ]の 後[あと]で 飲[の]んで ください。|Hãy uống sau bữa ăn.
+ゆっくり 休[やす]んだ ほうが いいですよ。|Bạn nên nghỉ ngơi cho khỏe.
+お 大事[だいじ]に。|Chúc bạn mau khỏe.
+# service|Ở quán ăn, khách sạn
+ご 注文[ちゅうもん]は お 決[き]まりですか。|Quý khách đã chọn món chưa ạ?
+これに します。|Tôi lấy món này.
+かしこまりました。|Vâng, tôi đã rõ.
+予約[よやく]した リンです。|Tôi là Linh, đã đặt trước.
+お 名前[なまえ]と ご 住所[じゅうしょ]を お 書[か]き ください。|Xin quý khách ghi tên và địa chỉ.
+ごゆっくり どうぞ。|Mời quý khách cứ thong thả.
+# feelings|Chúc mừng, chia sẻ
+おめでとうございます。|Xin chúc mừng.
+お 陰様[かげさま]で 元気[げんき]です。|Nhờ trời tôi vẫn khỏe.
+久[ひさ]しぶりですね。|Lâu rồi mới gặp nhỉ.
+それは 残念[ざんねん]ですね。|Tiếc quá nhỉ.
+頑張[がんば]って ください。|Cố lên nhé.
+楽[たの]しみに して います。|Tôi rất mong chờ.

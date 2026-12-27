@@ -1,0 +1,4175 @@
+{
+ "kana": [
+  {
+   "id": "n5k-あ",
+   "char": "あ",
+   "romaji": "a",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-あ",
+   "hintVi": "Có dấu cộng ở trên và một vòng xoắn: chữ \"a\" viết tay nằm dưới cái thập.",
+   "example": {
+    "word": "あめ",
+    "romaji": "ame",
+    "meaningVi": "mưa"
+   },
+   "pairId": "n5k-ア",
+   "similarIds": [
+    "n5k-お"
+   ]
+  },
+  {
+   "id": "n5k-い",
+   "char": "い",
+   "romaji": "i",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-あ",
+   "hintVi": "Hai nét đứng cạnh nhau như hai chữ \"i\" không dấu chấm.",
+   "example": {
+    "word": "いぬ",
+    "romaji": "inu",
+    "meaningVi": "con chó"
+   },
+   "pairId": "n5k-イ",
+   "similarIds": [
+    "n5k-り"
+   ]
+  },
+  {
+   "id": "n5k-う",
+   "char": "う",
+   "romaji": "u",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-あ",
+   "hintVi": "Người cúi lưng khệ nệ: \"u, đau lưng quá!\"",
+   "example": {
+    "word": "うみ",
+    "romaji": "umi",
+    "meaningVi": "biển"
+   },
+   "pairId": "n5k-ウ",
+   "similarIds": [
+    "n5k-つ"
+   ]
+  },
+  {
+   "id": "n5k-え",
+   "char": "え",
+   "romaji": "e",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-あ",
+   "hintVi": "Người đang chạy vội, chân bước dài: \"ê, đợi với!\"",
+   "example": {
+    "word": "えき",
+    "romaji": "eki",
+    "meaningVi": "nhà ga"
+   },
+   "pairId": "n5k-エ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-お",
+   "char": "お",
+   "romaji": "o",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-あ",
+   "hintVi": "Giống あ nhưng có thêm một chấm: quả bóng \"ô\" bay ra ngoài.",
+   "example": {
+    "word": "おかね",
+    "romaji": "okane",
+    "meaningVi": "tiền"
+   },
+   "pairId": "n5k-オ",
+   "similarIds": [
+    "n5k-あ"
+   ]
+  },
+  {
+   "id": "n5k-か",
+   "char": "か",
+   "romaji": "ka",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-か",
+   "hintVi": "Lưỡi dao chặt \"cạch\", bắn ra một mảnh ở bên phải.",
+   "example": {
+    "word": "かさ",
+    "romaji": "kasa",
+    "meaningVi": "cái ô"
+   },
+   "pairId": "n5k-カ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-き",
+   "char": "き",
+   "romaji": "ki",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-か",
+   "hintVi": "Hình chiếc chìa khóa: key đọc là \"ki\".",
+   "example": {
+    "word": "きって",
+    "romaji": "kitte",
+    "meaningVi": "con tem"
+   },
+   "pairId": "n5k-キ",
+   "similarIds": [
+    "n5k-さ"
+   ]
+  },
+  {
+   "id": "n5k-く",
+   "char": "く",
+   "romaji": "ku",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-か",
+   "hintVi": "Mỏ chim mở ra kêu \"cúc cu\".",
+   "example": {
+    "word": "くつ",
+    "romaji": "kutsu",
+    "meaningVi": "giày"
+   },
+   "pairId": "n5k-ク",
+   "similarIds": [
+    "n5k-へ"
+   ]
+  },
+  {
+   "id": "n5k-け",
+   "char": "け",
+   "romaji": "ke",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-か",
+   "hintVi": "Cái thùng có quai ở bên trái: \"kê\" thùng vào tường.",
+   "example": {
+    "word": "けさ",
+    "romaji": "kesa",
+    "meaningVi": "sáng nay"
+   },
+   "pairId": "n5k-ケ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-こ",
+   "char": "こ",
+   "romaji": "ko",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-か",
+   "hintVi": "Hai nét nằm như hai con cá \"cô\" đơn bơi song song.",
+   "example": {
+    "word": "こえ",
+    "romaji": "koe",
+    "meaningVi": "giọng nói"
+   },
+   "pairId": "n5k-コ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-さ",
+   "char": "さ",
+   "romaji": "sa",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-さ",
+   "hintVi": "Giống き nhưng ít hơn một gạch ngang.",
+   "example": {
+    "word": "さかな",
+    "romaji": "sakana",
+    "meaningVi": "cá"
+   },
+   "pairId": "n5k-サ",
+   "similarIds": [
+    "n5k-き",
+    "n5k-ち"
+   ]
+  },
+  {
+   "id": "n5k-し",
+   "char": "し",
+   "romaji": "shi",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-さ",
+   "hintVi": "Lưỡi câu cá thả xuống: \"xì\", cá cắn câu.",
+   "example": {
+    "word": "しお",
+    "romaji": "shio",
+    "meaningVi": "muối"
+   },
+   "pairId": "n5k-シ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-す",
+   "char": "す",
+   "romaji": "su",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-さ",
+   "hintVi": "Sợi dây có thắt nút rồi thả xuống: cái \"xu\" treo dây.",
+   "example": {
+    "word": "すし",
+    "romaji": "sushi",
+    "meaningVi": "sushi"
+   },
+   "pairId": "n5k-ス",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-せ",
+   "char": "せ",
+   "romaji": "se",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-さ",
+   "hintVi": "Người mẹ bế con ngồi trên lòng.",
+   "example": {
+    "word": "せかい",
+    "romaji": "sekai",
+    "meaningVi": "thế giới"
+   },
+   "pairId": "n5k-セ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-そ",
+   "char": "そ",
+   "romaji": "so",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-さ",
+   "hintVi": "Đường gấp khúc chữ Z rồi vòng xuống: đường \"xo\" xoắn.",
+   "example": {
+    "word": "そら",
+    "romaji": "sora",
+    "meaningVi": "bầu trời"
+   },
+   "pairId": "n5k-ソ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-た",
+   "char": "た",
+   "romaji": "ta",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-た",
+   "hintVi": "Bên trái là chữ \"t\", bên phải là こ nhỏ: ghép lại thành \"ta\".",
+   "example": {
+    "word": "たまご",
+    "romaji": "tamago",
+    "meaningVi": "trứng"
+   },
+   "pairId": "n5k-タ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ち",
+   "char": "ち",
+   "romaji": "chi",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-た",
+   "hintVi": "Số 5 viết liền: \"chi\" năm đồng.",
+   "example": {
+    "word": "ちず",
+    "romaji": "chizu",
+    "meaningVi": "bản đồ"
+   },
+   "pairId": "n5k-チ",
+   "similarIds": [
+    "n5k-さ"
+   ]
+  },
+  {
+   "id": "n5k-つ",
+   "char": "つ",
+   "romaji": "tsu",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-た",
+   "hintVi": "Con sóng lớn cuộn lên: sóng thần tsunami.",
+   "example": {
+    "word": "つくえ",
+    "romaji": "tsukue",
+    "meaningVi": "cái bàn"
+   },
+   "pairId": "n5k-ツ",
+   "similarIds": [
+    "n5k-う"
+   ]
+  },
+  {
+   "id": "n5k-て",
+   "char": "て",
+   "romaji": "te",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-た",
+   "hintVi": "Bàn tay (て) chìa ra, cũng giống chữ T cong.",
+   "example": {
+    "word": "てがみ",
+    "romaji": "tegami",
+    "meaningVi": "lá thư"
+   },
+   "pairId": "n5k-テ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-と",
+   "char": "と",
+   "romaji": "to",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-た",
+   "hintVi": "Ngón chân (toe) bị cái gai đâm vào.",
+   "example": {
+    "word": "とり",
+    "romaji": "tori",
+    "meaningVi": "con chim"
+   },
+   "pairId": "n5k-ト",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-な",
+   "char": "な",
+   "romaji": "na",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-な",
+   "hintVi": "Người quỳ cầu nguyện trước cây thánh giá.",
+   "example": {
+    "word": "なつ",
+    "romaji": "natsu",
+    "meaningVi": "mùa hè"
+   },
+   "pairId": "n5k-ナ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-に",
+   "char": "に",
+   "romaji": "ni",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-な",
+   "hintVi": "Cây kim và sợi chỉ: \"ni\" là chữ い thêm số hai.",
+   "example": {
+    "word": "にく",
+    "romaji": "niku",
+    "meaningVi": "thịt"
+   },
+   "pairId": "n5k-ニ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぬ",
+   "char": "ぬ",
+   "romaji": "nu",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-な",
+   "hintVi": "Sợi mì xoắn có nút ở cuối: \"nui\" cuộn tròn.",
+   "example": {
+    "word": "いぬ",
+    "romaji": "inu",
+    "meaningVi": "con chó"
+   },
+   "pairId": "n5k-ヌ",
+   "similarIds": [
+    "n5k-め"
+   ]
+  },
+  {
+   "id": "n5k-ね",
+   "char": "ね",
+   "romaji": "ne",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-な",
+   "hintVi": "Con mèo (neko) cuộn đuôi ở góc phải.",
+   "example": {
+    "word": "ねこ",
+    "romaji": "neko",
+    "meaningVi": "con mèo"
+   },
+   "pairId": "n5k-ネ",
+   "similarIds": [
+    "n5k-れ",
+    "n5k-わ"
+   ]
+  },
+  {
+   "id": "n5k-の",
+   "char": "の",
+   "romaji": "no",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-な",
+   "hintVi": "Biển cấm: \"no!\"",
+   "example": {
+    "word": "のみもの",
+    "romaji": "nomimono",
+    "meaningVi": "đồ uống"
+   },
+   "pairId": "n5k-ノ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-は",
+   "char": "は",
+   "romaji": "ha",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-は",
+   "hintVi": "Nhìn ra chữ \"H\" và \"a\" đứng cạnh nhau.",
+   "example": {
+    "word": "はな",
+    "romaji": "hana",
+    "meaningVi": "hoa"
+   },
+   "pairId": "n5k-ハ",
+   "similarIds": [
+    "n5k-ほ"
+   ]
+  },
+  {
+   "id": "n5k-ひ",
+   "char": "ひ",
+   "romaji": "hi",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-は",
+   "hintVi": "Cái miệng cười rộng: \"hi hi\".",
+   "example": {
+    "word": "ひと",
+    "romaji": "hito",
+    "meaningVi": "người"
+   },
+   "pairId": "n5k-ヒ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ふ",
+   "char": "ふ",
+   "romaji": "fu",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-は",
+   "hintVi": "Ngọn núi Phú Sĩ (Fuji) có mây hai bên.",
+   "example": {
+    "word": "ふゆ",
+    "romaji": "fuyu",
+    "meaningVi": "mùa đông"
+   },
+   "pairId": "n5k-フ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-へ",
+   "char": "へ",
+   "romaji": "he",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-は",
+   "hintVi": "Ngọn đồi thấp, hai bảng chữ viết như nhau.",
+   "example": {
+    "word": "へや",
+    "romaji": "heya",
+    "meaningVi": "căn phòng"
+   },
+   "pairId": "n5k-ヘ",
+   "similarIds": [
+    "n5k-く"
+   ]
+  },
+  {
+   "id": "n5k-ほ",
+   "char": "ほ",
+   "romaji": "ho",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-は",
+   "hintVi": "Giống は nhưng có thêm một gạch ngang trên đầu.",
+   "example": {
+    "word": "ほん",
+    "romaji": "hon",
+    "meaningVi": "quyển sách"
+   },
+   "pairId": "n5k-ホ",
+   "similarIds": [
+    "n5k-は"
+   ]
+  },
+  {
+   "id": "n5k-ま",
+   "char": "ま",
+   "romaji": "ma",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-ま",
+   "hintVi": "Hai gạch ngang và một vòng xoắn bên dưới: \"ma\" thuật.",
+   "example": {
+    "word": "まど",
+    "romaji": "mado",
+    "meaningVi": "cửa sổ"
+   },
+   "pairId": "n5k-マ",
+   "similarIds": [
+    "n5k-も"
+   ]
+  },
+  {
+   "id": "n5k-み",
+   "char": "み",
+   "romaji": "mi",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-ま",
+   "hintVi": "Giống số 21: mi là hai mươi mốt tuổi.",
+   "example": {
+    "word": "みず",
+    "romaji": "mizu",
+    "meaningVi": "nước"
+   },
+   "pairId": "n5k-ミ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-む",
+   "char": "む",
+   "romaji": "mu",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-ま",
+   "hintVi": "Con bò kêu \"mu\", có đuôi và đôi mắt bên phải.",
+   "example": {
+    "word": "むし",
+    "romaji": "mushi",
+    "meaningVi": "côn trùng"
+   },
+   "pairId": "n5k-ム",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-め",
+   "char": "め",
+   "romaji": "me",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-ま",
+   "hintVi": "Con mắt (め) có đường kẻ xuyên qua, không có nút cuối như ぬ.",
+   "example": {
+    "word": "めがね",
+    "romaji": "megane",
+    "meaningVi": "kính mắt"
+   },
+   "pairId": "n5k-メ",
+   "similarIds": [
+    "n5k-ぬ"
+   ]
+  },
+  {
+   "id": "n5k-も",
+   "char": "も",
+   "romaji": "mo",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-ま",
+   "hintVi": "Lưỡi câu có hai con mồi: câu được \"more\" cá.",
+   "example": {
+    "word": "もり",
+    "romaji": "mori",
+    "meaningVi": "khu rừng"
+   },
+   "pairId": "n5k-モ",
+   "similarIds": [
+    "n5k-ま"
+   ]
+  },
+  {
+   "id": "n5k-や",
+   "char": "や",
+   "romaji": "ya",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-や",
+   "hintVi": "Con bò Tây Tạng (yak) có sừng.",
+   "example": {
+    "word": "やま",
+    "romaji": "yama",
+    "meaningVi": "ngọn núi"
+   },
+   "pairId": "n5k-ヤ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ゆ",
+   "char": "ゆ",
+   "romaji": "yu",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-や",
+   "hintVi": "Con cá đang bơi, có một nét xuyên qua: \"you\" cá.",
+   "example": {
+    "word": "ゆき",
+    "romaji": "yuki",
+    "meaningVi": "tuyết"
+   },
+   "pairId": "n5k-ユ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-よ",
+   "char": "よ",
+   "romaji": "yo",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-や",
+   "hintVi": "Người vẫy ngón tay cái xin đi nhờ: \"yo!\"",
+   "example": {
+    "word": "よる",
+    "romaji": "yoru",
+    "meaningVi": "buổi tối"
+   },
+   "pairId": "n5k-ヨ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ら",
+   "char": "ら",
+   "romaji": "ra",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-ら",
+   "hintVi": "Chú thỏ (rabbit) ngồi, có cái tai ở trên.",
+   "example": {
+    "word": "さくら",
+    "romaji": "sakura",
+    "meaningVi": "hoa anh đào"
+   },
+   "pairId": "n5k-ラ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-り",
+   "char": "り",
+   "romaji": "ri",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-ら",
+   "hintVi": "Hai dải ruy băng (ribbon) thả xuống.",
+   "example": {
+    "word": "りんご",
+    "romaji": "ringo",
+    "meaningVi": "quả táo"
+   },
+   "pairId": "n5k-リ",
+   "similarIds": [
+    "n5k-い"
+   ]
+  },
+  {
+   "id": "n5k-る",
+   "char": "る",
+   "romaji": "ru",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-ら",
+   "hintVi": "Giống số 3 có vòng nhỏ ở cuối: \"ru\" ngủ trong nôi.",
+   "example": {
+    "word": "くるま",
+    "romaji": "kuruma",
+    "meaningVi": "ô tô"
+   },
+   "pairId": "n5k-ル",
+   "similarIds": [
+    "n5k-ろ"
+   ]
+  },
+  {
+   "id": "n5k-れ",
+   "char": "れ",
+   "romaji": "re",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-ら",
+   "hintVi": "Người quỳ rồi hất chân ra ngoài, đuôi cong ra.",
+   "example": {
+    "word": "れきし",
+    "romaji": "rekishi",
+    "meaningVi": "lịch sử"
+   },
+   "pairId": "n5k-レ",
+   "similarIds": [
+    "n5k-ね",
+    "n5k-わ"
+   ]
+  },
+  {
+   "id": "n5k-ろ",
+   "char": "ろ",
+   "romaji": "ro",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-ら",
+   "hintVi": "Giống số 3, giống る nhưng không có vòng ở cuối.",
+   "example": {
+    "word": "いろ",
+    "romaji": "iro",
+    "meaningVi": "màu sắc"
+   },
+   "pairId": "n5k-ロ",
+   "similarIds": [
+    "n5k-る"
+   ]
+  },
+  {
+   "id": "n5k-わ",
+   "char": "わ",
+   "romaji": "wa",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-わ",
+   "hintVi": "Giống ね và れ nhưng đuôi cong tròn vào trong: ong \"wasp\" bay vòng.",
+   "example": {
+    "word": "わたし",
+    "romaji": "watashi",
+    "meaningVi": "tôi"
+   },
+   "pairId": "n5k-ワ",
+   "similarIds": [
+    "n5k-ね",
+    "n5k-れ"
+   ]
+  },
+  {
+   "id": "n5k-を",
+   "char": "を",
+   "romaji": "o",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-わ",
+   "hintVi": "Chỉ dùng làm trợ từ, đọc là \"o\": người bước qua vũng nước kêu \"ồ\".",
+   "example": {
+    "word": "ほんを よむ",
+    "romaji": "hon o yomu",
+    "meaningVi": "đọc sách"
+   },
+   "pairId": "n5k-ヲ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ん",
+   "char": "ん",
+   "romaji": "n",
+   "script": "hiragana",
+   "kind": "base",
+   "groupId": "n5kg-わ",
+   "hintVi": "Giống chữ \"n\" viết tay.",
+   "example": {
+    "word": "にほん",
+    "romaji": "nihon",
+    "meaningVi": "Nhật Bản"
+   },
+   "pairId": "n5k-ン",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-が",
+   "char": "が",
+   "romaji": "ga",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-が",
+   "hintVi": "か + hai chấm",
+   "example": {
+    "word": "がくせい",
+    "romaji": "gakusei",
+    "meaningVi": "học sinh"
+   },
+   "pairId": "n5k-ガ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぎ",
+   "char": "ぎ",
+   "romaji": "gi",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-が",
+   "hintVi": "き + hai chấm",
+   "example": {
+    "word": "かぎ",
+    "romaji": "kagi",
+    "meaningVi": "chìa khóa"
+   },
+   "pairId": "n5k-ギ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぐ",
+   "char": "ぐ",
+   "romaji": "gu",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-が",
+   "hintVi": "く + hai chấm",
+   "example": {
+    "word": "かぐ",
+    "romaji": "kagu",
+    "meaningVi": "đồ nội thất"
+   },
+   "pairId": "n5k-グ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-げ",
+   "char": "げ",
+   "romaji": "ge",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-が",
+   "hintVi": "け + hai chấm",
+   "example": {
+    "word": "げんき",
+    "romaji": "genki",
+    "meaningVi": "khỏe mạnh"
+   },
+   "pairId": "n5k-ゲ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ご",
+   "char": "ご",
+   "romaji": "go",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-が",
+   "hintVi": "こ + hai chấm",
+   "example": {
+    "word": "ごはん",
+    "romaji": "gohan",
+    "meaningVi": "cơm"
+   },
+   "pairId": "n5k-ゴ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ざ",
+   "char": "ざ",
+   "romaji": "za",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ざ",
+   "hintVi": "さ + hai chấm",
+   "example": {
+    "word": "ざっし",
+    "romaji": "zasshi",
+    "meaningVi": "tạp chí"
+   },
+   "pairId": "n5k-ザ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-じ",
+   "char": "じ",
+   "romaji": "ji",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ざ",
+   "hintVi": "し + hai chấm",
+   "example": {
+    "word": "じかん",
+    "romaji": "jikan",
+    "meaningVi": "thời gian"
+   },
+   "pairId": "n5k-ジ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ず",
+   "char": "ず",
+   "romaji": "zu",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ざ",
+   "hintVi": "す + hai chấm",
+   "example": {
+    "word": "みず",
+    "romaji": "mizu",
+    "meaningVi": "nước"
+   },
+   "pairId": "n5k-ズ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぜ",
+   "char": "ぜ",
+   "romaji": "ze",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ざ",
+   "hintVi": "せ + hai chấm",
+   "example": {
+    "word": "かぜ",
+    "romaji": "kaze",
+    "meaningVi": "gió"
+   },
+   "pairId": "n5k-ゼ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぞ",
+   "char": "ぞ",
+   "romaji": "zo",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ざ",
+   "hintVi": "そ + hai chấm",
+   "example": {
+    "word": "かぞく",
+    "romaji": "kazoku",
+    "meaningVi": "gia đình"
+   },
+   "pairId": "n5k-ゾ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-だ",
+   "char": "だ",
+   "romaji": "da",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-だ",
+   "hintVi": "た + hai chấm",
+   "example": {
+    "word": "だれ",
+    "romaji": "dare",
+    "meaningVi": "ai"
+   },
+   "pairId": "n5k-ダ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぢ",
+   "char": "ぢ",
+   "romaji": "ji",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-だ",
+   "hintVi": "ち + hai chấm, đọc như じ, hiếm gặp",
+   "example": {
+    "word": "はなぢ",
+    "romaji": "hanaji",
+    "meaningVi": "chảy máu cam"
+   },
+   "pairId": "n5k-ヂ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-づ",
+   "char": "づ",
+   "romaji": "zu",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-だ",
+   "hintVi": "つ + hai chấm, đọc như ず",
+   "example": {
+    "word": "つづく",
+    "romaji": "tsuzuku",
+    "meaningVi": "tiếp tục"
+   },
+   "pairId": "n5k-ヅ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-で",
+   "char": "で",
+   "romaji": "de",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-だ",
+   "hintVi": "て + hai chấm",
+   "example": {
+    "word": "でんしゃ",
+    "romaji": "densha",
+    "meaningVi": "tàu điện"
+   },
+   "pairId": "n5k-デ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ど",
+   "char": "ど",
+   "romaji": "do",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-だ",
+   "hintVi": "と + hai chấm",
+   "example": {
+    "word": "どこ",
+    "romaji": "doko",
+    "meaningVi": "ở đâu"
+   },
+   "pairId": "n5k-ド",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ば",
+   "char": "ば",
+   "romaji": "ba",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ば",
+   "hintVi": "は + hai chấm",
+   "example": {
+    "word": "かばん",
+    "romaji": "kaban",
+    "meaningVi": "cặp"
+   },
+   "pairId": "n5k-バ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-び",
+   "char": "び",
+   "romaji": "bi",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ば",
+   "hintVi": "ひ + hai chấm",
+   "example": {
+    "word": "びょうき",
+    "romaji": "byouki",
+    "meaningVi": "bệnh"
+   },
+   "pairId": "n5k-ビ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぶ",
+   "char": "ぶ",
+   "romaji": "bu",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ば",
+   "hintVi": "ふ + hai chấm",
+   "example": {
+    "word": "ぶた",
+    "romaji": "buta",
+    "meaningVi": "con lợn"
+   },
+   "pairId": "n5k-ブ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-べ",
+   "char": "べ",
+   "romaji": "be",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ば",
+   "hintVi": "へ + hai chấm",
+   "example": {
+    "word": "べんり",
+    "romaji": "benri",
+    "meaningVi": "tiện lợi"
+   },
+   "pairId": "n5k-ベ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぼ",
+   "char": "ぼ",
+   "romaji": "bo",
+   "script": "hiragana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ば",
+   "hintVi": "ほ + hai chấm",
+   "example": {
+    "word": "ぼうし",
+    "romaji": "boushi",
+    "meaningVi": "mũ"
+   },
+   "pairId": "n5k-ボ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぱ",
+   "char": "ぱ",
+   "romaji": "pa",
+   "script": "hiragana",
+   "kind": "handakuten",
+   "groupId": "n5kg-ぱ",
+   "hintVi": "は + vòng tròn",
+   "example": {
+    "word": "かんぱい",
+    "romaji": "kanpai",
+    "meaningVi": "cạn ly"
+   },
+   "pairId": "n5k-パ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぴ",
+   "char": "ぴ",
+   "romaji": "pi",
+   "script": "hiragana",
+   "kind": "handakuten",
+   "groupId": "n5kg-ぱ",
+   "hintVi": "ひ + vòng tròn",
+   "example": {
+    "word": "えんぴつ",
+    "romaji": "enpitsu",
+    "meaningVi": "bút chì"
+   },
+   "pairId": "n5k-ピ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぷ",
+   "char": "ぷ",
+   "romaji": "pu",
+   "script": "hiragana",
+   "kind": "handakuten",
+   "groupId": "n5kg-ぱ",
+   "hintVi": "ふ + vòng tròn",
+   "example": {
+    "word": "きっぷ",
+    "romaji": "kippu",
+    "meaningVi": "vé"
+   },
+   "pairId": "n5k-プ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぺ",
+   "char": "ぺ",
+   "romaji": "pe",
+   "script": "hiragana",
+   "kind": "handakuten",
+   "groupId": "n5kg-ぱ",
+   "hintVi": "へ + vòng tròn",
+   "example": {
+    "word": "ぺこぺこ",
+    "romaji": "pekopeko",
+    "meaningVi": "đói meo"
+   },
+   "pairId": "n5k-ペ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぽ",
+   "char": "ぽ",
+   "romaji": "po",
+   "script": "hiragana",
+   "kind": "handakuten",
+   "groupId": "n5kg-ぱ",
+   "hintVi": "ほ + vòng tròn",
+   "example": {
+    "word": "さんぽ",
+    "romaji": "sanpo",
+    "meaningVi": "đi dạo"
+   },
+   "pairId": "n5k-ポ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-きゃ",
+   "char": "きゃ",
+   "romaji": "kya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-きゃ",
+   "hintVi": "き + ゃ nhỏ, đọc liền một âm",
+   "example": {
+    "word": "おきゃくさん",
+    "romaji": "okyakusan",
+    "meaningVi": "khách"
+   },
+   "pairId": "n5k-キャ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-きゅ",
+   "char": "きゅ",
+   "romaji": "kyu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-きゃ",
+   "hintVi": "き + ゅ nhỏ",
+   "example": {
+    "word": "きゅうり",
+    "romaji": "kyuuri",
+    "meaningVi": "dưa chuột"
+   },
+   "pairId": "n5k-キュ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-きょ",
+   "char": "きょ",
+   "romaji": "kyo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-きゃ",
+   "hintVi": "き + ょ nhỏ",
+   "example": {
+    "word": "きょう",
+    "romaji": "kyou",
+    "meaningVi": "hôm nay"
+   },
+   "pairId": "n5k-キョ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぎゃ",
+   "char": "ぎゃ",
+   "romaji": "gya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-きゃ",
+   "hintVi": "ぎ + ゃ nhỏ",
+   "example": {
+    "word": "ぎゃく",
+    "romaji": "gyaku",
+    "meaningVi": "ngược lại"
+   },
+   "pairId": "n5k-ギャ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぎゅ",
+   "char": "ぎゅ",
+   "romaji": "gyu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-きゃ",
+   "hintVi": "ぎ + ゅ nhỏ",
+   "example": {
+    "word": "ぎゅうにゅう",
+    "romaji": "gyuunyuu",
+    "meaningVi": "sữa bò"
+   },
+   "pairId": "n5k-ギュ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぎょ",
+   "char": "ぎょ",
+   "romaji": "gyo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-きゃ",
+   "hintVi": "ぎ + ょ nhỏ",
+   "example": {
+    "word": "きんぎょ",
+    "romaji": "kingyo",
+    "meaningVi": "cá vàng"
+   },
+   "pairId": "n5k-ギョ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-しゃ",
+   "char": "しゃ",
+   "romaji": "sha",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-しゃ",
+   "hintVi": "し + ゃ nhỏ",
+   "example": {
+    "word": "しゃしん",
+    "romaji": "shashin",
+    "meaningVi": "bức ảnh"
+   },
+   "pairId": "n5k-シャ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-しゅ",
+   "char": "しゅ",
+   "romaji": "shu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-しゃ",
+   "hintVi": "し + ゅ nhỏ",
+   "example": {
+    "word": "しゅくだい",
+    "romaji": "shukudai",
+    "meaningVi": "bài tập"
+   },
+   "pairId": "n5k-シュ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-しょ",
+   "char": "しょ",
+   "romaji": "sho",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-しゃ",
+   "hintVi": "し + ょ nhỏ",
+   "example": {
+    "word": "じしょ",
+    "romaji": "jisho",
+    "meaningVi": "từ điển"
+   },
+   "pairId": "n5k-ショ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-じゃ",
+   "char": "じゃ",
+   "romaji": "ja",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-しゃ",
+   "hintVi": "じ + ゃ nhỏ",
+   "example": {
+    "word": "じゃま",
+    "romaji": "jama",
+    "meaningVi": "vướng, cản trở"
+   },
+   "pairId": "n5k-ジャ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-じゅ",
+   "char": "じゅ",
+   "romaji": "ju",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-しゃ",
+   "hintVi": "じ + ゅ nhỏ",
+   "example": {
+    "word": "じゅぎょう",
+    "romaji": "jugyou",
+    "meaningVi": "giờ học"
+   },
+   "pairId": "n5k-ジュ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-じょ",
+   "char": "じょ",
+   "romaji": "jo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-しゃ",
+   "hintVi": "じ + ょ nhỏ",
+   "example": {
+    "word": "じょうず",
+    "romaji": "jouzu",
+    "meaningVi": "giỏi"
+   },
+   "pairId": "n5k-ジョ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ちゃ",
+   "char": "ちゃ",
+   "romaji": "cha",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ちゃ",
+   "hintVi": "ち + ゃ nhỏ",
+   "example": {
+    "word": "おちゃ",
+    "romaji": "ocha",
+    "meaningVi": "trà"
+   },
+   "pairId": "n5k-チャ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ちゅ",
+   "char": "ちゅ",
+   "romaji": "chu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ちゃ",
+   "hintVi": "ち + ゅ nhỏ",
+   "example": {
+    "word": "ちゅうごく",
+    "romaji": "chuugoku",
+    "meaningVi": "Trung Quốc"
+   },
+   "pairId": "n5k-チュ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ちょ",
+   "char": "ちょ",
+   "romaji": "cho",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ちゃ",
+   "hintVi": "ち + ょ nhỏ",
+   "example": {
+    "word": "ちょっと",
+    "romaji": "chotto",
+    "meaningVi": "một chút"
+   },
+   "pairId": "n5k-チョ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-にゃ",
+   "char": "にゃ",
+   "romaji": "nya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ちゃ",
+   "hintVi": "に + ゃ nhỏ",
+   "example": {
+    "word": "にゃあ",
+    "romaji": "nyaa",
+    "meaningVi": "meo (tiếng mèo)"
+   },
+   "pairId": "n5k-ニャ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-にゅ",
+   "char": "にゅ",
+   "romaji": "nyu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ちゃ",
+   "hintVi": "に + ゅ nhỏ",
+   "example": {
+    "word": "にゅういん",
+    "romaji": "nyuuin",
+    "meaningVi": "nhập viện"
+   },
+   "pairId": "n5k-ニュ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-にょ",
+   "char": "にょ",
+   "romaji": "nyo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ちゃ",
+   "hintVi": "に + ょ nhỏ",
+   "example": {
+    "word": "にょうぼう",
+    "romaji": "nyoubou",
+    "meaningVi": "vợ (cách nói cũ)"
+   },
+   "pairId": "n5k-ニョ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ひゃ",
+   "char": "ひゃ",
+   "romaji": "hya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ひゃ",
+   "hintVi": "ひ + ゃ nhỏ",
+   "example": {
+    "word": "ひゃく",
+    "romaji": "hyaku",
+    "meaningVi": "một trăm"
+   },
+   "pairId": "n5k-ヒャ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ひゅ",
+   "char": "ひゅ",
+   "romaji": "hyu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ひゃ",
+   "hintVi": "ひ + ゅ nhỏ",
+   "example": {
+    "word": "ひゅうひゅう",
+    "romaji": "hyuuhyuu",
+    "meaningVi": "vù vù (gió)"
+   },
+   "pairId": "n5k-ヒュ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ひょ",
+   "char": "ひょ",
+   "romaji": "hyo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ひゃ",
+   "hintVi": "ひ + ょ nhỏ",
+   "example": {
+    "word": "ひょう",
+    "romaji": "hyou",
+    "meaningVi": "cái bảng"
+   },
+   "pairId": "n5k-ヒョ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-びゃ",
+   "char": "びゃ",
+   "romaji": "bya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ひゃ",
+   "hintVi": "び + ゃ nhỏ",
+   "example": {
+    "word": "さんびゃく",
+    "romaji": "sanbyaku",
+    "meaningVi": "ba trăm"
+   },
+   "pairId": "n5k-ビャ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-びゅ",
+   "char": "びゅ",
+   "romaji": "byu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ひゃ",
+   "hintVi": "び + ゅ nhỏ",
+   "example": {
+    "word": "びゅうびゅう",
+    "romaji": "byuubyuu",
+    "meaningVi": "vù vù (gió mạnh)"
+   },
+   "pairId": "n5k-ビュ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-びょ",
+   "char": "びょ",
+   "romaji": "byo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ひゃ",
+   "hintVi": "び + ょ nhỏ",
+   "example": {
+    "word": "びょういん",
+    "romaji": "byouin",
+    "meaningVi": "bệnh viện"
+   },
+   "pairId": "n5k-ビョ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぴゃ",
+   "char": "ぴゃ",
+   "romaji": "pya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ひゃ",
+   "hintVi": "ぴ + ゃ nhỏ",
+   "example": {
+    "word": "ろっぴゃく",
+    "romaji": "roppyaku",
+    "meaningVi": "sáu trăm"
+   },
+   "pairId": "n5k-ピャ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぴゅ",
+   "char": "ぴゅ",
+   "romaji": "pyu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ひゃ",
+   "hintVi": "ぴ + ゅ nhỏ",
+   "example": {
+    "word": "ぴゅうぴゅう",
+    "romaji": "pyuupyuu",
+    "meaningVi": "vù vù (gió rít)"
+   },
+   "pairId": "n5k-ピュ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ぴょ",
+   "char": "ぴょ",
+   "romaji": "pyo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-ひゃ",
+   "hintVi": "ぴ + ょ nhỏ",
+   "example": {
+    "word": "ぴょんぴょん",
+    "romaji": "pyonpyon",
+    "meaningVi": "nhảy tung tăng"
+   },
+   "pairId": "n5k-ピョ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-みゃ",
+   "char": "みゃ",
+   "romaji": "mya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-みゃ",
+   "hintVi": "み + ゃ nhỏ",
+   "example": {
+    "word": "みゃく",
+    "romaji": "myaku",
+    "meaningVi": "mạch đập"
+   },
+   "pairId": "n5k-ミャ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-みゅ",
+   "char": "みゅ",
+   "romaji": "myu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-みゃ",
+   "hintVi": "み + ゅ nhỏ, chủ yếu gặp ở katakana",
+   "example": null,
+   "pairId": "n5k-ミュ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-みょ",
+   "char": "みょ",
+   "romaji": "myo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-みゃ",
+   "hintVi": "み + ょ nhỏ",
+   "example": {
+    "word": "みょうじ",
+    "romaji": "myouji",
+    "meaningVi": "họ (tên)"
+   },
+   "pairId": "n5k-ミョ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-りゃ",
+   "char": "りゃ",
+   "romaji": "rya",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-みゃ",
+   "hintVi": "り + ゃ nhỏ",
+   "example": {
+    "word": "りゃく",
+    "romaji": "ryaku",
+    "meaningVi": "viết tắt"
+   },
+   "pairId": "n5k-リャ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-りゅ",
+   "char": "りゅ",
+   "romaji": "ryu",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-みゃ",
+   "hintVi": "り + ゅ nhỏ",
+   "example": {
+    "word": "りゅうがくせい",
+    "romaji": "ryuugakusei",
+    "meaningVi": "du học sinh"
+   },
+   "pairId": "n5k-リュ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-りょ",
+   "char": "りょ",
+   "romaji": "ryo",
+   "script": "hiragana",
+   "kind": "yoon",
+   "groupId": "n5kg-みゃ",
+   "hintVi": "り + ょ nhỏ",
+   "example": {
+    "word": "りょこう",
+    "romaji": "ryokou",
+    "meaningVi": "du lịch"
+   },
+   "pairId": "n5k-リョ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ア",
+   "char": "ア",
+   "romaji": "a",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ア",
+   "hintVi": "Như lưỡi rìu bổ xuống: \"Á!\"",
+   "example": {
+    "word": "アイス",
+    "romaji": "aisu",
+    "meaningVi": "kem"
+   },
+   "pairId": "n5k-あ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-イ",
+   "char": "イ",
+   "romaji": "i",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ア",
+   "hintVi": "Người đứng dựa cột, một nét xiên một nét thẳng.",
+   "example": {
+    "word": "イタリア",
+    "romaji": "itaria",
+    "meaningVi": "nước Ý"
+   },
+   "pairId": "n5k-い",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ウ",
+   "char": "ウ",
+   "romaji": "u",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ア",
+   "hintVi": "Mái nhà có ống khói, gió thổi \"u u\".",
+   "example": {
+    "word": "ウール",
+    "romaji": "uuru",
+    "meaningVi": "len"
+   },
+   "pairId": "n5k-う",
+   "similarIds": [
+    "n5k-ワ"
+   ]
+  },
+  {
+   "id": "n5k-エ",
+   "char": "エ",
+   "romaji": "e",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ア",
+   "hintVi": "Hình thanh thép chữ I nằm: khung thang máy エレベーター.",
+   "example": {
+    "word": "エアコン",
+    "romaji": "eakon",
+    "meaningVi": "máy điều hòa"
+   },
+   "pairId": "n5k-え",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-オ",
+   "char": "オ",
+   "romaji": "o",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ア",
+   "hintVi": "Người dang tay đứng một chân: \"ồ, giữ thăng bằng!\"",
+   "example": {
+    "word": "オレンジ",
+    "romaji": "orenji",
+    "meaningVi": "quả cam"
+   },
+   "pairId": "n5k-お",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-カ",
+   "char": "カ",
+   "romaji": "ka",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-カ",
+   "hintVi": "Chính là か bỏ mảnh bắn ra.",
+   "example": {
+    "word": "カメラ",
+    "romaji": "kamera",
+    "meaningVi": "máy ảnh"
+   },
+   "pairId": "n5k-か",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-キ",
+   "char": "キ",
+   "romaji": "ki",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-カ",
+   "hintVi": "Phần răng chìa khóa của き.",
+   "example": {
+    "word": "キー",
+    "romaji": "kii",
+    "meaningVi": "phím, chìa khóa"
+   },
+   "pairId": "n5k-き",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ク",
+   "char": "ク",
+   "romaji": "ku",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-カ",
+   "hintVi": "Cái mũ đầu bếp nghiêng, gần giống chữ タ thiếu nét.",
+   "example": {
+    "word": "クラス",
+    "romaji": "kurasu",
+    "meaningVi": "lớp học"
+   },
+   "pairId": "n5k-く",
+   "similarIds": [
+    "n5k-タ",
+    "n5k-ケ"
+   ]
+  },
+  {
+   "id": "n5k-ケ",
+   "char": "ケ",
+   "romaji": "ke",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-カ",
+   "hintVi": "Chữ K bị nghiêng.",
+   "example": {
+    "word": "ケーキ",
+    "romaji": "keeki",
+    "meaningVi": "bánh ngọt"
+   },
+   "pairId": "n5k-け",
+   "similarIds": [
+    "n5k-ク"
+   ]
+  },
+  {
+   "id": "n5k-コ",
+   "char": "コ",
+   "romaji": "ko",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-カ",
+   "hintVi": "Góc vuông mở bên trái: hai góc của cái hộp.",
+   "example": {
+    "word": "コーヒー",
+    "romaji": "koohii",
+    "meaningVi": "cà phê"
+   },
+   "pairId": "n5k-こ",
+   "similarIds": [
+    "n5k-ユ"
+   ]
+  },
+  {
+   "id": "n5k-サ",
+   "char": "サ",
+   "romaji": "sa",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-サ",
+   "hintVi": "Hàng rào hai cọc dựng giữa \"sa\" mạc.",
+   "example": {
+    "word": "サラダ",
+    "romaji": "sarada",
+    "meaningVi": "sa lát"
+   },
+   "pairId": "n5k-さ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-シ",
+   "char": "シ",
+   "romaji": "shi",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-サ",
+   "hintVi": "Mặt cười: hai nét ngắn nằm ngang xếp chồng, nét dài hất từ dưới lên.",
+   "example": {
+    "word": "シャツ",
+    "romaji": "shatsu",
+    "meaningVi": "áo sơ mi"
+   },
+   "pairId": "n5k-し",
+   "similarIds": [
+    "n5k-ツ"
+   ]
+  },
+  {
+   "id": "n5k-ス",
+   "char": "ス",
+   "romaji": "su",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-サ",
+   "hintVi": "Người trượt tuyết đang xoạc chân: ski đọc là スキー.",
+   "example": {
+    "word": "スキー",
+    "romaji": "sukii",
+    "meaningVi": "trượt tuyết"
+   },
+   "pairId": "n5k-す",
+   "similarIds": [
+    "n5k-ヌ"
+   ]
+  },
+  {
+   "id": "n5k-セ",
+   "char": "セ",
+   "romaji": "se",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-サ",
+   "hintVi": "Giống せ viết vội, bỏ một nét.",
+   "example": {
+    "word": "セーター",
+    "romaji": "seetaa",
+    "meaningVi": "áo len"
+   },
+   "pairId": "n5k-せ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ソ",
+   "char": "ソ",
+   "romaji": "so",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-サ",
+   "hintVi": "Một nét ngắn đứng, nét dài kéo từ trên xuống.",
+   "example": {
+    "word": "ソース",
+    "romaji": "soosu",
+    "meaningVi": "nước sốt"
+   },
+   "pairId": "n5k-そ",
+   "similarIds": [
+    "n5k-ン"
+   ]
+  },
+  {
+   "id": "n5k-タ",
+   "char": "タ",
+   "romaji": "ta",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-タ",
+   "hintVi": "Chữ ク thêm một gạch bên trong.",
+   "example": {
+    "word": "タクシー",
+    "romaji": "takushii",
+    "meaningVi": "taxi"
+   },
+   "pairId": "n5k-た",
+   "similarIds": [
+    "n5k-ク"
+   ]
+  },
+  {
+   "id": "n5k-チ",
+   "char": "チ",
+   "romaji": "chi",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-タ",
+   "hintVi": "Chữ nghìn (千) có đuôi cong.",
+   "example": {
+    "word": "チーズ",
+    "romaji": "chiizu",
+    "meaningVi": "phô mai"
+   },
+   "pairId": "n5k-ち",
+   "similarIds": [
+    "n5k-テ"
+   ]
+  },
+  {
+   "id": "n5k-ツ",
+   "char": "ツ",
+   "romaji": "tsu",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-タ",
+   "hintVi": "Hai nét ngắn đứng cạnh nhau, nét dài kéo từ trên xuống.",
+   "example": {
+    "word": "ツアー",
+    "romaji": "tsuaa",
+    "meaningVi": "chuyến tham quan"
+   },
+   "pairId": "n5k-つ",
+   "similarIds": [
+    "n5k-シ"
+   ]
+  },
+  {
+   "id": "n5k-テ",
+   "char": "テ",
+   "romaji": "te",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-タ",
+   "hintVi": "Cột ăng-ten ti vi: テレビ.",
+   "example": {
+    "word": "テレビ",
+    "romaji": "terebi",
+    "meaningVi": "ti vi"
+   },
+   "pairId": "n5k-て",
+   "similarIds": [
+    "n5k-チ"
+   ]
+  },
+  {
+   "id": "n5k-ト",
+   "char": "ト",
+   "romaji": "to",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-タ",
+   "hintVi": "Cột cây số có tấm biển nhỏ: đường đi \"tô\".",
+   "example": {
+    "word": "トイレ",
+    "romaji": "toire",
+    "meaningVi": "nhà vệ sinh"
+   },
+   "pairId": "n5k-と",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ナ",
+   "char": "ナ",
+   "romaji": "na",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ナ",
+   "hintVi": "Con dao cắm chéo: ナイフ.",
+   "example": {
+    "word": "ナイフ",
+    "romaji": "naifu",
+    "meaningVi": "con dao"
+   },
+   "pairId": "n5k-な",
+   "similarIds": [
+    "n5k-メ"
+   ]
+  },
+  {
+   "id": "n5k-ニ",
+   "char": "ニ",
+   "romaji": "ni",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ナ",
+   "hintVi": "Chính là số hai: ni (二).",
+   "example": {
+    "word": "ニュース",
+    "romaji": "nyuusu",
+    "meaningVi": "tin tức"
+   },
+   "pairId": "n5k-に",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ヌ",
+   "char": "ヌ",
+   "romaji": "nu",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ナ",
+   "hintVi": "Đôi đũa gắp sợi mì.",
+   "example": {
+    "word": "ヌードル",
+    "romaji": "nuudoru",
+    "meaningVi": "mì sợi"
+   },
+   "pairId": "n5k-ぬ",
+   "similarIds": [
+    "n5k-ス"
+   ]
+  },
+  {
+   "id": "n5k-ネ",
+   "char": "ネ",
+   "romaji": "ne",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ナ",
+   "hintVi": "Người đeo cà vạt: ネクタイ.",
+   "example": {
+    "word": "ネクタイ",
+    "romaji": "nekutai",
+    "meaningVi": "cà vạt"
+   },
+   "pairId": "n5k-ね",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ノ",
+   "char": "ノ",
+   "romaji": "no",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ナ",
+   "hintVi": "Một nét xiên duy nhất, phần nét của chữ の.",
+   "example": {
+    "word": "ノート",
+    "romaji": "nooto",
+    "meaningVi": "quyển vở"
+   },
+   "pairId": "n5k-の",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ハ",
+   "char": "ハ",
+   "romaji": "ha",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ハ",
+   "hintVi": "Hai nét tách ra như ria mép người cười \"ha ha\".",
+   "example": {
+    "word": "ハム",
+    "romaji": "hamu",
+    "meaningVi": "giăm bông"
+   },
+   "pairId": "n5k-は",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ヒ",
+   "char": "ヒ",
+   "romaji": "hi",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ハ",
+   "hintVi": "Người ngồi nghiêng cười khúc khích.",
+   "example": {
+    "word": "ヒーター",
+    "romaji": "hiitaa",
+    "meaningVi": "máy sưởi"
+   },
+   "pairId": "n5k-ひ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-フ",
+   "char": "フ",
+   "romaji": "fu",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ハ",
+   "hintVi": "Lá cờ (flag) bay về bên trái.",
+   "example": {
+    "word": "フォーク",
+    "romaji": "fooku",
+    "meaningVi": "cái nĩa"
+   },
+   "pairId": "n5k-ふ",
+   "similarIds": [
+    "n5k-ワ"
+   ]
+  },
+  {
+   "id": "n5k-ヘ",
+   "char": "ヘ",
+   "romaji": "he",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ハ",
+   "hintVi": "Giống hệt hiragana へ.",
+   "example": {
+    "word": "ヘルメット",
+    "romaji": "herumetto",
+    "meaningVi": "mũ bảo hiểm"
+   },
+   "pairId": "n5k-へ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ホ",
+   "char": "ホ",
+   "romaji": "ho",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ハ",
+   "hintVi": "Cây thánh giá tỏa sáng hai bên: \"hô\", thánh thiện.",
+   "example": {
+    "word": "ホテル",
+    "romaji": "hoteru",
+    "meaningVi": "khách sạn"
+   },
+   "pairId": "n5k-ほ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-マ",
+   "char": "マ",
+   "romaji": "ma",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-マ",
+   "hintVi": "Cái đầu nghiêng, giống chữ フ có thêm nét chấm chéo.",
+   "example": {
+    "word": "マスク",
+    "romaji": "masuku",
+    "meaningVi": "khẩu trang"
+   },
+   "pairId": "n5k-ま",
+   "similarIds": [
+    "n5k-ム"
+   ]
+  },
+  {
+   "id": "n5k-ミ",
+   "char": "ミ",
+   "romaji": "mi",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-マ",
+   "hintVi": "Ba nét song song: mi là ba (三).",
+   "example": {
+    "word": "ミルク",
+    "romaji": "miruku",
+    "meaningVi": "sữa"
+   },
+   "pairId": "n5k-み",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ム",
+   "char": "ム",
+   "romaji": "mu",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-マ",
+   "hintVi": "Cái mũi con bò kêu \"mu\".",
+   "example": {
+    "word": "ゲーム",
+    "romaji": "geemu",
+    "meaningVi": "trò chơi"
+   },
+   "pairId": "n5k-む",
+   "similarIds": [
+    "n5k-マ"
+   ]
+  },
+  {
+   "id": "n5k-メ",
+   "char": "メ",
+   "romaji": "me",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-マ",
+   "hintVi": "Dấu X đánh lên con mắt.",
+   "example": {
+    "word": "メニュー",
+    "romaji": "menyuu",
+    "meaningVi": "thực đơn"
+   },
+   "pairId": "n5k-め",
+   "similarIds": [
+    "n5k-ナ"
+   ]
+  },
+  {
+   "id": "n5k-モ",
+   "char": "モ",
+   "romaji": "mo",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-マ",
+   "hintVi": "Giống も nhưng không thò lên đầu.",
+   "example": {
+    "word": "メモ",
+    "romaji": "memo",
+    "meaningVi": "ghi chú"
+   },
+   "pairId": "n5k-も",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ヤ",
+   "char": "ヤ",
+   "romaji": "ya",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ヤ",
+   "hintVi": "Giống や viết gọn còn hai nét.",
+   "example": {
+    "word": "タイヤ",
+    "romaji": "taiya",
+    "meaningVi": "lốp xe"
+   },
+   "pairId": "n5k-や",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ユ",
+   "char": "ユ",
+   "romaji": "yu",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ヤ",
+   "hintVi": "Chiếc tàu ngầm có ống ngắm.",
+   "example": {
+    "word": "ユニーク",
+    "romaji": "yuniiku",
+    "meaningVi": "độc đáo"
+   },
+   "pairId": "n5k-ゆ",
+   "similarIds": [
+    "n5k-コ"
+   ]
+  },
+  {
+   "id": "n5k-ヨ",
+   "char": "ヨ",
+   "romaji": "yo",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ヤ",
+   "hintVi": "Chữ E viết ngược.",
+   "example": {
+    "word": "ヨーグルト",
+    "romaji": "yooguruto",
+    "meaningVi": "sữa chua"
+   },
+   "pairId": "n5k-よ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ラ",
+   "char": "ラ",
+   "romaji": "ra",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ラ",
+   "hintVi": "Giống chữ フ có thêm một gạch trên đầu.",
+   "example": {
+    "word": "ラーメン",
+    "romaji": "raamen",
+    "meaningVi": "mì ramen"
+   },
+   "pairId": "n5k-ら",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-リ",
+   "char": "リ",
+   "romaji": "ri",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ラ",
+   "hintVi": "Giống り nhưng thẳng và cứng hơn.",
+   "example": {
+    "word": "リボン",
+    "romaji": "ribon",
+    "meaningVi": "ruy băng"
+   },
+   "pairId": "n5k-り",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ル",
+   "char": "ル",
+   "romaji": "ru",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ラ",
+   "hintVi": "Rễ cây (root) tách làm hai.",
+   "example": {
+    "word": "ルール",
+    "romaji": "ruuru",
+    "meaningVi": "quy tắc"
+   },
+   "pairId": "n5k-る",
+   "similarIds": [
+    "n5k-レ"
+   ]
+  },
+  {
+   "id": "n5k-レ",
+   "char": "レ",
+   "romaji": "re",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ラ",
+   "hintVi": "Một nét như dấu tích.",
+   "example": {
+    "word": "レモン",
+    "romaji": "remon",
+    "meaningVi": "quả chanh"
+   },
+   "pairId": "n5k-れ",
+   "similarIds": [
+    "n5k-ル"
+   ]
+  },
+  {
+   "id": "n5k-ロ",
+   "char": "ロ",
+   "romaji": "ro",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ラ",
+   "hintVi": "Hình vuông: cái miệng mở ra.",
+   "example": {
+    "word": "ロボット",
+    "romaji": "robotto",
+    "meaningVi": "người máy"
+   },
+   "pairId": "n5k-ろ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ワ",
+   "char": "ワ",
+   "romaji": "wa",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ワ",
+   "hintVi": "Ly rượu vang (wine).",
+   "example": {
+    "word": "ワイン",
+    "romaji": "wain",
+    "meaningVi": "rượu vang"
+   },
+   "pairId": "n5k-わ",
+   "similarIds": [
+    "n5k-ウ",
+    "n5k-フ"
+   ]
+  },
+  {
+   "id": "n5k-ヲ",
+   "char": "ヲ",
+   "romaji": "o",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ワ",
+   "hintVi": "Rất hiếm gặp, chỉ cần nhận ra.",
+   "example": null,
+   "pairId": "n5k-を",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ン",
+   "char": "ン",
+   "romaji": "n",
+   "script": "katakana",
+   "kind": "base",
+   "groupId": "n5kg-ワ",
+   "hintVi": "Một nét ngắn nằm ngang, nét dài hất từ dưới lên: ngược với ソ.",
+   "example": {
+    "word": "パン",
+    "romaji": "pan",
+    "meaningVi": "bánh mì"
+   },
+   "pairId": "n5k-ん",
+   "similarIds": [
+    "n5k-ソ"
+   ]
+  },
+  {
+   "id": "n5k-ガ",
+   "char": "ガ",
+   "romaji": "ga",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ガ",
+   "hintVi": "カ + hai chấm",
+   "example": {
+    "word": "ガラス",
+    "romaji": "garasu",
+    "meaningVi": "thủy tinh"
+   },
+   "pairId": "n5k-が",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ギ",
+   "char": "ギ",
+   "romaji": "gi",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ガ",
+   "hintVi": "キ + hai chấm",
+   "example": {
+    "word": "ギター",
+    "romaji": "gitaa",
+    "meaningVi": "đàn ghi-ta"
+   },
+   "pairId": "n5k-ぎ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-グ",
+   "char": "グ",
+   "romaji": "gu",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ガ",
+   "hintVi": "ク + hai chấm",
+   "example": {
+    "word": "グラム",
+    "romaji": "guramu",
+    "meaningVi": "gam"
+   },
+   "pairId": "n5k-ぐ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ゲ",
+   "char": "ゲ",
+   "romaji": "ge",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ガ",
+   "hintVi": "ケ + hai chấm",
+   "example": {
+    "word": "ゲーム",
+    "romaji": "geemu",
+    "meaningVi": "trò chơi"
+   },
+   "pairId": "n5k-げ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ゴ",
+   "char": "ゴ",
+   "romaji": "go",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ガ",
+   "hintVi": "コ + hai chấm",
+   "example": {
+    "word": "ゴルフ",
+    "romaji": "gorufu",
+    "meaningVi": "gôn"
+   },
+   "pairId": "n5k-ご",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ザ",
+   "char": "ザ",
+   "romaji": "za",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ザ",
+   "hintVi": "サ + hai chấm",
+   "example": {
+    "word": "ピザ",
+    "romaji": "piza",
+    "meaningVi": "pizza"
+   },
+   "pairId": "n5k-ざ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ジ",
+   "char": "ジ",
+   "romaji": "ji",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ザ",
+   "hintVi": "シ + hai chấm",
+   "example": {
+    "word": "ジュース",
+    "romaji": "juusu",
+    "meaningVi": "nước ép"
+   },
+   "pairId": "n5k-じ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ズ",
+   "char": "ズ",
+   "romaji": "zu",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ザ",
+   "hintVi": "ス + hai chấm",
+   "example": {
+    "word": "ズボン",
+    "romaji": "zubon",
+    "meaningVi": "quần dài"
+   },
+   "pairId": "n5k-ず",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ゼ",
+   "char": "ゼ",
+   "romaji": "ze",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ザ",
+   "hintVi": "セ + hai chấm",
+   "example": {
+    "word": "ゼロ",
+    "romaji": "zero",
+    "meaningVi": "số không"
+   },
+   "pairId": "n5k-ぜ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ゾ",
+   "char": "ゾ",
+   "romaji": "zo",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ザ",
+   "hintVi": "ソ + hai chấm",
+   "example": {
+    "word": "ゾンビ",
+    "romaji": "zonbi",
+    "meaningVi": "xác sống"
+   },
+   "pairId": "n5k-ぞ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ダ",
+   "char": "ダ",
+   "romaji": "da",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ダ",
+   "hintVi": "タ + hai chấm",
+   "example": {
+    "word": "ダンス",
+    "romaji": "dansu",
+    "meaningVi": "nhảy"
+   },
+   "pairId": "n5k-だ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ヂ",
+   "char": "ヂ",
+   "romaji": "ji",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ダ",
+   "hintVi": "チ + hai chấm, hầu như không dùng",
+   "example": null,
+   "pairId": "n5k-ぢ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ヅ",
+   "char": "ヅ",
+   "romaji": "zu",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ダ",
+   "hintVi": "ツ + hai chấm, hầu như không dùng",
+   "example": null,
+   "pairId": "n5k-づ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-デ",
+   "char": "デ",
+   "romaji": "de",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ダ",
+   "hintVi": "テ + hai chấm",
+   "example": {
+    "word": "デパート",
+    "romaji": "depaato",
+    "meaningVi": "trung tâm thương mại"
+   },
+   "pairId": "n5k-で",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ド",
+   "char": "ド",
+   "romaji": "do",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-ダ",
+   "hintVi": "ト + hai chấm",
+   "example": {
+    "word": "ドア",
+    "romaji": "doa",
+    "meaningVi": "cửa"
+   },
+   "pairId": "n5k-ど",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-バ",
+   "char": "バ",
+   "romaji": "ba",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-バ",
+   "hintVi": "ハ + hai chấm",
+   "example": {
+    "word": "バス",
+    "romaji": "basu",
+    "meaningVi": "xe buýt"
+   },
+   "pairId": "n5k-ば",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ビ",
+   "char": "ビ",
+   "romaji": "bi",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-バ",
+   "hintVi": "ヒ + hai chấm",
+   "example": {
+    "word": "ビール",
+    "romaji": "biiru",
+    "meaningVi": "bia"
+   },
+   "pairId": "n5k-び",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ブ",
+   "char": "ブ",
+   "romaji": "bu",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-バ",
+   "hintVi": "フ + hai chấm",
+   "example": {
+    "word": "ブラシ",
+    "romaji": "burashi",
+    "meaningVi": "bàn chải"
+   },
+   "pairId": "n5k-ぶ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ベ",
+   "char": "ベ",
+   "romaji": "be",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-バ",
+   "hintVi": "ヘ + hai chấm",
+   "example": {
+    "word": "ベッド",
+    "romaji": "beddo",
+    "meaningVi": "giường"
+   },
+   "pairId": "n5k-べ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ボ",
+   "char": "ボ",
+   "romaji": "bo",
+   "script": "katakana",
+   "kind": "dakuten",
+   "groupId": "n5kg-バ",
+   "hintVi": "ホ + hai chấm",
+   "example": {
+    "word": "ボール",
+    "romaji": "booru",
+    "meaningVi": "quả bóng"
+   },
+   "pairId": "n5k-ぼ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-パ",
+   "char": "パ",
+   "romaji": "pa",
+   "script": "katakana",
+   "kind": "handakuten",
+   "groupId": "n5kg-パ",
+   "hintVi": "ハ + vòng tròn",
+   "example": {
+    "word": "パン",
+    "romaji": "pan",
+    "meaningVi": "bánh mì"
+   },
+   "pairId": "n5k-ぱ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ピ",
+   "char": "ピ",
+   "romaji": "pi",
+   "script": "katakana",
+   "kind": "handakuten",
+   "groupId": "n5kg-パ",
+   "hintVi": "ヒ + vòng tròn",
+   "example": {
+    "word": "ピアノ",
+    "romaji": "piano",
+    "meaningVi": "đàn piano"
+   },
+   "pairId": "n5k-ぴ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-プ",
+   "char": "プ",
+   "romaji": "pu",
+   "script": "katakana",
+   "kind": "handakuten",
+   "groupId": "n5kg-パ",
+   "hintVi": "フ + vòng tròn",
+   "example": {
+    "word": "プール",
+    "romaji": "puuru",
+    "meaningVi": "bể bơi"
+   },
+   "pairId": "n5k-ぷ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ペ",
+   "char": "ペ",
+   "romaji": "pe",
+   "script": "katakana",
+   "kind": "handakuten",
+   "groupId": "n5kg-パ",
+   "hintVi": "ヘ + vòng tròn",
+   "example": {
+    "word": "ペン",
+    "romaji": "pen",
+    "meaningVi": "bút"
+   },
+   "pairId": "n5k-ぺ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ポ",
+   "char": "ポ",
+   "romaji": "po",
+   "script": "katakana",
+   "kind": "handakuten",
+   "groupId": "n5kg-パ",
+   "hintVi": "ホ + vòng tròn",
+   "example": {
+    "word": "ポスト",
+    "romaji": "posuto",
+    "meaningVi": "hòm thư"
+   },
+   "pairId": "n5k-ぽ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-キャ",
+   "char": "キャ",
+   "romaji": "kya",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-キャ",
+   "hintVi": "キ + ャ nhỏ",
+   "example": {
+    "word": "キャンプ",
+    "romaji": "kyanpu",
+    "meaningVi": "cắm trại"
+   },
+   "pairId": "n5k-きゃ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-キュ",
+   "char": "キュ",
+   "romaji": "kyu",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-キャ",
+   "hintVi": "キ + ュ nhỏ",
+   "example": {
+    "word": "キュート",
+    "romaji": "kyuuto",
+    "meaningVi": "dễ thương"
+   },
+   "pairId": "n5k-きゅ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-キョ",
+   "char": "キョ",
+   "romaji": "kyo",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-キャ",
+   "hintVi": "キ + ョ nhỏ",
+   "example": {
+    "word": "キョロキョロ",
+    "romaji": "kyorokyoro",
+    "meaningVi": "nhìn ngó xung quanh"
+   },
+   "pairId": "n5k-きょ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ギャ",
+   "char": "ギャ",
+   "romaji": "gya",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-キャ",
+   "hintVi": "ギ + ャ nhỏ",
+   "example": {
+    "word": "ギャラリー",
+    "romaji": "gyararii",
+    "meaningVi": "phòng tranh"
+   },
+   "pairId": "n5k-ぎゃ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ギュ",
+   "char": "ギュ",
+   "romaji": "gyu",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-キャ",
+   "hintVi": "ギ + ュ nhỏ",
+   "example": {
+    "word": "レギュラー",
+    "romaji": "regyuraa",
+    "meaningVi": "thông thường"
+   },
+   "pairId": "n5k-ぎゅ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ギョ",
+   "char": "ギョ",
+   "romaji": "gyo",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-キャ",
+   "hintVi": "ギ + ョ nhỏ",
+   "example": {
+    "word": "ギョーザ",
+    "romaji": "gyooza",
+    "meaningVi": "bánh gyoza"
+   },
+   "pairId": "n5k-ぎょ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-シャ",
+   "char": "シャ",
+   "romaji": "sha",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-シャ",
+   "hintVi": "シ + ャ nhỏ",
+   "example": {
+    "word": "シャワー",
+    "romaji": "shawaa",
+    "meaningVi": "vòi sen"
+   },
+   "pairId": "n5k-しゃ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-シュ",
+   "char": "シュ",
+   "romaji": "shu",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-シャ",
+   "hintVi": "シ + ュ nhỏ",
+   "example": {
+    "word": "シュークリーム",
+    "romaji": "shuukuriimu",
+    "meaningVi": "bánh su kem"
+   },
+   "pairId": "n5k-しゅ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ショ",
+   "char": "ショ",
+   "romaji": "sho",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-シャ",
+   "hintVi": "シ + ョ nhỏ",
+   "example": {
+    "word": "ショー",
+    "romaji": "shoo",
+    "meaningVi": "buổi diễn"
+   },
+   "pairId": "n5k-しょ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ジャ",
+   "char": "ジャ",
+   "romaji": "ja",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-シャ",
+   "hintVi": "ジ + ャ nhỏ",
+   "example": {
+    "word": "ジャム",
+    "romaji": "jamu",
+    "meaningVi": "mứt"
+   },
+   "pairId": "n5k-じゃ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ジュ",
+   "char": "ジュ",
+   "romaji": "ju",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-シャ",
+   "hintVi": "ジ + ュ nhỏ",
+   "example": {
+    "word": "ジュース",
+    "romaji": "juusu",
+    "meaningVi": "nước ép"
+   },
+   "pairId": "n5k-じゅ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ジョ",
+   "char": "ジョ",
+   "romaji": "jo",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-シャ",
+   "hintVi": "ジ + ョ nhỏ",
+   "example": {
+    "word": "ジョギング",
+    "romaji": "jogingu",
+    "meaningVi": "chạy bộ"
+   },
+   "pairId": "n5k-じょ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-チャ",
+   "char": "チャ",
+   "romaji": "cha",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-チャ",
+   "hintVi": "チ + ャ nhỏ",
+   "example": {
+    "word": "チャンス",
+    "romaji": "chansu",
+    "meaningVi": "cơ hội"
+   },
+   "pairId": "n5k-ちゃ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-チュ",
+   "char": "チュ",
+   "romaji": "chu",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-チャ",
+   "hintVi": "チ + ュ nhỏ",
+   "example": {
+    "word": "チューリップ",
+    "romaji": "chuurippu",
+    "meaningVi": "hoa tulip"
+   },
+   "pairId": "n5k-ちゅ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-チョ",
+   "char": "チョ",
+   "romaji": "cho",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-チャ",
+   "hintVi": "チ + ョ nhỏ",
+   "example": {
+    "word": "チョコレート",
+    "romaji": "chokoreeto",
+    "meaningVi": "sô cô la"
+   },
+   "pairId": "n5k-ちょ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ニャ",
+   "char": "ニャ",
+   "romaji": "nya",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-チャ",
+   "hintVi": "ニ + ャ nhỏ",
+   "example": {
+    "word": "ニャンコ",
+    "romaji": "nyanko",
+    "meaningVi": "bé mèo"
+   },
+   "pairId": "n5k-にゃ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ニュ",
+   "char": "ニュ",
+   "romaji": "nyu",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-チャ",
+   "hintVi": "ニ + ュ nhỏ",
+   "example": {
+    "word": "ニュース",
+    "romaji": "nyuusu",
+    "meaningVi": "tin tức"
+   },
+   "pairId": "n5k-にゅ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ニョ",
+   "char": "ニョ",
+   "romaji": "nyo",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-チャ",
+   "hintVi": "ニ + ョ nhỏ",
+   "example": {
+    "word": "ニョロニョロ",
+    "romaji": "nyoronyoro",
+    "meaningVi": "bò ngoằn ngoèo"
+   },
+   "pairId": "n5k-にょ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ヒャ",
+   "char": "ヒャ",
+   "romaji": "hya",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ヒャ",
+   "hintVi": "ヒ + ャ nhỏ",
+   "example": {
+    "word": "ヒャッホー",
+    "romaji": "hyahhoo",
+    "meaningVi": "hoan hô"
+   },
+   "pairId": "n5k-ひゃ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ヒュ",
+   "char": "ヒュ",
+   "romaji": "hyu",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ヒャ",
+   "hintVi": "ヒ + ュ nhỏ",
+   "example": {
+    "word": "ヒューズ",
+    "romaji": "hyuuzu",
+    "meaningVi": "cầu chì"
+   },
+   "pairId": "n5k-ひゅ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ヒョ",
+   "char": "ヒョ",
+   "romaji": "hyo",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ヒャ",
+   "hintVi": "ヒ + ョ nhỏ",
+   "example": {
+    "word": "ヒョウ",
+    "romaji": "hyou",
+    "meaningVi": "con báo"
+   },
+   "pairId": "n5k-ひょ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ビャ",
+   "char": "ビャ",
+   "romaji": "bya",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ヒャ",
+   "hintVi": "ビ + ャ nhỏ",
+   "example": {
+    "word": "ビャンビャンめん",
+    "romaji": "byanbyanmen",
+    "meaningVi": "mì biang biang"
+   },
+   "pairId": "n5k-びゃ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ビュ",
+   "char": "ビュ",
+   "romaji": "byu",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ヒャ",
+   "hintVi": "ビ + ュ nhỏ",
+   "example": {
+    "word": "インタビュー",
+    "romaji": "intabyuu",
+    "meaningVi": "phỏng vấn"
+   },
+   "pairId": "n5k-びゅ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ビョ",
+   "char": "ビョ",
+   "romaji": "byo",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ヒャ",
+   "hintVi": "ビ + ョ nhỏ",
+   "example": null,
+   "pairId": "n5k-びょ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ピャ",
+   "char": "ピャ",
+   "romaji": "pya",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ヒャ",
+   "hintVi": "ピ + ャ nhỏ",
+   "example": null,
+   "pairId": "n5k-ぴゃ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ピュ",
+   "char": "ピュ",
+   "romaji": "pyu",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ヒャ",
+   "hintVi": "ピ + ュ nhỏ",
+   "example": {
+    "word": "コンピューター",
+    "romaji": "konpyuutaa",
+    "meaningVi": "máy tính"
+   },
+   "pairId": "n5k-ぴゅ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ピョ",
+   "char": "ピョ",
+   "romaji": "pyo",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ヒャ",
+   "hintVi": "ピ + ョ nhỏ",
+   "example": {
+    "word": "ピョンピョン",
+    "romaji": "pyonpyon",
+    "meaningVi": "nhảy tung tăng"
+   },
+   "pairId": "n5k-ぴょ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ミャ",
+   "char": "ミャ",
+   "romaji": "mya",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ミャ",
+   "hintVi": "ミ + ャ nhỏ",
+   "example": {
+    "word": "ミャンマー",
+    "romaji": "myanmaa",
+    "meaningVi": "Myanmar"
+   },
+   "pairId": "n5k-みゃ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ミュ",
+   "char": "ミュ",
+   "romaji": "myu",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ミャ",
+   "hintVi": "ミ + ュ nhỏ",
+   "example": {
+    "word": "ミュージック",
+    "romaji": "myuujikku",
+    "meaningVi": "âm nhạc"
+   },
+   "pairId": "n5k-みゅ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-ミョ",
+   "char": "ミョ",
+   "romaji": "myo",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ミャ",
+   "hintVi": "ミ + ョ nhỏ",
+   "example": null,
+   "pairId": "n5k-みょ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-リャ",
+   "char": "リャ",
+   "romaji": "rya",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ミャ",
+   "hintVi": "リ + ャ nhỏ",
+   "example": {
+    "word": "リャマ",
+    "romaji": "ryama",
+    "meaningVi": "lạc đà không bướu"
+   },
+   "pairId": "n5k-りゃ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-リュ",
+   "char": "リュ",
+   "romaji": "ryu",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ミャ",
+   "hintVi": "リ + ュ nhỏ",
+   "example": {
+    "word": "リュック",
+    "romaji": "ryukku",
+    "meaningVi": "ba lô"
+   },
+   "pairId": "n5k-りゅ",
+   "similarIds": []
+  },
+  {
+   "id": "n5k-リョ",
+   "char": "リョ",
+   "romaji": "ryo",
+   "script": "katakana",
+   "kind": "yoon",
+   "groupId": "n5kg-ミャ",
+   "hintVi": "リ + ョ nhỏ",
+   "example": null,
+   "pairId": "n5k-りょ",
+   "similarIds": []
+  }
+ ],
+ "groups": [
+  {
+   "id": "n5kg-あ",
+   "titleVi": "Hàng a",
+   "kind": "base",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-あ",
+    "n5k-い",
+    "n5k-う",
+    "n5k-え",
+    "n5k-お"
+   ]
+  },
+  {
+   "id": "n5kg-か",
+   "titleVi": "Hàng ka",
+   "kind": "base",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-か",
+    "n5k-き",
+    "n5k-く",
+    "n5k-け",
+    "n5k-こ"
+   ]
+  },
+  {
+   "id": "n5kg-さ",
+   "titleVi": "Hàng sa",
+   "kind": "base",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-さ",
+    "n5k-し",
+    "n5k-す",
+    "n5k-せ",
+    "n5k-そ"
+   ]
+  },
+  {
+   "id": "n5kg-た",
+   "titleVi": "Hàng ta",
+   "kind": "base",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-た",
+    "n5k-ち",
+    "n5k-つ",
+    "n5k-て",
+    "n5k-と"
+   ]
+  },
+  {
+   "id": "n5kg-な",
+   "titleVi": "Hàng na",
+   "kind": "base",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-な",
+    "n5k-に",
+    "n5k-ぬ",
+    "n5k-ね",
+    "n5k-の"
+   ]
+  },
+  {
+   "id": "n5kg-は",
+   "titleVi": "Hàng ha",
+   "kind": "base",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-は",
+    "n5k-ひ",
+    "n5k-ふ",
+    "n5k-へ",
+    "n5k-ほ"
+   ]
+  },
+  {
+   "id": "n5kg-ま",
+   "titleVi": "Hàng ma",
+   "kind": "base",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-ま",
+    "n5k-み",
+    "n5k-む",
+    "n5k-め",
+    "n5k-も"
+   ]
+  },
+  {
+   "id": "n5kg-や",
+   "titleVi": "Hàng ya",
+   "kind": "base",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-や",
+    "n5k-ゆ",
+    "n5k-よ"
+   ]
+  },
+  {
+   "id": "n5kg-ら",
+   "titleVi": "Hàng ra",
+   "kind": "base",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-ら",
+    "n5k-り",
+    "n5k-る",
+    "n5k-れ",
+    "n5k-ろ"
+   ]
+  },
+  {
+   "id": "n5kg-わ",
+   "titleVi": "Hàng wa và n",
+   "kind": "base",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-わ",
+    "n5k-を",
+    "n5k-ん"
+   ]
+  },
+  {
+   "id": "n5kg-が",
+   "titleVi": "Âm đục: hàng ga",
+   "kind": "dakuten",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-が",
+    "n5k-ぎ",
+    "n5k-ぐ",
+    "n5k-げ",
+    "n5k-ご"
+   ]
+  },
+  {
+   "id": "n5kg-ざ",
+   "titleVi": "Âm đục: hàng za",
+   "kind": "dakuten",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-ざ",
+    "n5k-じ",
+    "n5k-ず",
+    "n5k-ぜ",
+    "n5k-ぞ"
+   ]
+  },
+  {
+   "id": "n5kg-だ",
+   "titleVi": "Âm đục: hàng da",
+   "kind": "dakuten",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-だ",
+    "n5k-ぢ",
+    "n5k-づ",
+    "n5k-で",
+    "n5k-ど"
+   ]
+  },
+  {
+   "id": "n5kg-ば",
+   "titleVi": "Âm đục: hàng ba",
+   "kind": "dakuten",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-ば",
+    "n5k-び",
+    "n5k-ぶ",
+    "n5k-べ",
+    "n5k-ぼ"
+   ]
+  },
+  {
+   "id": "n5kg-ぱ",
+   "titleVi": "Âm nửa đục: hàng pa",
+   "kind": "handakuten",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-ぱ",
+    "n5k-ぴ",
+    "n5k-ぷ",
+    "n5k-ぺ",
+    "n5k-ぽ"
+   ]
+  },
+  {
+   "id": "n5kg-きゃ",
+   "titleVi": "Âm ghép: kya, gya",
+   "kind": "yoon",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-きゃ",
+    "n5k-きゅ",
+    "n5k-きょ",
+    "n5k-ぎゃ",
+    "n5k-ぎゅ",
+    "n5k-ぎょ"
+   ]
+  },
+  {
+   "id": "n5kg-しゃ",
+   "titleVi": "Âm ghép: sha, ja",
+   "kind": "yoon",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-しゃ",
+    "n5k-しゅ",
+    "n5k-しょ",
+    "n5k-じゃ",
+    "n5k-じゅ",
+    "n5k-じょ"
+   ]
+  },
+  {
+   "id": "n5kg-ちゃ",
+   "titleVi": "Âm ghép: cha, nya",
+   "kind": "yoon",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-ちゃ",
+    "n5k-ちゅ",
+    "n5k-ちょ",
+    "n5k-にゃ",
+    "n5k-にゅ",
+    "n5k-にょ"
+   ]
+  },
+  {
+   "id": "n5kg-ひゃ",
+   "titleVi": "Âm ghép: hya, bya, pya",
+   "kind": "yoon",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-ひゃ",
+    "n5k-ひゅ",
+    "n5k-ひょ",
+    "n5k-びゃ",
+    "n5k-びゅ",
+    "n5k-びょ",
+    "n5k-ぴゃ",
+    "n5k-ぴゅ",
+    "n5k-ぴょ"
+   ]
+  },
+  {
+   "id": "n5kg-みゃ",
+   "titleVi": "Âm ghép: mya, rya",
+   "kind": "yoon",
+   "script": "hiragana",
+   "kanaIds": [
+    "n5k-みゃ",
+    "n5k-みゅ",
+    "n5k-みょ",
+    "n5k-りゃ",
+    "n5k-りゅ",
+    "n5k-りょ"
+   ]
+  },
+  {
+   "id": "n5kg-ア",
+   "titleVi": "Hàng a",
+   "kind": "base",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-ア",
+    "n5k-イ",
+    "n5k-ウ",
+    "n5k-エ",
+    "n5k-オ"
+   ]
+  },
+  {
+   "id": "n5kg-カ",
+   "titleVi": "Hàng ka",
+   "kind": "base",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-カ",
+    "n5k-キ",
+    "n5k-ク",
+    "n5k-ケ",
+    "n5k-コ"
+   ]
+  },
+  {
+   "id": "n5kg-サ",
+   "titleVi": "Hàng sa",
+   "kind": "base",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-サ",
+    "n5k-シ",
+    "n5k-ス",
+    "n5k-セ",
+    "n5k-ソ"
+   ]
+  },
+  {
+   "id": "n5kg-タ",
+   "titleVi": "Hàng ta",
+   "kind": "base",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-タ",
+    "n5k-チ",
+    "n5k-ツ",
+    "n5k-テ",
+    "n5k-ト"
+   ]
+  },
+  {
+   "id": "n5kg-ナ",
+   "titleVi": "Hàng na",
+   "kind": "base",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-ナ",
+    "n5k-ニ",
+    "n5k-ヌ",
+    "n5k-ネ",
+    "n5k-ノ"
+   ]
+  },
+  {
+   "id": "n5kg-ハ",
+   "titleVi": "Hàng ha",
+   "kind": "base",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-ハ",
+    "n5k-ヒ",
+    "n5k-フ",
+    "n5k-ヘ",
+    "n5k-ホ"
+   ]
+  },
+  {
+   "id": "n5kg-マ",
+   "titleVi": "Hàng ma",
+   "kind": "base",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-マ",
+    "n5k-ミ",
+    "n5k-ム",
+    "n5k-メ",
+    "n5k-モ"
+   ]
+  },
+  {
+   "id": "n5kg-ヤ",
+   "titleVi": "Hàng ya",
+   "kind": "base",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-ヤ",
+    "n5k-ユ",
+    "n5k-ヨ"
+   ]
+  },
+  {
+   "id": "n5kg-ラ",
+   "titleVi": "Hàng ra",
+   "kind": "base",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-ラ",
+    "n5k-リ",
+    "n5k-ル",
+    "n5k-レ",
+    "n5k-ロ"
+   ]
+  },
+  {
+   "id": "n5kg-ワ",
+   "titleVi": "Hàng wa và n",
+   "kind": "base",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-ワ",
+    "n5k-ヲ",
+    "n5k-ン"
+   ]
+  },
+  {
+   "id": "n5kg-ガ",
+   "titleVi": "Âm đục: hàng ga",
+   "kind": "dakuten",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-ガ",
+    "n5k-ギ",
+    "n5k-グ",
+    "n5k-ゲ",
+    "n5k-ゴ"
+   ]
+  },
+  {
+   "id": "n5kg-ザ",
+   "titleVi": "Âm đục: hàng za",
+   "kind": "dakuten",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-ザ",
+    "n5k-ジ",
+    "n5k-ズ",
+    "n5k-ゼ",
+    "n5k-ゾ"
+   ]
+  },
+  {
+   "id": "n5kg-ダ",
+   "titleVi": "Âm đục: hàng da",
+   "kind": "dakuten",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-ダ",
+    "n5k-ヂ",
+    "n5k-ヅ",
+    "n5k-デ",
+    "n5k-ド"
+   ]
+  },
+  {
+   "id": "n5kg-バ",
+   "titleVi": "Âm đục: hàng ba",
+   "kind": "dakuten",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-バ",
+    "n5k-ビ",
+    "n5k-ブ",
+    "n5k-ベ",
+    "n5k-ボ"
+   ]
+  },
+  {
+   "id": "n5kg-パ",
+   "titleVi": "Âm nửa đục: hàng pa",
+   "kind": "handakuten",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-パ",
+    "n5k-ピ",
+    "n5k-プ",
+    "n5k-ペ",
+    "n5k-ポ"
+   ]
+  },
+  {
+   "id": "n5kg-キャ",
+   "titleVi": "Âm ghép: kya, gya",
+   "kind": "yoon",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-キャ",
+    "n5k-キュ",
+    "n5k-キョ",
+    "n5k-ギャ",
+    "n5k-ギュ",
+    "n5k-ギョ"
+   ]
+  },
+  {
+   "id": "n5kg-シャ",
+   "titleVi": "Âm ghép: sha, ja",
+   "kind": "yoon",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-シャ",
+    "n5k-シュ",
+    "n5k-ショ",
+    "n5k-ジャ",
+    "n5k-ジュ",
+    "n5k-ジョ"
+   ]
+  },
+  {
+   "id": "n5kg-チャ",
+   "titleVi": "Âm ghép: cha, nya",
+   "kind": "yoon",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-チャ",
+    "n5k-チュ",
+    "n5k-チョ",
+    "n5k-ニャ",
+    "n5k-ニュ",
+    "n5k-ニョ"
+   ]
+  },
+  {
+   "id": "n5kg-ヒャ",
+   "titleVi": "Âm ghép: hya, bya, pya",
+   "kind": "yoon",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-ヒャ",
+    "n5k-ヒュ",
+    "n5k-ヒョ",
+    "n5k-ビャ",
+    "n5k-ビュ",
+    "n5k-ビョ",
+    "n5k-ピャ",
+    "n5k-ピュ",
+    "n5k-ピョ"
+   ]
+  },
+  {
+   "id": "n5kg-ミャ",
+   "titleVi": "Âm ghép: mya, rya",
+   "kind": "yoon",
+   "script": "katakana",
+   "kanaIds": [
+    "n5k-ミャ",
+    "n5k-ミュ",
+    "n5k-ミョ",
+    "n5k-リャ",
+    "n5k-リュ",
+    "n5k-リョ"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "n5kr1",
+   "mark": "っ",
+   "titleVi": "Âm ngắt (っ nhỏ)",
+   "textVi": "Chữ っ／ッ nhỏ là một nhịp ngừng trước phụ âm kế tiếp. Không đọc là \"tsu\".",
+   "examples": [
+    {
+     "word": "きって",
+     "romaji": "kitte",
+     "meaningVi": "con tem"
+    },
+    {
+     "word": "きて",
+     "romaji": "kite",
+     "meaningVi": "hãy đến (so với きって)"
+    },
+    {
+     "word": "ざっし",
+     "romaji": "zasshi",
+     "meaningVi": "tạp chí"
+    },
+    {
+     "word": "がっこう",
+     "romaji": "gakkou",
+     "meaningVi": "trường học"
+    },
+    {
+     "word": "ベッド",
+     "romaji": "beddo",
+     "meaningVi": "giường"
+    }
+   ]
+  },
+  {
+   "id": "n5kr2",
+   "mark": "ー",
+   "titleVi": "Trường âm",
+   "textVi": "Nguyên âm kéo dài gấp đôi, đổi độ dài là đổi nghĩa. Katakana dùng dấu ー.",
+   "examples": [
+    {
+     "word": "おかあさん",
+     "romaji": "okaasan",
+     "meaningVi": "mẹ"
+    },
+    {
+     "word": "おにいさん",
+     "romaji": "oniisan",
+     "meaningVi": "anh trai"
+    },
+    {
+     "word": "おばあさん",
+     "romaji": "obaasan",
+     "meaningVi": "bà (kéo dài)"
+    },
+    {
+     "word": "おばさん",
+     "romaji": "obasan",
+     "meaningVi": "cô, dì (không kéo dài)"
+    },
+    {
+     "word": "コーヒー",
+     "romaji": "koohii",
+     "meaningVi": "cà phê"
+    }
+   ]
+  },
+  {
+   "id": "n5kr3",
+   "mark": "う",
+   "titleVi": "おう và えい",
+   "textVi": "おう đọc là ô kéo dài, えい đọc là ê kéo dài.",
+   "examples": [
+    {
+     "word": "おとうさん",
+     "romaji": "otousan",
+     "meaningVi": "bố"
+    },
+    {
+     "word": "きょう",
+     "romaji": "kyou",
+     "meaningVi": "hôm nay"
+    },
+    {
+     "word": "せんせい",
+     "romaji": "sensei",
+     "meaningVi": "giáo viên"
+    },
+    {
+     "word": "とけい",
+     "romaji": "tokei",
+     "meaningVi": "đồng hồ"
+    }
+   ]
+  },
+  {
+   "id": "n5kr4",
+   "mark": "は",
+   "titleVi": "Trợ từ は, へ, を",
+   "textVi": "Khi làm trợ từ: は đọc là \"wa\", へ đọc là \"e\", を đọc là \"o\".",
+   "examples": [
+    {
+     "word": "わたしは",
+     "romaji": "watashi wa",
+     "meaningVi": "tôi (chủ đề)"
+    },
+    {
+     "word": "がっこうへ",
+     "romaji": "gakkou e",
+     "meaningVi": "đến trường"
+    },
+    {
+     "word": "みずを",
+     "romaji": "mizu o",
+     "meaningVi": "nước (tân ngữ)"
+    }
+   ]
+  },
+  {
+   "id": "n5kr5",
+   "mark": "ファ",
+   "titleVi": "Katakana cho âm nước ngoài",
+   "textVi": "Chữ nguyên âm nhỏ ghép vào để viết âm mà tiếng Nhật vốn không có.",
+   "examples": [
+    {
+     "word": "パーティー",
+     "romaji": "paatii",
+     "meaningVi": "bữa tiệc"
+    },
+    {
+     "word": "ファン",
+     "romaji": "fan",
+     "meaningVi": "người hâm mộ"
+    },
+    {
+     "word": "カフェ",
+     "romaji": "kafe",
+     "meaningVi": "quán cà phê"
+    },
+    {
+     "word": "チェック",
+     "romaji": "chekku",
+     "meaningVi": "kiểm tra"
+    },
+    {
+     "word": "ウェブ",
+     "romaji": "webu",
+     "meaningVi": "trang web"
+    }
+   ]
+  }
+ ],
+ "similar": {
+  "hiragana": [
+   [
+    "n5k-あ",
+    "n5k-お"
+   ],
+   [
+    "n5k-い",
+    "n5k-り"
+   ],
+   [
+    "n5k-き",
+    "n5k-さ"
+   ],
+   [
+    "n5k-さ",
+    "n5k-ち"
+   ],
+   [
+    "n5k-ぬ",
+    "n5k-め"
+   ],
+   [
+    "n5k-ね",
+    "n5k-れ",
+    "n5k-わ"
+   ],
+   [
+    "n5k-は",
+    "n5k-ほ"
+   ],
+   [
+    "n5k-ま",
+    "n5k-も"
+   ],
+   [
+    "n5k-る",
+    "n5k-ろ"
+   ],
+   [
+    "n5k-く",
+    "n5k-へ"
+   ],
+   [
+    "n5k-う",
+    "n5k-つ"
+   ]
+  ],
+  "katakana": [
+   [
+    "n5k-シ",
+    "n5k-ツ"
+   ],
+   [
+    "n5k-ソ",
+    "n5k-ン"
+   ],
+   [
+    "n5k-ク",
+    "n5k-タ"
+   ],
+   [
+    "n5k-ク",
+    "n5k-ケ"
+   ],
+   [
+    "n5k-ウ",
+    "n5k-ワ"
+   ],
+   [
+    "n5k-フ",
+    "n5k-ワ"
+   ],
+   [
+    "n5k-ス",
+    "n5k-ヌ"
+   ],
+   [
+    "n5k-チ",
+    "n5k-テ"
+   ],
+   [
+    "n5k-コ",
+    "n5k-ユ"
+   ],
+   [
+    "n5k-ナ",
+    "n5k-メ"
+   ],
+   [
+    "n5k-マ",
+    "n5k-ム"
+   ],
+   [
+    "n5k-ル",
+    "n5k-レ"
+   ]
+  ]
+ }
+}

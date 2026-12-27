@@ -1,0 +1,285 @@
+# people|Mọi người|人々
+彼[かれ]|pr|anh ấy; bạn trai|bỉ|彼[かれ]は まだ 来[き]て いません。|Anh ấy vẫn chưa đến.
+彼女[かのじょ]|pr|cô ấy; bạn gái|bỉ nữ|彼女[かのじょ]は 歌[うた]が 上手[じょうず]です。|Cô ấy hát hay.
+彼[かれ]ら|pr|họ, bọn họ|bỉ|彼[かれ]らは サッカーの 選手[せんしゅ]です。|Họ là cầu thủ bóng đá.
+僕[ぼく]|pr|tớ, tôi (nam nói)|bộc|僕[ぼく]も 一緒[いっしょ]に 行[い]くよ。|Tớ cũng đi cùng.
+君[きみ]|pr|cậu, em (thân mật)|quân|君[きみ]の 意見[いけん]を 聞[き]きたい。|Tớ muốn nghe ý kiến của cậu.
+〜君[くん]|ex|cậu, em (gắn sau tên, thường là nam)|quân|田中[たなか]君[くん]は 高校生[こうこうせい]です。|Cậu Tanaka là học sinh cấp ba.
+〜ちゃん|ex|bé, em (gắn sau tên, thân mật)||ゆきちゃんは 三歳[さんさい]に なりました。|Bé Yuki đã lên ba.
+〜様[さま]|ex|ngài, quý khách (gắn sau tên)|dạng|山田[やまだ]様[さま]、お 待[ま]たせしました。|Ngài Yamada, xin lỗi đã để ngài đợi.
+男性[だんせい]|n|nam giới|nam tính|あの 背[せ]の 高[たか]い 男性[だんせい]は 誰[だれ]ですか。|Người đàn ông cao kia là ai?
+女性[じょせい]|n|nữ giới|nữ tính|この 店[みせ]は 女性[じょせい]に 人気[にんき]が あります。|Quán này được phụ nữ ưa chuộng.
+子[こ]|n|đứa bé, con|tử|あの 子[こ]は よく 笑[わら]います。|Đứa bé kia hay cười.
+赤[あか]ちゃん|n|em bé|xích|赤[あか]ちゃんが 寝[ね]て いますから、静[しず]かに して ください。|Em bé đang ngủ nên hãy giữ im lặng.
+赤[あか]ん 坊[ぼう]|n|trẻ sơ sinh|xích phường|赤[あか]ん 坊[ぼう]が 泣[な]いて います。|Đứa trẻ sơ sinh đang khóc.
+友人[ゆうじん]|n|bạn bè (trang trọng hơn 友達)|hữu nhân|友人[ゆうじん]の 結婚式[けっこんしき]に 出[で]ました。|Tôi đã dự đám cưới của bạn.
+市民[しみん]|n|người dân thành phố|thị dân|市民[しみん]は 誰[だれ]でも この プールを 使[つか]えます。|Người dân thành phố ai cũng dùng được bể bơi này.
+お 客[きゃく]さん|n|khách|khách|午後[ごご]、お 客[きゃく]さんが 来[き]ます。|Buổi chiều có khách đến.
+お 金持[かねも]ち|n|người giàu|kim trì|お 金持[かねも]ちに なったら、大[おお]きい 家[いえ]を 建[た]てたいです。|Nếu trở nên giàu có, tôi muốn xây nhà to.
+泥棒[どろぼう]|n|kẻ trộm|nê bổng|隣[となり]の 家[いえ]に 泥棒[どろぼう]が 入[はい]りました。|Kẻ trộm đã vào nhà bên cạnh.
+すり|n|kẻ móc túi||電車[でんしゃ]の 中[なか]では すりに 気[き]を つけて ください。|Trên tàu hãy cẩn thận kẻ móc túi.
+# family|Người trong nhà|家の人
+祖父[そふ]|n|ông (của tôi)|tổ phụ|祖父[そふ]は 毎朝[まいあさ] 散歩[さんぽ]して います。|Ông tôi sáng nào cũng đi dạo.
+祖母[そぼ]|n|bà (của tôi)|tổ mẫu|祖母[そぼ]に 手紙[てがみ]を 書[か]きました。|Tôi đã viết thư cho bà.
+親[おや]|n|bố mẹ, phụ huynh|thân|親[おや]に 相談[そうだん]して から 決[き]めます。|Tôi sẽ bàn với bố mẹ rồi mới quyết định.
+夫[おっと]|n|chồng (của tôi)|phu|夫[おっと]は 銀行[ぎんこう]で 働[はたら]いて います。|Chồng tôi làm ở ngân hàng.
+妻[つま]|n|vợ (của tôi)|thê|妻[つま]と 映画[えいが]を 見[み]に 行[い]きました。|Tôi đã đi xem phim với vợ.
+家内[かない]|n|vợ tôi, bà xã (cách nói khiêm tốn)|gia nội|家内[かない]は 今[いま] 出[で]かけて います。|Vợ tôi giờ đang ra ngoài.
+ご 主人[しゅじん]|n|chồng (của người khác)|chủ nhân|ご 主人[しゅじん]は お 元気[げんき]ですか。|Chồng chị có khỏe không?
+息子[むすこ]|n|con trai (của mình)|tức tử|息子[むすこ]は 今年[ことし] 小学校[しょうがっこう]に 入[はい]ります。|Con trai tôi năm nay vào tiểu học.
+娘[むすめ]|n|con gái (của mình)|nương|娘[むすめ]に ピアノを 習[なら]わせて います。|Tôi cho con gái học piano.
+お 子[こ]さん|n|con (của người khác)|tử|お 子[こ]さんは 何歳[なんさい]ですか。|Con anh chị mấy tuổi?
+お 嬢[じょう]さん|n|con gái (của người khác), tiểu thư|nương|先生[せんせい]の お 嬢[じょう]さんは 大学生[だいがくせい]です。|Con gái thầy là sinh viên đại học.
+お 宅[たく]|n|nhà (của người khác)|trạch|昨日[きのう]、先生[せんせい]の お 宅[たく]へ 行[い]きました。|Hôm qua tôi đã đến nhà thầy.
+# work|Công ty và công việc|会社
+社長[しゃちょう]|n|giám đốc|xã trưởng|社長[しゃちょう]は 今[いま] 会議中[かいぎちゅう]です。|Giám đốc đang họp.
+部長[ぶちょう]|n|trưởng phòng|bộ trưởng|部長[ぶちょう]に レポートを 出[だ]しました。|Tôi đã nộp báo cáo cho trưởng phòng.
+課長[かちょう]|n|trưởng nhóm, tổ trưởng|khóa trưởng|課長[かちょう]は 親切[しんせつ]な 人[ひと]です。|Trưởng nhóm là người tốt bụng.
+店員[てんいん]|n|nhân viên cửa hàng|điếm viên|店員[てんいん]に 値段[ねだん]を 聞[き]きました。|Tôi đã hỏi giá nhân viên cửa hàng.
+公務員[こうむいん]|n|công chức|công vụ viên|兄[あに]は 公務員[こうむいん]に なりました。|Anh trai tôi đã trở thành công chức.
+運転手[うんてんしゅ]|n|tài xế|vận chuyển thủ|父[ちち]は バスの 運転手[うんてんしゅ]です。|Bố tôi là tài xế xe buýt.
+看護師[かんごし]|n|y tá|khán hộ sư|看護師[かんごし]さんが 薬[くすり]を 持[も]って きました。|Y tá đã mang thuốc đến.
+歯医者[はいしゃ]|n|nha sĩ|xỉ y giả|歯[は]が 痛[いた]いので、歯医者[はいしゃ]に 行[い]きます。|Vì đau răng nên tôi đi nha sĩ.
+アナウンサー|n|phát thanh viên||テレビの アナウンサーに なりたいです。|Tôi muốn làm phát thanh viên truyền hình.
+〜員[いん]|ex|nhân viên, thành viên|viên|駅員[えきいん]に 道[みち]を 聞[き]きました。|Tôi đã hỏi đường nhân viên nhà ga.
+事務所[じむしょ]|n|văn phòng|sự vụ sở|事務所[じむしょ]は 二階[にかい]に あります。|Văn phòng ở tầng hai.
+受付[うけつけ]|n|quầy tiếp tân|thụ phó|受付[うけつけ]で 名前[なまえ]を 言[い]って ください。|Hãy nói tên ở quầy tiếp tân.
+会議[かいぎ]|n|cuộc họp|hội nghị|会議[かいぎ]は 三時[さんじ]に 始[はじ]まります。|Cuộc họp bắt đầu lúc ba giờ.
+会議室[かいぎしつ]|n|phòng họp|hội nghị thất|会議室[かいぎしつ]の 電気[でんき]を 消[け]して ください。|Hãy tắt đèn phòng họp.
+アルバイト|n+|việc làm thêm||夏休[なつやす]みに レストランで アルバイトを しました。|Kỳ nghỉ hè tôi đã làm thêm ở nhà hàng.
+パート|n|việc bán thời gian||母[はは]は スーパーで パートを して います。|Mẹ tôi làm bán thời gian ở siêu thị.
+工場[こうじょう]|n|nhà máy|công trường|この 工場[こうじょう]では 車[くるま]を 作[つく]って います。|Nhà máy này sản xuất ô tô.
+計画[けいかく]|n+|kế hoạch|kế hoạch|旅行[りょこう]の 計画[けいかく]を 立[た]てましょう。|Hãy lập kế hoạch du lịch.
+予定[よてい]|n|dự định, lịch trình|dự định|週末[しゅうまつ]の 予定[よてい]は 何[なん]ですか。|Dự định cuối tuần của bạn là gì?
+準備[じゅんび]|n+|chuẩn bị|chuẩn bị|会議[かいぎ]の 準備[じゅんび]を して おきます。|Tôi sẽ chuẩn bị sẵn cho cuộc họp.
+用意[ようい]|n+|sửa soạn, chuẩn bị|dụng ý|晩[ばん]ご 飯[はん]の 用意[ようい]が できました。|Bữa tối đã chuẩn bị xong.
+連絡[れんらく]|n+|liên lạc|liên lạc|着[つ]いたら 連絡[れんらく]して ください。|Đến nơi thì hãy liên lạc nhé.
+用事[ようじ]|n|việc bận, việc riêng|dụng sự|用事[ようじ]が あるので、先[さき]に 帰[かえ]ります。|Vì có việc bận nên tôi về trước.
+都合[つごう]|n|sự thuận tiện (về thời gian)|đô hợp|明日[あした]は 都合[つごう]が 悪[わる]いです。|Ngày mai tôi không tiện.
+約束[やくそく]|n+|lời hứa, cuộc hẹn|ước thúc|友達[ともだち]と 会[あ]う 約束[やくそく]を しました。|Tôi đã hẹn gặp bạn.
+用[よう]|n|việc cần|dụng|何[なに]か 用[よう]が ありますか。|Bạn có việc gì cần không?
+承知[しょうち]|n+|hiểu rõ, đồng ý (trang trọng)|thừa tri|その 件[けん]は 承知[しょうち]しました。|Tôi đã nắm rõ việc đó.
+ファックス|n|máy fax||書類[しょるい]を ファックスで 送[おく]りました。|Tôi đã gửi giấy tờ bằng fax.
+# school|Trường lớp|学校
+小学校[しょうがっこう]|n|trường tiểu học|tiểu học hiệu|小学校[しょうがっこう]は 家[いえ]の 近[ちか]くです。|Trường tiểu học ở gần nhà.
+中学校[ちゅうがっこう]|n|trường cấp hai|trung học hiệu|中学校[ちゅうがっこう]で 英語[えいご]を 習[なら]いました。|Tôi đã học tiếng Anh ở trường cấp hai.
+高校[こうこう]|n|trường cấp ba|cao hiệu|高校[こうこう]の 友達[ともだち]に 会[あ]いました。|Tôi đã gặp bạn cấp ba.
+高校生[こうこうせい]|n|học sinh cấp ba|cao hiệu sinh|妹[いもうと]は 高校生[こうこうせい]です。|Em gái tôi là học sinh cấp ba.
+大学生[だいがくせい]|n|sinh viên đại học|đại học sinh|来年[らいねん] 大学生[だいがくせい]に なります。|Năm sau tôi thành sinh viên.
+学部[がくぶ]|n|khoa (đại học)|học bộ|どの 学部[がくぶ]で 勉強[べんきょう]して いますか。|Bạn đang học ở khoa nào?
+校長[こうちょう]|n|hiệu trưởng|hiệu trưởng|校長[こうちょう]先生[せんせい]の 話[はなし]は 長[なが]いです。|Bài nói của thầy hiệu trưởng dài.
+先輩[せんぱい]|n|đàn anh, đàn chị|tiên bối|先輩[せんぱい]に 仕事[しごと]を 教[おし]えて もらいました。|Tôi được đàn anh chỉ việc.
+入学[にゅうがく]|n+|nhập học|nhập học|四月[しがつ]に 大学[だいがく]に 入学[にゅうがく]しました。|Tôi đã vào đại học hồi tháng tư.
+卒業[そつぎょう]|n+|tốt nghiệp|tốt nghiệp|大学[だいがく]を 卒業[そつぎょう]したら、日本[にほん]で 働[はたら]きたいです。|Tốt nghiệp đại học xong tôi muốn làm việc ở Nhật.
+出席[しゅっせき]|n+|có mặt, tham dự|xuất tịch|会議[かいぎ]に 出席[しゅっせき]して ください。|Hãy tham dự cuộc họp.
+予習[よしゅう]|n+|chuẩn bị bài trước|dự tập|明日[あした]の 授業[じゅぎょう]の 予習[よしゅう]を します。|Tôi chuẩn bị trước bài học ngày mai.
+復習[ふくしゅう]|n+|ôn bài|phục tập|習[なら]った 漢字[かんじ]を 復習[ふくしゅう]しましょう。|Hãy ôn lại kanji đã học.
+試験[しけん]|n|kỳ thi|thí nghiệm|来週[らいしゅう] 日本語[にほんご]の 試験[しけん]が あります。|Tuần sau có kỳ thi tiếng Nhật.
+点[てん]|n|điểm số; dấu chấm|điểm|試験[しけん]の 点[てん]が 悪[わる]かったです。|Điểm thi của tôi kém.
+答[こた]え|n|câu trả lời, đáp án|đáp|この 問題[もんだい]の 答[こた]えが 分[わ]かりません。|Tôi không biết đáp án câu này.
+字[じ]|n|chữ, nét chữ|tự|先生[せんせい]の 字[じ]は きれいです。|Chữ của cô giáo đẹp.
+文法[ぶんぽう]|n|ngữ pháp|văn pháp|日本語[にほんご]の 文法[ぶんぽう]は 難[むずか]しいですか。|Ngữ pháp tiếng Nhật có khó không?
+発音[はつおん]|n+|phát âm|phát âm|彼女[かのじょ]は 英語[えいご]の 発音[はつおん]が いいです。|Cô ấy phát âm tiếng Anh tốt.
+会話[かいわ]|n+|hội thoại, trò chuyện|hội thoại|日本人[にほんじん]と 会話[かいわ]の 練習[れんしゅう]を します。|Tôi luyện hội thoại với người Nhật.
+辞典[じてん]|n|từ điển (loại sách)|từ điển|漢字[かんじ]の 辞典[じてん]を 使[つか]います。|Tôi dùng từ điển kanji.
+テキスト|n|sách giáo khoa||テキストの 十[じゅっ]ページを 見[み]て ください。|Hãy xem trang mười sách giáo khoa.
+消[け]しゴム|n|cục tẩy|tiêu|消[け]しゴムを 貸[か]して ください。|Cho tôi mượn cục tẩy.
+日記[にっき]|n|nhật ký|nhật ký|毎晩[まいばん] 日記[にっき]を 書[か]いて います。|Tối nào tôi cũng viết nhật ký.
+レポート|n|bài báo cáo||明日[あした]までに レポートを 書[か]かなければ なりません。|Tôi phải viết báo cáo trước ngày mai.
+講堂[こうどう]|n|giảng đường, hội trường lớn|giảng đường|入学式[にゅうがくしき]は 講堂[こうどう]で あります。|Lễ nhập học ở giảng đường lớn.
+# study|Học thuật|学問
+研究[けんきゅう]|n+|nghiên cứu|nghiên cứu|大学[だいがく]で 日本[にほん]の 歴史[れきし]を 研究[けんきゅう]して います。|Tôi nghiên cứu lịch sử Nhật ở đại học.
+研究室[けんきゅうしつ]|n|phòng nghiên cứu|nghiên cứu thất|先生[せんせい]は 研究室[けんきゅうしつ]に いらっしゃいます。|Thầy đang ở phòng nghiên cứu.
+専門[せんもん]|n|chuyên môn, chuyên ngành|chuyên môn|私[わたし]の 専門[せんもん]は 経済[けいざい]です。|Chuyên ngành của tôi là kinh tế.
+講義[こうぎ]|n+|bài giảng|giảng nghĩa|今日[きょう]の 講義[こうぎ]は 面白[おもしろ]かったです。|Bài giảng hôm nay thú vị.
+科学[かがく]|n|khoa học|khoa học|科学[かがく]の 本[ほん]を 読[よ]むのが 好[す]きです。|Tôi thích đọc sách khoa học.
+医学[いがく]|n|y học|y học|姉[あね]は 医学[いがく]を 勉強[べんきょう]して います。|Chị tôi đang học y.
+数学[すうがく]|n|toán học|số học|数学[すうがく]は あまり 好[す]きじゃ ありません。|Tôi không thích toán lắm.
+文学[ぶんがく]|n|văn học|văn học|日本[にほん]の 文学[ぶんがく]に 興味[きょうみ]が あります。|Tôi có hứng thú với văn học Nhật.
+歴史[れきし]|n|lịch sử|lịch sử|この 町[まち]の 歴史[れきし]は 古[ふる]いです。|Lịch sử thị trấn này lâu đời.
+地理[ちり]|n|địa lý|địa lý|地理[ちり]の 授業[じゅぎょう]で 地図[ちず]を 使[つか]います。|Giờ địa lý chúng tôi dùng bản đồ.
+教育[きょういく]|n+|giáo dục|giáo dục|子供[こども]の 教育[きょういく]は 大切[たいせつ]です。|Giáo dục trẻ em rất quan trọng.
+技術[ぎじゅつ]|n|kỹ thuật, công nghệ|kỹ thuật|日本[にほん]で 車[くるま]の 技術[ぎじゅつ]を 学[まな]びました。|Tôi đã học kỹ thuật ô tô ở Nhật.
+意見[いけん]|n|ý kiến|ý kiến|皆[みな]さんの 意見[いけん]を 聞[き]かせて ください。|Hãy cho tôi nghe ý kiến của mọi người.
+説明[せつめい]|n+|giải thích|thuyết minh|先生[せんせい]の 説明[せつめい]は 分[わ]かりやすいです。|Lời giải thích của thầy dễ hiểu.
+翻訳[ほんやく]|n+|biên dịch|phiên dịch|この 本[ほん]を ベトナム 語[ご]に 翻訳[ほんやく]しました。|Tôi đã dịch cuốn sách này sang tiếng Việt.
+小説[しょうせつ]|n|tiểu thuyết|tiểu thuyết|寝[ね]る 前[まえ]に 小説[しょうせつ]を 読[よ]みます。|Tôi đọc tiểu thuyết trước khi ngủ.
+漫画[まんが]|n|truyện tranh|mạn họa|弟[おとうと]は 漫画[まんが]ばかり 読[よ]んで います。|Em trai tôi toàn đọc truyện tranh.
+# home|Trong nhà|家
+引[ひ]っ 越[こ]し|n+|chuyển nhà|dẫn việt|来月[らいげつ] 引[ひ]っ 越[こ]しを します。|Tháng sau tôi chuyển nhà.
+壁[かべ]|n|bức tường|bích|壁[かべ]に 絵[え]が 掛[か]けて あります。|Trên tường có treo tranh.
+棚[たな]|n|cái kệ|bằng|棚[たな]に お 皿[さら]を 並[なら]べます。|Tôi xếp đĩa lên kệ.
+押[お]し 入[い]れ|n|tủ âm tường|áp nhập|布団[ふとん]は 押[お]し 入[い]れに あります。|Chăn đệm ở trong tủ âm tường.
+引[ひ]き 出[だ]し|n|ngăn kéo|dẫn xuất|引[ひ]き 出[だ]しに 鉛筆[えんぴつ]が 入[はい]って います。|Trong ngăn kéo có bút chì.
+畳[たたみ]|n|chiếu tatami|điệp|畳[たたみ]の 部屋[へや]で 寝[ね]ます。|Tôi ngủ ở phòng trải chiếu tatami.
+布団[ふとん]|n|chăn đệm|bố đoàn|朝[あさ]、布団[ふとん]を 片[かた]づけます。|Buổi sáng tôi cất chăn đệm.
+カーテン|n|rèm cửa||カーテンを 開[あ]けて ください。|Hãy mở rèm.
+隅[すみ]|n|góc (phòng)|ngung|部屋[へや]の 隅[すみ]に ごみ 箱[ばこ]を 置[お]きました。|Tôi đã đặt thùng rác ở góc phòng.
+鏡[かがみ]|n|cái gương|kính|鏡[かがみ]を 見[み]て、髪[かみ]を とかします。|Tôi soi gương chải tóc.
+屋上[おくじょう]|n|sân thượng|ốc thượng|屋上[おくじょう]から 海[うみ]が 見[み]えます。|Từ sân thượng nhìn thấy biển.
+冷房[れいぼう]|n|máy lạnh|lãnh phòng|暑[あつ]いので、冷房[れいぼう]を つけました。|Vì nóng nên tôi đã bật máy lạnh.
+暖房[だんぼう]|n|máy sưởi|noãn phòng|冬[ふゆ]は 暖房[だんぼう]が 必要[ひつよう]です。|Mùa đông cần có máy sưởi.
+水道[すいどう]|n|nước máy, đường ống nước|thủy đạo|水道[すいどう]の 水[みず]を 飲[の]んでも いいですか。|Uống nước máy được không?
+ガス|n|khí ga||出[で]かける 前[まえ]に ガスを 確認[かくにん]します。|Trước khi ra ngoài tôi kiểm tra ga.
+お 湯[ゆ]|n|nước nóng|thang|お 湯[ゆ]を 沸[わ]かして、お 茶[ちゃ]を 入[い]れます。|Tôi đun nước nóng pha trà.
+火[ひ]|n|lửa|hỏa|火[ひ]を 消[け]すのを 忘[わす]れないで ください。|Đừng quên tắt lửa.
+ごみ|n|rác||ごみは ここに 捨[す]てて ください。|Hãy vứt rác ở đây.
+留守[るす]|n|vắng nhà|lưu thủ|電話[でんわ]を しましたが、彼[かれ]は 留守[るす]でした。|Tôi đã gọi điện nhưng anh ấy vắng nhà.
+家賃[やちん]|n|tiền thuê nhà|gia nhẫm|この 部屋[へや]の 家賃[やちん]は 高[たか]いです。|Tiền thuê phòng này đắt.
+下宿[げしゅく]|n+|ở trọ, nhà trọ thuê dài hạn|hạ túc|大学[だいがく]の 近[ちか]くに 下宿[げしゅく]して います。|Tôi ở trọ gần trường đại học.
+支度[したく]|n+|sửa soạn (đi đâu, bữa ăn)|chi độ|出[で]かける 支度[したく]を して ください。|Hãy sửa soạn để đi ra ngoài.
+# things|Đồ vật|物
+おもちゃ|n|đồ chơi||子供[こども]に おもちゃを 買[か]って あげました。|Tôi đã mua đồ chơi cho con.
+人形[にんぎょう]|n|búp bê|nhân hình|娘[むすめ]は 人形[にんぎょう]で 遊[あそ]んで います。|Con gái tôi đang chơi búp bê.
+道具[どうぐ]|n|dụng cụ|đạo cụ|料理[りょうり]の 道具[どうぐ]を そろえました。|Tôi đã sắm đủ dụng cụ nấu ăn.
+品物[しなもの]|n|hàng hóa, món đồ|phẩm vật|この 店[みせ]は いい 品物[しなもの]が 多[おお]いです。|Cửa hàng này có nhiều hàng tốt.
+忘[わす]れ 物[もの]|n|đồ bỏ quên|vong vật|電車[でんしゃ]に 忘[わす]れ 物[もの]を しました。|Tôi đã để quên đồ trên tàu.
+スーツケース|n|vali||スーツケースに 服[ふく]を 入[い]れます。|Tôi cho quần áo vào vali.
+指輪[ゆびわ]|n|nhẫn|chỉ luân|彼[かれ]に 指輪[ゆびわ]を もらいました。|Tôi được anh ấy tặng nhẫn.
+アクセサリー|n|đồ trang sức||母[はは]の 誕生日[たんじょうび]に アクセサリーを 買[か]いました。|Tôi đã mua trang sức nhân sinh nhật mẹ.
+電灯[でんとう]|n|đèn điện|điện đăng|電灯[でんとう]が 明[あか]るすぎます。|Đèn điện sáng quá.
+ベル|n|chuông||授業[じゅぎょう]の ベルが 鳴[な]りました。|Chuông vào học đã reo.
+スクリーン|n|màn hình, màn chiếu||スクリーンの 近[ちか]くに 座[すわ]りました。|Tôi đã ngồi gần màn chiếu.
+コンピューター|n|máy tính||コンピューターで 絵[え]を かきます。|Tôi vẽ tranh bằng máy tính.
+ソフト|n|phần mềm||新[あたら]しい ソフトを 使[つか]って みました。|Tôi đã dùng thử phần mềm mới.
+ガラス|n|thủy tinh, kính||ガラスの コップが 割[わ]れました。|Chiếc cốc thủy tinh đã vỡ.
+糸[いと]|n|sợi chỉ|mịch|赤[あか]い 糸[いと]で ボタンを つけました。|Tôi đã đính cúc bằng chỉ đỏ.
+石[いし]|n|hòn đá|thạch|川[かわ]で きれいな 石[いし]を 拾[ひろ]いました。|Tôi đã nhặt được hòn đá đẹp ở sông.
+形[かたち]|n|hình dạng|hình|この パンは おもしろい 形[かたち]を して います。|Chiếc bánh mì này có hình dạng thú vị.
+線[せん]|n|đường kẻ; tuyến|tuyến|ここに 線[せん]を 引[ひ]いて ください。|Hãy kẻ một đường ở đây.
+お 土産[みやげ]|n|quà mua về khi đi xa|thổ sản|京都[きょうと]の お 土産[みやげ]を もらいました。|Tôi được tặng quà mua từ Kyoto.
+贈[おく]り 物[もの]|n|quà tặng|tặng vật|父[ちち]への 贈[おく]り 物[もの]を 探[さが]して います。|Tôi đang tìm quà tặng bố.
+# food|Ăn uống|食事
+食事[しょくじ]|n+|bữa ăn, dùng bữa|thực sự|一緒[いっしょ]に 食事[しょくじ]を しませんか。|Cùng dùng bữa nhé?
+米[こめ]|n|gạo|mễ|日本[にほん]では 米[こめ]を たくさん 作[つく]って います。|Ở Nhật người ta trồng nhiều gạo.
+味[あじ]|n|vị, mùi vị|vị|この スープは 味[あじ]が 薄[うす]いです。|Món súp này vị nhạt.
+匂[にお]い|n|mùi||台所[だいどころ]から いい 匂[にお]いが します。|Từ bếp có mùi thơm.
+味噌[みそ]|n|tương miso|vị tăng|味噌[みそ]の スープを 作[つく]りました。|Tôi đã nấu súp miso.
+ごちそう|n|bữa thịnh soạn||お 正月[しょうがつ]には ごちそうを 食[た]べます。|Tết chúng tôi ăn cỗ.
+サラダ|n|sa lát||野菜[やさい]を 切[き]って、サラダを 作[つく]ります。|Tôi thái rau làm sa lát.
+サンドイッチ|n|bánh mì kẹp||昼[ひる]ご 飯[はん]に サンドイッチを 食[た]べました。|Bữa trưa tôi đã ăn bánh mì kẹp.
+ハンバーグ|n|thịt băm viên áp chảo||子供[こども]は ハンバーグが 大好[だいす]きです。|Trẻ con rất thích món hamburg.
+ステーキ|n|bít tết||この 店[みせ]の ステーキは 柔[やわ]らかいです。|Bít tết quán này mềm.
+ケーキ|n|bánh kem||誕生日[たんじょうび]に ケーキを 焼[や]きました。|Tôi đã nướng bánh nhân sinh nhật.
+ジャム|n|mứt||パンに ジャムを 塗[ぬ]ります。|Tôi phết mứt lên bánh mì.
+ぶどう|n|quả nho||ぶどうから ワインを 作[つく]ります。|Rượu vang được làm từ nho.
+アルコール|n|cồn, đồ uống có cồn||この 飲[の]み 物[もの]には アルコールが 入[はい]って いません。|Đồ uống này không có cồn.
+食料品[しょくりょうひん]|n|thực phẩm|thực liệu phẩm|食料品[しょくりょうひん]は 地下[ちか]で 売[う]って います。|Thực phẩm bán ở tầng hầm.
+レジ|n|quầy thu ngân||レジで お 金[かね]を 払[はら]って ください。|Hãy trả tiền ở quầy thu ngân.
+お 釣[つ]り|n|tiền thối lại|điếu|お 釣[つ]りは 三百円[さんびゃくえん]です。|Tiền thối là ba trăm yên.
+値段[ねだん]|n|giá cả|trị đoạn|値段[ねだん]が 高[たか]くて 買[か]えません。|Giá đắt quá tôi không mua nổi.
+売[う]り 場[ば]|n|quầy bán hàng|mại trường|靴[くつ]の 売[う]り 場[ば]は 何階[なんかい]ですか。|Quầy giày ở tầng mấy?
+# clothes|Trang phục|着物
+着物[きもの]|n|kimono|trước vật|お 正月[しょうがつ]に 着物[きもの]を 着[き]ました。|Tết tôi đã mặc kimono.
+下着[したぎ]|n|đồ lót|hạ trước|旅行[りょこう]に 下着[したぎ]を 三枚[さんまい] 持[も]って いきます。|Tôi mang ba bộ đồ lót đi du lịch.
+手袋[てぶくろ]|n|găng tay|thủ đại|寒[さむ]いから、手袋[てぶくろ]を しましょう。|Trời lạnh, đeo găng tay nào.
+スーツ|n|bộ com lê||会社[かいしゃ]へ スーツを 着[き]て いきます。|Tôi mặc com lê đi làm.
+サンダル|n|dép xăng đan||海[うみ]では サンダルを はきます。|Ở biển tôi đi xăng đan.
+木綿[もめん]|n|vải bông, cotton|mộc miên|木綿[もめん]の シャツは 気持[きも]ちが いいです。|Áo sơ mi cotton mặc dễ chịu.
+絹[きぬ]|n|lụa|quyên|この 着物[きもの]は 絹[きぬ]で できて います。|Chiếc kimono này làm bằng lụa.
+# body|Cơ thể và sức khỏe|体と健康
+髪[かみ]|n|tóc|phát|髪[かみ]を 短[みじか]く 切[き]りました。|Tôi đã cắt tóc ngắn.
+毛[け]|n|lông, sợi tóc|mao|猫[ねこ]の 毛[け]が 服[ふく]に つきました。|Lông mèo dính vào quần áo.
+ひげ|n|râu||父[ちち]は 毎朝[まいあさ] ひげを そります。|Bố tôi sáng nào cũng cạo râu.
+首[くび]|n|cổ|thủ|きりんは 首[くび]が 長[なが]いです。|Hươu cao cổ có cổ dài.
+喉[のど]|n|họng|hầu|喉[のど]が 渇[かわ]いたので、水[みず]を 飲[の]みました。|Vì khát nên tôi đã uống nước.
+腕[うで]|n|cánh tay|oản|重[おも]い 荷物[にもつ]を 持[も]って、腕[うで]が 痛[いた]いです。|Xách hành lý nặng nên tôi đau tay.
+指[ゆび]|n|ngón tay|chỉ|包丁[ほうちょう]で 指[ゆび]を 切[き]りました。|Tôi bị dao cắt vào ngón tay.
+背中[せなか]|n|lưng|bối trung|背中[せなか]が かゆいです。|Tôi ngứa lưng.
+血[ち]|n|máu|huyết|指[ゆび]から 血[ち]が 出[で]て います。|Ngón tay đang chảy máu.
+熱[ねつ]|n|sốt; nhiệt|nhiệt|昨日[きのう]から 熱[ねつ]が あります。|Tôi bị sốt từ hôm qua.
+けが|n+|vết thương, bị thương||サッカーで 足[あし]に けがを しました。|Tôi bị thương ở chân khi đá bóng.
+注射[ちゅうしゃ]|n+|tiêm|chú xạ|病院[びょういん]で 注射[ちゅうしゃ]を されました。|Tôi bị tiêm ở bệnh viện.
+入院[にゅういん]|n+|nhập viện|nhập viện|祖父[そふ]が 入院[にゅういん]しました。|Ông tôi đã nhập viện.
+退院[たいいん]|n+|xuất viện|thoái viện|来週[らいしゅう] 退院[たいいん]できるそうです。|Nghe nói tuần sau được xuất viện.
+お 見舞[みま]い|n|thăm người ốm|kiến vũ|友達[ともだち]の お 見舞[みま]いに 行[い]きます。|Tôi đi thăm bạn ốm.
+具合[ぐあい]|n|tình trạng (sức khỏe, máy móc)|cụ hợp|今日[きょう]は 体[からだ]の 具合[ぐあい]が 悪[わる]いです。|Hôm nay tôi không khỏe.
+運動[うんどう]|n+|vận động, tập thể dục|vận động|健康[けんこう]の ために 運動[うんどう]して います。|Tôi tập thể dục vì sức khỏe.
+力[ちから]|n|sức mạnh|lực|兄[あに]は 力[ちから]が 強[つよ]いです。|Anh tôi khỏe.
+寝坊[ねぼう]|n+|ngủ quên, dậy muộn|tẩm phường|寝坊[ねぼう]して、学校[がっこう]に 遅[おく]れました。|Tôi ngủ quên nên đến trường muộn.
+# mind|Tâm trạng|気持ち
+心[こころ]|n|trái tim, tấm lòng|tâm|彼女[かのじょ]は 心[こころ]の 優[やさ]しい 人[ひと]です。|Cô ấy là người có tấm lòng hiền hậu.
+気持[きも]ち|n|cảm giác, tâm trạng|khí trì|親[おや]の 気持[きも]ちが 分[わ]かりました。|Tôi đã hiểu tâm trạng của bố mẹ.
+気分[きぶん]|n|tinh thần, tâm trạng (lúc này)|khí phân|船[ふね]に 乗[の]って 気分[きぶん]が 悪[わる]く なりました。|Đi thuyền tôi thấy khó chịu trong người.
+気[き]|n|tinh thần, ý định|khí|車[くるま]に 気[き]を つけて ください。|Hãy chú ý xe cộ.
+心配[しんぱい]|n+|lo lắng|tâm phối|母[はは]は いつも 私[わたし]の ことを 心配[しんぱい]して います。|Mẹ lúc nào cũng lo cho tôi.
+安心[あんしん]|n+|yên tâm|an tâm|無事[ぶじ]だと 聞[き]いて 安心[あんしん]しました。|Nghe nói bình an, tôi đã yên tâm.
+興味[きょうみ]|n|hứng thú, quan tâm|hứng vị|日本[にほん]の 文化[ぶんか]に 興味[きょうみ]が あります。|Tôi quan tâm đến văn hóa Nhật.
+楽[たの]しみ|n|niềm vui, điều mong đợi|lạc|旅行[りょこう]を 楽[たの]しみに して います。|Tôi rất mong chuyến du lịch.
+夢[ゆめ]|n|giấc mơ, ước mơ|mộng|私[わたし]の 夢[ゆめ]は 医者[いしゃ]に なる ことです。|Ước mơ của tôi là trở thành bác sĩ.
+嘘[うそ]|n|lời nói dối|hư|嘘[うそ]を ついては いけません。|Không được nói dối.
+遠慮[えんりょ]|n+|khách sáo, giữ ý|viễn lự|遠慮[えんりょ]しないで、たくさん 食[た]べて ください。|Đừng khách sáo, hãy ăn nhiều vào.
+失礼[しつれい]|n+|thất lễ|thất lễ|お 先[さき]に 失礼[しつれい]します。|Tôi xin phép về trước.
+お 礼[れい]|n|lời cảm ơn, quà cảm ơn|lễ|手伝[てつだ]って くれた 人[ひと]に お 礼[れい]を 言[い]いました。|Tôi đã cảm ơn người giúp mình.
+お 祝[いわ]い|n|lời chúc mừng, quà mừng|chúc|卒業[そつぎょう]の お 祝[いわ]いに 時計[とけい]を もらいました。|Tôi được tặng đồng hồ mừng tốt nghiệp.
+お 陰[かげ]|n|nhờ ơn|âm|先生[せんせい]の お 陰[かげ]で 合格[ごうかく]できました。|Nhờ thầy mà tôi đã đỗ.
+挨拶[あいさつ]|n+|chào hỏi|ai tạt|朝[あさ]、近所[きんじょ]の 人[ひと]に 挨拶[あいさつ]します。|Buổi sáng tôi chào hàng xóm.
+# town|Phố xá|町
+市[し]|n|thành phố (đơn vị hành chính)|thị|私[わたし]の 市[し]には 大[おお]きい 公園[こうえん]が あります。|Thành phố của tôi có công viên lớn.
+〜区[く]|ex|quận|khu|友達[ともだち]は 新宿[しんじゅく]区[く]に 住[す]んで います。|Bạn tôi sống ở quận Shinjuku.
+郊外[こうがい]|n|ngoại ô|giao ngoại|郊外[こうがい]に 家[いえ]を 建[た]てました。|Tôi đã xây nhà ở ngoại ô.
+田舎[いなか]|n|nông thôn, quê|điền xá|夏休[なつやす]みに 田舎[いなか]へ 帰[かえ]ります。|Nghỉ hè tôi về quê.
+近所[きんじょ]|n|hàng xóm, khu gần nhà|cận sở|近所[きんじょ]に 新[あたら]しい 店[みせ]が できました。|Gần nhà tôi có cửa hàng mới mở.
+場所[ばしょ]|n|địa điểm, chỗ|trường sở|会[あ]う 場所[ばしょ]を 決[き]めましょう。|Hãy chọn địa điểm gặp nhau.
+会場[かいじょう]|n|hội trường, nơi tổ chức|hội trường|会場[かいじょう]は 人[ひと]で いっぱいです。|Hội trường đông kín người.
+ビル|n|tòa nhà cao tầng||駅前[えきまえ]に 高[たか]い ビルが あります。|Trước ga có tòa nhà cao tầng.
+美術館[びじゅつかん]|n|bảo tàng mỹ thuật|mỹ thuật quán|美術館[びじゅつかん]で 有名[ゆうめい]な 絵[え]を 見[み]ました。|Tôi đã xem bức tranh nổi tiếng ở bảo tàng mỹ thuật.
+動物園[どうぶつえん]|n|sở thú|động vật viên|動物園[どうぶつえん]で パンダを 見[み]ました。|Tôi đã xem gấu trúc ở sở thú.
+神社[じんじゃ]|n|đền thần đạo|thần xã|お 正月[しょうがつ]に 神社[じんじゃ]へ 行[い]きます。|Tết tôi đi đền.
+お 寺[てら]|n|chùa|tự|京都[きょうと]には 古[ふる]い お 寺[てら]が たくさん あります。|Kyoto có nhiều chùa cổ.
+教会[きょうかい]|n|nhà thờ|giáo hội|二人[ふたり]は 教会[きょうかい]で 結婚[けっこん]しました。|Hai người đã kết hôn ở nhà thờ.
+床屋[とこや]|n|tiệm cắt tóc nam|sàng ốc|床屋[とこや]で 髪[かみ]を 切[き]って もらいました。|Tôi đã cắt tóc ở tiệm.
+旅館[りょかん]|n|nhà trọ kiểu Nhật|lữ quán|温泉[おんせん]の ある 旅館[りょかん]に 泊[と]まりました。|Tôi đã nghỉ ở nhà trọ có suối nước nóng.
+駐車場[ちゅうしゃじょう]|n|bãi đỗ xe|trú xa trường|この 店[みせ]には 駐車場[ちゅうしゃじょう]が ありません。|Cửa hàng này không có bãi đỗ xe.
+ガソリンスタンド|n|trạm xăng||ガソリンスタンドで 道[みち]を 聞[き]きました。|Tôi đã hỏi đường ở trạm xăng.
+エスカレーター|n|thang cuốn||エスカレーターで 三階[さんがい]へ 上[あ]がります。|Tôi lên tầng ba bằng thang cuốn.
+表[おもて]|n|mặt trước, phía ngoài|biểu|封筒[ふうとう]の 表[おもて]に 住所[じゅうしょ]を 書[か]きます。|Viết địa chỉ lên mặt trước phong bì.
+裏[うら]|n|mặt sau, phía sau|lý|家[いえ]の 裏[うら]に 小[ちい]さい 川[かわ]が あります。|Sau nhà có con sông nhỏ.
+周[まわ]り|n|xung quanh|chu|池[いけ]の 周[まわ]りを 走[はし]ります。|Tôi chạy quanh hồ.
+真[ま]ん 中[なか]|n|chính giữa|chân trung|部屋[へや]の 真[ま]ん 中[なか]に テーブルを 置[お]きました。|Tôi đã đặt bàn ở chính giữa phòng.
+間[あいだ]|n|khoảng giữa; trong khoảng|gian|銀行[ぎんこう]と 本屋[ほんや]の 間[あいだ]に 道[みち]が あります。|Giữa ngân hàng và hiệu sách có con đường.
+遠[とお]く|n|đằng xa|viễn|遠[とお]くに 山[やま]が 見[み]えます。|Đằng xa thấy núi.
+住所[じゅうしょ]|n|địa chỉ|trú sở|ここに 住所[じゅうしょ]と 名前[なまえ]を 書[か]いて ください。|Hãy viết địa chỉ và tên vào đây.
+飛行場[ひこうじょう]|n|bãi bay, phi trường|phi hành trường|飛行場[ひこうじょう]に 小[ちい]さい 飛行機[ひこうき]が あります。|Ở bãi bay có máy bay nhỏ.
+# transport|Giao thông|交通
+交通[こうつう]|n|giao thông|giao thông|この 町[まち]は 交通[こうつう]が 便利[べんり]です。|Thị trấn này giao thông thuận tiện.
+空港[くうこう]|n|sân bay|không cảng|空港[くうこう]まで バスで 一時間[いちじかん] かかります。|Đi xe buýt đến sân bay mất một tiếng.
+港[みなと]|n|bến cảng|cảng|港[みなと]に 大[おお]きい 船[ふね]が 着[つ]きました。|Con tàu lớn đã cập cảng.
+船[ふね]|n|tàu thủy, thuyền|thuyền|船[ふね]で 島[しま]へ 渡[わた]りました。|Tôi đã sang đảo bằng tàu thủy.
+急行[きゅうこう]|n|tàu tốc hành|cấp hành|急行[きゅうこう]は この 駅[えき]に 止[と]まりません。|Tàu tốc hành không dừng ở ga này.
+特急[とっきゅう]|n|tàu tốc hành đặc biệt|đặc cấp|特急[とっきゅう]の ほうが 速[はや]いです。|Tàu tốc hành đặc biệt nhanh hơn.
+乗[の]り 物[もの]|n|phương tiện đi lại|thừa vật|息子[むすこ]は 乗[の]り 物[もの]の 絵本[えほん]が 好[す]きです。|Con trai tôi thích sách tranh về xe cộ.
+オートバイ|n|xe máy phân khối lớn||兄[あに]は オートバイで 旅行[りょこう]して います。|Anh tôi du lịch bằng mô tô.
+運転[うんてん]|n+|lái xe|vận chuyển|お 酒[さけ]を 飲[の]んだら、運転[うんてん]しては いけません。|Đã uống rượu thì không được lái xe.
+ガソリン|n|xăng||ガソリンが もう すぐ なくなります。|Sắp hết xăng rồi.
+席[せき]|n|chỗ ngồi|tịch|お 年寄[としよ]りに 席[せき]を 譲[ゆず]りました。|Tôi đã nhường ghế cho người già.
+通[とお]り|n|con phố, đường lớn|thông|この 通[とお]りは 車[くるま]が 多[おお]いです。|Con phố này nhiều xe.
+坂[さか]|n|con dốc|phản|家[いえ]は 坂[さか]の 上[うえ]に あります。|Nhà ở trên dốc.
+途中[とちゅう]|n|giữa chừng, dọc đường|đồ trung|学校[がっこう]へ 行[い]く 途中[とちゅう]で 先生[せんせい]に 会[あ]いました。|Trên đường đến trường tôi gặp thầy.
+出発[しゅっぱつ]|n+|xuất phát|xuất phát|明日[あした]の 朝[あさ] 六時[ろくじ]に 出発[しゅっぱつ]します。|Sáu giờ sáng mai chúng tôi xuất phát.
+予約[よやく]|n+|đặt trước|dự ước|ホテルを 予約[よやく]して おきました。|Tôi đã đặt trước khách sạn.
+案内[あんない]|n+|hướng dẫn, dẫn đường|án nội|町[まち]を 案内[あんない]して あげましょう。|Để tôi dẫn bạn đi thăm thị trấn.
+見物[けんぶつ]|n+|tham quan|kiến vật|東京[とうきょう]を 見物[けんぶつ]しました。|Tôi đã tham quan Tokyo.
+# nature|Thiên nhiên|自然
+景色[けしき]|n|phong cảnh|cảnh sắc|山[やま]の 上[うえ]からの 景色[けしき]は 美[うつく]しいです。|Cảnh nhìn từ trên núi rất đẹp.
+森[もり]|n|rừng rậm|sâm|森[もり]の 中[なか]を 歩[ある]きました。|Tôi đã đi bộ trong rừng.
+林[はやし]|n|rừng thưa|lâm|学校[がっこう]の 後[うし]ろに 林[はやし]が あります。|Sau trường có khu rừng thưa.
+草[くさ]|n|cỏ|thảo|庭[にわ]の 草[くさ]を 取[と]りました。|Tôi đã nhổ cỏ trong vườn.
+葉[は]|n|lá cây|diệp|秋[あき]に なると、葉[は]が 赤[あか]く なります。|Đến mùa thu lá chuyển đỏ.
+枝[えだ]|n|cành cây|chi|鳥[とり]が 枝[えだ]に 止[と]まって います。|Con chim đang đậu trên cành.
+虫[むし]|n|côn trùng|trùng|夏[なつ]は 虫[むし]が 多[おお]いです。|Mùa hè nhiều côn trùng.
+小鳥[ことり]|n|chim nhỏ|tiểu điểu|朝[あさ]、小鳥[ことり]の 声[こえ]が 聞[き]こえます。|Buổi sáng nghe tiếng chim hót.
+島[しま]|n|hòn đảo|đảo|この 島[しま]には 猫[ねこ]が たくさん います。|Đảo này có rất nhiều mèo.
+湖[みずうみ]|n|hồ lớn|hồ|湖[みずうみ]で 魚[さかな]を 釣[つ]りました。|Tôi đã câu cá ở hồ.
+海岸[かいがん]|n|bờ biển|hải ngạn|海岸[かいがん]を 散歩[さんぽ]しました。|Tôi đã đi dạo bờ biển.
+砂[すな]|n|cát|sa|靴[くつ]に 砂[すな]が 入[はい]りました。|Cát lọt vào giày.
+星[ほし]|n|ngôi sao|tinh|今夜[こんや]は 星[ほし]が よく 見[み]えます。|Đêm nay thấy sao rất rõ.
+月[つき]|n|mặt trăng|nguyệt|今夜[こんや]の 月[つき]は 丸[まる]いです。|Trăng đêm nay tròn.
+雲[くも]|n|mây|vân|白[しろ]い 雲[くも]が 浮[う]かんで います。|Mây trắng đang trôi.
+光[ひかり]|n|ánh sáng|quang|窓[まど]から 光[ひかり]が 入[はい]ります。|Ánh sáng lọt qua cửa sổ.
+空気[くうき]|n|không khí|không khí|田舎[いなか]は 空気[くうき]が きれいです。|Nông thôn không khí trong lành.
+季節[きせつ]|n|mùa trong năm|quý tiết|一番[いちばん] 好[す]きな 季節[きせつ]は 秋[あき]です。|Mùa tôi thích nhất là mùa thu.
+天気予報[てんきよほう]|n|dự báo thời tiết|thiên khí dự báo|天気予報[てんきよほう]に よると、明日[あした]は 雨[あめ]です。|Theo dự báo thời tiết, ngày mai mưa.
+台風[たいふう]|n|bão|đài phong|台風[たいふう]で 電車[でんしゃ]が 止[と]まりました。|Tàu ngừng chạy vì bão.
+地震[じしん]|n|động đất|địa chấn|日本[にほん]は 地震[じしん]が 多[おお]い 国[くに]です。|Nhật Bản là nước nhiều động đất.
+音[おと]|n|âm thanh, tiếng động|âm|変[へん]な 音[おと]が しました。|Có tiếng động lạ.

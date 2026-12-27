@@ -1,13 +1,13 @@
 "use client";
 import { ArrowLeft, ArrowRight, Check, Eye, EyeOff, Sparkles, X } from "lucide-react";
 import Link from "next/link";
-import { type CSSProperties, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { lineOf } from "@/lib/stations";
 import { finishSection, useProgress, useReady } from "@/lib/store";
 import { countDone, lessonOpen, needLessons, needParts, stationOpen } from "@/lib/unlock";
 import type { LessonFull, Section } from "@/lib/types";
 import { Finale } from "./finale";
-import { ItemCard } from "./item-card";
+import { FlashCard } from "./flash-card";
 import { Neko, NekoHead } from "./mascot";
 import { Quiz, type QuizResult } from "./quiz";
 import { Art, Hanamaru, RailBar, Stops, Window } from "./ride";
@@ -47,7 +47,7 @@ export function LessonPlayer({ lesson }: { lesson: LessonFull }) {
   /** Giờ trong ngày của bài, trùng với tranh trên vé ở trang lộ trình. */
   const sky = lesson.stageLessonIds.indexOf(lesson.id) / Math.max(1, lesson.stageLessonIds.length - 1);
   return (
-    <div data-line={lesson.level} className="relative isolate mx-auto flex min-h-dvh max-w-2xl flex-col px-4 pb-10 sm:px-6">
+    <div data-line={lesson.level} className={`relative isolate mx-auto flex min-h-svh max-w-2xl flex-col px-4 sm:px-6 ${phase.at === "study" ? "pb-4" : "pb-10"}`}>
       <Window level={lesson.level} t={sky} at={s < 0 ? 0 : (s + (phase.at === "checkpoint" ? 1 : prog[0] / prog[1])) / list.length} />
       <header className="flex h-16 items-center gap-4">
         {phase.at === "study" || phase.at === "quiz" ? (
@@ -63,14 +63,14 @@ export function LessonPlayer({ lesson }: { lesson: LessonFull }) {
           <section className="big-ticket">
             <div className="relative h-56 overflow-hidden">
               <Art id="hero" level={lesson.level} t={sky} station={station} className="absolute inset-0" />
-              <p className="absolute top-4 left-4 max-w-[62%] rounded-2xl rounded-bl-sm bg-card/95 px-4 py-2 leading-snug sm:max-w-sm">{ready && p.done[lesson.id] ? `Lần trước bạn đúng ${p.done[lesson.id].acc}%. Học lại phần nào cũng được!` : "Xong từng phần là được lưu ngay, nghỉ giữa chừng cũng không sao!"}</p>
+              <p className="absolute top-4 left-4 max-w-[62%] rounded-2xl rounded-bl-sm bg-card/95 px-4 py-2 leading-snug sm:max-w-sm">{ready && p.done[lesson.id] && !p.done[lesson.id].skip ? `Lần trước bạn đúng ${p.done[lesson.id].acc}%. Học lại phần nào cũng được!` : "Xong từng phần là được lưu ngay, nghỉ giữa chừng cũng không sao!"}</p>
               <Neko className="absolute right-3 -bottom-1 w-32 sm:right-8 sm:w-40" />
             </div>
             <div className="guil border-t-2 border-dashed border-line/50 px-5 pt-5 pb-6 sm:px-8">
               <p className="flex flex-wrap items-baseline justify-between gap-x-4 font-bold text-line"><span lang="ja">{lesson.ja}</span><span className="text-sm">Ga {station.vi}, bài {lesson.no}</span></p>
               <h1 className="mt-1 text-3xl sm:text-4xl">{lesson.title}{lesson.part && <span className="text-muted"> {lesson.part}</span>}</h1>
               <ul className="mt-3 flex flex-wrap gap-2">{lesson.counts.map((c) => <li key={c.label} className="rounded-lg bg-line-soft px-3 py-1 text-line"><b className="text-lg font-extrabold">{c.n}</b> {c.label}</li>)}</ul>
-              {ready && p.done[lesson.id] && <button type="button" className="btn btn-quiet mt-4" onClick={() => go({ at: "end", stage: false, level: false, opened: false })}><Sparkles className="size-5" />Xem lại pháo hoa</button>}
+              {ready && p.done[lesson.id] && !p.done[lesson.id].skip && <button type="button" className="btn btn-quiet mt-4" onClick={() => go({ at: "end", stage: false, level: false, opened: false })}><Sparkles className="size-5" />Xem lại pháo hoa</button>}
             </div>
           </section>
           {/* Mỗi phần là một bến trên đường ray */}
@@ -127,14 +127,8 @@ function Study({ section, onProgress, onDone }: { section: Section; onProgress: 
   if (section.dialogue) return <DialogueView d={section.dialogue} onDone={onDone} />;
   const move = (k: number) => { setDir(k < i ? -1 : 1); setI(k); onProgress(k, n); window.scrollTo(0, 0); };
   return (
-    <div className="flex flex-1 flex-col gap-5 pt-4">
-      <div className="flash" data-left={Math.min(2, n - 1 - i)}>
-        <svg viewBox="0 0 28 44" className="flash-ring" fill="none" aria-hidden="true"><ellipse cx="14" cy="34" rx="6" ry="6" fill="var(--sunk)" stroke="var(--edge)" strokeWidth="2" /><path d="M14 36C2 34 2 4 14 3s12 24 4 30" stroke="#8b96ad" strokeWidth="4" strokeLinecap="round" /><path d="M7 12q2-6 6-7" stroke="#e8edf6" strokeWidth="2" strokeLinecap="round" /></svg>
-        <div key={i} className="flash-card" style={{ "--dir": dir } as CSSProperties}>
-          <h1 className="guil flex items-center justify-between border-b-2 border-dashed border-edge py-2.5 pr-5 pl-16 text-base text-line"><span>{section.title}</span><span>Thẻ {i + 1}/{n}</span></h1>
-          <div className="p-5 sm:px-8 sm:py-7"><ItemCard item={section.items[i]} /></div>
-        </div>
-      </div>
+    <div className="flex flex-1 flex-col gap-4">
+      <FlashCard key={i} item={section.items[i]} seed={i} label={section.title} note={`${i + 1}/${n}`} left={n - 1 - i} dir={dir} onSwipe={(d) => { const k = i + d; if (k < 0 || k >= n) return false; move(k); return true; }} />
       <div className="sticky bottom-4 z-10 mt-auto flex gap-3">
         <button type="button" className="btn btn-quiet disabled:text-edge disabled:opacity-100" disabled={i === 0} onClick={() => move(i - 1)} aria-label="Thẻ trước"><ArrowLeft className="size-5" /></button>
         <button ref={btn} type="button" className="btn flex-1" onClick={() => (i + 1 < n ? move(i + 1) : onDone())}>{i + 1 < n ? "Thẻ tiếp" : "Kiểm tra nhanh"}<ArrowRight className="size-5" /></button>

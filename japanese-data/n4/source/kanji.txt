@@ -1,0 +1,166 @@
+力|lực|sức, lực|リョク、リキ|ちから
+口|khẩu|miệng, cửa|コウ、ク|くち
+手|thủ|tay|シュ|て
+目|mục|mắt|モク|め
+足|túc|chân; đủ|ソク|あし、た.りる、た.す
+心|tâm|tim, lòng|シン|こころ
+体|thể|cơ thể|タイ、テイ|からだ
+犬|khuyển|chó|ケン|いぬ
+牛|ngưu|bò, trâu|ギュウ|うし
+鳥|điểu|chim|チョウ|とり
+魚|ngư|cá|ギョ|さかな、うお
+肉|nhục|thịt|ニク|
+花|hoa|bông hoa|カ|はな
+茶|trà|trà|チャ、サ|
+飯|phạn|cơm, bữa ăn|ハン|めし
+味|vị|vị, mùi vị|ミ|あじ、あじ.わう
+田|điền|ruộng|デン|た
+町|đinh|thị trấn, khu phố|チョウ|まち
+家|gia|nhà|カ、ケ|いえ、や、うち
+室|thất|căn phòng|シツ|むろ
+屋|ốc|cửa hàng, mái nhà|オク|や
+店|điếm|cửa tiệm|テン|みせ
+場|trường|chỗ, nơi|ジョウ|ば
+地|địa|đất|チ、ジ|
+図|đồ|bản vẽ, hình vẽ|ズ、ト|はか.る
+画|họa|tranh, nét vẽ|ガ、カク|
+工|công|chế tạo, thợ|コウ、ク|
+文|văn|câu, văn|ブン、モン|ふみ
+字|tự|chữ|ジ|
+正|chính|đúng|セイ、ショウ|ただ.しい、ただ.す
+立|lập|đứng|リツ|た.つ、た.てる
+早|tảo|sớm|ソウ|はや.い、はや.める
+夕|tịch|chiều tối|セキ|ゆう
+夜|dạ|đêm|ヤ|よる、よ
+朝|triêu|buổi sáng|チョウ|あさ
+昼|trú|buổi trưa|チュウ|ひる
+春|xuân|mùa xuân|シュン|はる
+夏|hạ|mùa hè|カ|なつ
+秋|thu|mùa thu|シュウ|あき
+冬|đông|mùa đông|トウ|ふゆ
+週|chu|tuần|シュウ|
+曜|diệu|ngày trong tuần|ヨウ|
+赤|xích|màu đỏ|セキ|あか、あか.い
+青|thanh|màu xanh|セイ|あお、あお.い
+黒|hắc|màu đen|コク|くろ、くろ.い
+色|sắc|màu sắc|ショク、シキ|いろ
+空|không|bầu trời; trống|クウ|そら、あ.く、す.く、から
+海|hải|biển|カイ|うみ
+野|dã|cánh đồng|ヤ|の
+風|phong|gió|フウ|かぜ
+明|minh|sáng sủa|メイ、ミョウ|あか.るい、あ.ける
+音|âm|âm thanh|オン|おと、ね
+楽|lạc|vui; nhạc|ガク、ラク|たの.しい、たの.しむ
+歌|ca|bài hát, hát|カ|うた、うた.う
+兄|huynh|anh trai|ケイ、キョウ|あに
+弟|đệ|em trai|テイ、ダイ|おとうと
+姉|tỷ|chị gái|シ|あね
+妹|muội|em gái|マイ|いもうと
+親|thân|bố mẹ; thân thiết|シン|おや、した.しい
+族|tộc|họ hàng, dòng tộc|ゾク|
+私|tư|tôi; riêng tư|シ|わたし、わたくし
+主|chủ|chủ, chính|シュ|ぬし、おも
+者|giả|người (làm gì)|シャ|もの
+員|viên|thành viên|イン|
+自|tự|bản thân|ジ、シ|みずか.ら
+世|thế|đời, thế gian|セイ、セ|よ
+界|giới|ranh giới, giới|カイ|
+代|đại|thay thế; thời đại|ダイ、タイ|か.わる、か.える、よ
+元|nguyên|gốc, ban đầu|ゲン、ガン|もと
+公|công|công cộng|コウ|おおやけ
+社|xã|công ty; đền|シャ|やしろ
+会|hội|gặp, họp|カイ、エ|あ.う
+京|kinh|kinh đô|キョウ、ケイ|みやこ
+英|anh|nước Anh; tài hoa|エイ|
+漢|hán|Trung Hoa, Hán|カン|
+洋|dương|đại dương; kiểu Tây|ヨウ|
+多|đa|nhiều|タ|おお.い
+少|thiếu|ít|ショウ|すく.ない、すこ.し
+古|cổ|cũ|コ|ふる.い
+新|tân|mới|シン|あたら.しい
+広|quảng|rộng|コウ|ひろ.い、ひろ.げる
+近|cận|gần|キン|ちか.い
+強|cường|mạnh|キョウ、ゴウ|つよ.い
+重|trọng|nặng|ジュウ、チョウ|おも.い、かさ.ねる
+安|an|rẻ; yên ổn|アン|やす.い
+悪|ác|xấu, tồi|アク|わる.い
+同|đồng|giống nhau, cùng|ドウ|おな.じ
+別|biệt|khác; chia lìa|ベツ|わか.れる
+特|đặc|đặc biệt|トク|
+不|bất|không (phủ định)|フ、ブ|
+真|chân|thật; chính giữa|シン|ま
+方|phương|phía; cách|ホウ|かた
+台|đài|bệ, máy móc (đếm)|ダイ、タイ|
+度|độ|lần; mức độ|ド|たび
+以|dĩ|lấy mốc từ|イ|
+言|ngôn|nói|ゲン、ゴン|い.う、こと
+思|tư|nghĩ|シ|おも.う
+考|khảo|suy xét|コウ|かんが.える
+知|tri|biết|チ|し.る、し.らせる
+答|đáp|trả lời|トウ|こた.える、こた.え
+問|vấn|hỏi|モン|と.う、と.い
+題|đề|đề mục|ダイ|
+意|ý|ý nghĩa, ý định|イ|
+教|giáo|dạy|キョウ|おし.える、おそ.わる
+習|tập|luyện tập, học|シュウ|なら.う
+勉|miễn|gắng sức|ベン|つと.める
+研|nghiên|mài giũa, nghiên cứu|ケン|と.ぐ
+究|cứu|tìm tòi đến cùng|キュウ|きわ.める
+理|lý|lý lẽ|リ|
+計|kế|đo, tính toán|ケイ|はか.る
+試|thí|thử|シ|ため.す、こころ.みる
+験|nghiệm|kiểm chứng|ケン|
+質|chất|chất lượng, bản chất|シツ|
+紙|chỉ|giấy|シ|かみ
+写|tả|sao chép, chụp|シャ|うつ.す、うつ.る
+映|ánh|chiếu, phản chiếu|エイ|うつ.る、うつ.す
+走|tẩu|chạy|ソウ|はし.る
+歩|bộ|đi bộ|ホ|ある.く、あゆ.む
+止|chỉ|dừng|シ|と.まる、と.める、や.む、や.める
+起|khởi|thức dậy; xảy ra|キ|お.きる、お.こす、お.こる
+急|cấp|vội, gấp|キュウ|いそ.ぐ
+待|đãi|chờ đợi|タイ|ま.つ
+持|trì|cầm, có|ジ|も.つ
+使|sử|dùng|シ|つか.う
+作|tác|làm ra, tạo|サク、サ|つく.る
+切|thiết|cắt|セツ|き.る、き.れる
+着|trước|mặc; đến nơi|チャク|き.る、つ.く
+服|phục|quần áo|フク|
+飲|ẩm|uống|イン|の.む
+料|liệu|nguyên liệu; phí|リョウ|
+買|mãi|mua|バイ|か.う
+売|mại|bán|バイ|う.る、う.れる
+貸|thải|cho mượn|タイ|か.す
+借|tá|mượn, vay|シャク|か.りる
+品|phẩm|hàng hóa|ヒン|しな
+物|vật|đồ vật|ブツ、モツ|もの
+事|sự|sự việc|ジ|こと
+仕|sĩ|phục vụ, làm việc|シ|つか.える
+業|nghiệp|nghề nghiệp, ngành|ギョウ|わざ
+用|dụng|việc cần; sử dụng|ヨウ|もち.いる
+注|chú|rót; chú ý|チュウ|そそ.ぐ
+送|tống|gửi, tiễn|ソウ|おく.る
+集|tập|tập hợp|シュウ|あつ.まる、あつ.める
+始|thủy|bắt đầu|シ|はじ.める、はじ.まる
+終|chung|kết thúc|シュウ|お.わる、お.える
+開|khai|mở|カイ|あ.く、あ.ける、ひら.く
+通|thông|đi qua, đi lại|ツウ|とお.る、かよ.う
+帰|quy|trở về|キ|かえ.る
+去|khứ|rời bỏ, đã qua|キョ、コ|さ.る
+発|phát|xuất phát, phát ra|ハツ|
+動|động|chuyển động|ドウ|うご.く、うご.かす
+運|vận|vận chuyển; vận may|ウン|はこ.ぶ
+転|chuyển|lăn, xoay|テン|ころ.ぶ、ころ.がる
+建|kiến|xây dựng|ケン|た.てる、た.つ
+住|trú|ở, cư trú|ジュウ|す.む
+有|hữu|có, sở hữu|ユウ、ウ|あ.る
+死|tử|chết|シ|し.ぬ
+医|y|chữa bệnh|イ|
+病|bệnh|ốm đau|ビョウ|やまい、や.む
+院|viện|bệnh viện, viện|イン|
+館|quán|tòa nhà lớn (công cộng)|カン|やかた
+堂|đường|hội trường, sảnh|ドウ|
+銀|ngân|bạc (kim loại)|ギン|
+駅|dịch|nhà ga|エキ|
+道|đạo|con đường|ドウ|みち
+旅|lữ|chuyến đi xa|リョ|たび

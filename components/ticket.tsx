@@ -16,9 +16,9 @@ function Name({ l, children }: { l: LessonMeta; children?: ReactNode }) {
   );
 }
 
-export function Ticket({ lesson: l, station, k, n, isNext, locked, hint, acc, part }: {
+export function Ticket({ lesson: l, station, k, n, isNext, locked, hint, acc, skipped, part }: {
   lesson: LessonMeta; station: Station; /** Thứ tự của bài trong ga, và tổng số bài của ga. */ k: number; n: number;
-  isNext: boolean; locked: boolean; hint?: string; acc?: number; part: number;
+  isNext: boolean; locked: boolean; hint?: string; acc?: number; /** Bỏ qua vì đã biết. */ skipped?: boolean; part: number;
 }) {
   if (locked) return (
     <div className="ticket-wrap ticket-locked">
@@ -47,7 +47,7 @@ export function Ticket({ lesson: l, station, k, n, isNext, locked, hint, acc, pa
     <Link href={`/lesson/${l.id}`} className="ticket-wrap">
       <span className="ticket">
         <Stub no={l.no} />
-        <span className="min-w-0 self-center px-4 py-3"><Name l={l} /></span>
+        <span className="min-w-0 self-center px-4 py-3"><Name l={l}>{skipped ? "Đã bỏ qua, chạm để học lại" : undefined}</Name></span>
         <span className="grid w-16 place-items-center self-center"><ChevronRight className="text-muted" /></span>
       </span>
     </Link>

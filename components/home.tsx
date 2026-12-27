@@ -40,7 +40,7 @@ export function Home({ levels, stages }: { levels: Record<LevelSlug, L[]>; stage
         <div className={`relative grid w-full max-w-md gap-4 ${ready ? "a-rise" : "invisible"}`}>
           {level
             ? <EkiSign {...st} prev={at > 0 ? `← ${line.stations[at - 1].vi}` : "Ga đầu"} next={line.stations[at + 1] ? `${line.stations[at + 1].vi} →` : "Ga cuối"} />
-            : <EkiSign ja="日本語" kana="にほんご" vi="Tiếng Nhật" prev="N3, N2" next="N1 →" />}
+            : <EkiSign ja="日本語" kana="にほんご" vi="Tiếng Nhật" prev="N5, N4" next="N3, N2, N1 →" />}
           <div className="pass">
             <div className="pass-in">
               <p className="grid place-content-center justify-items-center gap-1 bg-line text-on-line"><b className="text-2xl leading-none font-extrabold">{level ? line.name : "JLPT"}</b>{next && <span className="text-center text-xs font-bold">Bài {next.no}</span>}</p>
@@ -76,14 +76,14 @@ export function Home({ levels, stages }: { levels: Record<LevelSlug, L[]>; stage
 
       <section id="tuyen" className="scroll-mt-20">
         <h2 className="mb-4 text-2xl">{level ? "Các tuyến" : "Chọn tuyến của bạn"}</h2>
-        <div className="grid gap-5 md:grid-cols-3">
-          {LINES.map((x) => {
+        <div className="grid gap-5 sm:grid-cols-2">
+          {LINES.map((x, i) => {
             const ls = levels[x.slug];
             const done = ls.filter((l) => p.done[l.id]).length;
             const sum = (label: string) => ls.reduce((a, l) => a + (l.counts.find((c) => c.label === label)?.n ?? 0), 0);
             return (
-              <Link key={x.slug} href={`/${x.slug}`} onClick={() => { if (!level) setLevel(x.slug); }} data-line={x.slug} className={`poster group flex flex-col ${level === x.slug ? "border-line" : "border-edge"}`}>
-                <Poster level={x.slug} ja={x.ja} className="h-48 sm:h-64 md:h-60 lg:h-72" />
+              <Link key={x.slug} href={`/${x.slug}`} onClick={() => { if (!level) setLevel(x.slug); }} data-line={x.slug} className={`poster group flex flex-col sm:last:col-span-2 sm:last:flex-row ${level === x.slug ? "border-line" : "border-edge"}`}>
+                <Poster level={x.slug} ja={x.ja} className={`h-48 sm:h-64 md:h-60 lg:h-72 ${i === LINES.length - 1 ? "sm:w-1/2 sm:shrink-0" : ""}`} />
                 <div className="flex flex-1 flex-col p-5">
                   <h3 className="flex items-center gap-3"><span className="rounded-xl bg-line px-3 py-1 text-2xl leading-tight font-extrabold text-on-line">{x.name}</span><span className="text-base leading-tight">{x.route}</span></h3>
                   <p className="mt-3">{x.blurb}</p>

@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
-    "test": "node --import tsx --test tests/*.test.ts"
+    "test": "node --import tsx --test tests/*.test.ts",
+    "data:n5": "tsx scripts/build-basic.ts n5",
+    "data:n4": "tsx scripts/build-basic.ts n4"
   },
   "dependencies": {
     "@fontsource/klee-one": "^6.0.0",

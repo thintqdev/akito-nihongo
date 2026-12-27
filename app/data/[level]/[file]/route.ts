@@ -1,11 +1,11 @@
-import { conjFile, DATA_FILES, dictFile, extraFile, LEVEL_SLUGS, quizFile } from "@/lib/data";
+import { conjFile, dataFiles, dictFile, extraFile, LEVEL_SLUGS, quizFile } from "@/lib/data";
 import type { LevelSlug, QuizKind } from "@/lib/types";
 
 export const dynamic = "force-static";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return LEVEL_SLUGS.flatMap((level) => DATA_FILES.map((f) => ({ level, file: `${f}.json` })));
+  return LEVEL_SLUGS.flatMap((level) => dataFiles(level).map((f) => ({ level, file: `${f}.json` })));
 }
 
 export async function GET(_: Request, { params }: { params: Promise<{ level: string; file: string }> }) {

@@ -1,6 +1,6 @@
 "use client";
 import { Download, Upload, Volume2 } from "lucide-react";
-import { type ReactNode, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { speak, useJaVoice } from "@/lib/client";
 import { dayKey } from "@/lib/srs";
 import { exportText, importText, resetAll, setFurigana, setGoal, useProgress, useReady } from "@/lib/store";
@@ -14,7 +14,7 @@ import { Ruby } from "./ui";
 /** Mức mục tiêu đặt theo loại tàu, từ tàu chậm đến Shinkansen. */
 const GOALS = [{ n: 15, ja: "各停", vi: "Tàu chậm" }, { n: 30, ja: "快速", vi: "Tàu nhanh" }, { n: 60, ja: "特急", vi: "Tốc hành" }, { n: 100, ja: "新幹線", vi: "Shinkansen" }];
 
-export function SettingsForm({ children }: { children: ReactNode }) {
+export function SettingsForm() {
   const p = useProgress();
   const ready = useReady();
   const voice = useJaVoice();
@@ -103,7 +103,6 @@ export function SettingsForm({ children }: { children: ReactNode }) {
             </div>
           </section>
         </div>
-        {children}
       </div>
     </div>
   );

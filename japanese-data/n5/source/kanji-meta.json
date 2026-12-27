@@ -1,0 +1,764 @@
+{
+"一": {
+"strokes": 1,
+"grade": 1,
+"freq": 2,
+"meaningsEn": [
+"one",
+"one radical (no.1)"
+]
+},
+"二": {
+"strokes": 2,
+"grade": 1,
+"freq": 9,
+"meaningsEn": [
+"two",
+"two radical (no. 7)"
+]
+},
+"三": {
+"strokes": 3,
+"grade": 1,
+"freq": 14,
+"meaningsEn": [
+"three"
+]
+},
+"四": {
+"strokes": 5,
+"grade": 1,
+"freq": 47,
+"meaningsEn": [
+"four"
+]
+},
+"五": {
+"strokes": 4,
+"grade": 1,
+"freq": 31,
+"meaningsEn": [
+"five"
+]
+},
+"六": {
+"strokes": 4,
+"grade": 1,
+"freq": 93,
+"meaningsEn": [
+"six"
+]
+},
+"七": {
+"strokes": 2,
+"grade": 1,
+"freq": 115,
+"meaningsEn": [
+"seven"
+]
+},
+"八": {
+"strokes": 2,
+"grade": 1,
+"freq": 92,
+"meaningsEn": [
+"eight",
+"eight radical (no. 12)"
+]
+},
+"九": {
+"strokes": 2,
+"grade": 1,
+"freq": 55,
+"meaningsEn": [
+"nine"
+]
+},
+"十": {
+"strokes": 2,
+"grade": 1,
+"freq": 8,
+"meaningsEn": [
+"ten"
+]
+},
+"百": {
+"strokes": 6,
+"grade": 1,
+"freq": 163,
+"meaningsEn": [
+"hundred"
+]
+},
+"千": {
+"strokes": 3,
+"grade": 1,
+"freq": 195,
+"meaningsEn": [
+"thousand"
+]
+},
+"万": {
+"strokes": 3,
+"grade": 2,
+"freq": 375,
+"meaningsEn": [
+"ten thousand",
+"10,000"
+]
+},
+"円": {
+"strokes": 4,
+"grade": 1,
+"freq": 69,
+"meaningsEn": [
+"circle",
+"yen",
+"round"
+]
+},
+"日": {
+"strokes": 4,
+"grade": 1,
+"freq": 1,
+"meaningsEn": [
+"day",
+"sun",
+"japan",
+"counter for days"
+]
+},
+"月": {
+"strokes": 4,
+"grade": 1,
+"freq": 23,
+"meaningsEn": [
+"month",
+"moon"
+]
+},
+"火": {
+"strokes": 4,
+"grade": 1,
+"freq": 574,
+"meaningsEn": [
+"fire"
+]
+},
+"水": {
+"strokes": 4,
+"grade": 1,
+"freq": 223,
+"meaningsEn": [
+"water"
+]
+},
+"木": {
+"strokes": 4,
+"grade": 1,
+"freq": 317,
+"meaningsEn": [
+"tree",
+"wood"
+]
+},
+"金": {
+"strokes": 8,
+"grade": 1,
+"freq": 53,
+"meaningsEn": [
+"gold"
+]
+},
+"土": {
+"strokes": 3,
+"grade": 1,
+"freq": 307,
+"meaningsEn": [
+"soil",
+"earth",
+"ground",
+"turkey"
+]
+},
+"年": {
+"strokes": 6,
+"grade": 1,
+"freq": 6,
+"meaningsEn": [
+"year",
+"counter for years"
+]
+},
+"時": {
+"strokes": 10,
+"grade": 2,
+"freq": 16,
+"meaningsEn": [
+"time",
+"hour"
+]
+},
+"分": {
+"strokes": 4,
+"grade": 2,
+"freq": 24,
+"meaningsEn": [
+"part",
+"minute of time",
+"segment",
+"share",
+"degree",
+"one's lot",
+"duty",
+"understand",
+"know",
+"rate",
+"1%",
+"chances",
+"shaku/100"
+]
+},
+"半": {
+"strokes": 5,
+"grade": 2,
+"freq": 224,
+"meaningsEn": [
+"half",
+"middle",
+"odd number",
+"semi-",
+"part-"
+]
+},
+"今": {
+"strokes": 4,
+"grade": 2,
+"freq": 49,
+"meaningsEn": [
+"now"
+]
+},
+"午": {
+"strokes": 4,
+"grade": 2,
+"freq": 154,
+"meaningsEn": [
+"noon",
+"sign of the horse",
+"11am-1pm",
+"seventh sign of chinese zodiac"
+]
+},
+"前": {
+"strokes": 9,
+"grade": 2,
+"freq": 27,
+"meaningsEn": [
+"in front",
+"before"
+]
+},
+"後": {
+"strokes": 9,
+"grade": 2,
+"freq": 26,
+"meaningsEn": [
+"behind",
+"back",
+"later"
+]
+},
+"間": {
+"strokes": 12,
+"grade": 2,
+"freq": 33,
+"meaningsEn": [
+"interval",
+"space"
+]
+},
+"毎": {
+"strokes": 6,
+"grade": 2,
+"freq": 436,
+"meaningsEn": [
+"every"
+]
+},
+"先": {
+"strokes": 6,
+"grade": 1,
+"freq": 173,
+"meaningsEn": [
+"before",
+"ahead",
+"previous",
+"future",
+"precedence"
+]
+},
+"人": {
+"strokes": 2,
+"grade": 1,
+"freq": 5,
+"meaningsEn": [
+"person"
+]
+},
+"男": {
+"strokes": 7,
+"grade": 1,
+"freq": 240,
+"meaningsEn": [
+"male"
+]
+},
+"女": {
+"strokes": 3,
+"grade": 1,
+"freq": 151,
+"meaningsEn": [
+"woman",
+"female"
+]
+},
+"子": {
+"strokes": 3,
+"grade": 1,
+"freq": 72,
+"meaningsEn": [
+"child",
+"sign of the rat",
+"11pm-1am",
+"first sign of chinese zodiac"
+]
+},
+"父": {
+"strokes": 4,
+"grade": 2,
+"freq": 646,
+"meaningsEn": [
+"father"
+]
+},
+"母": {
+"strokes": 5,
+"grade": 2,
+"freq": 570,
+"meaningsEn": [
+"mother"
+]
+},
+"友": {
+"strokes": 4,
+"grade": 2,
+"freq": 622,
+"meaningsEn": [
+"friend"
+]
+},
+"名": {
+"strokes": 6,
+"grade": 1,
+"freq": 177,
+"meaningsEn": [
+"name",
+"noted",
+"distinguished",
+"reputation"
+]
+},
+"学": {
+"strokes": 8,
+"grade": 1,
+"freq": 63,
+"meaningsEn": [
+"study",
+"learning",
+"science"
+]
+},
+"校": {
+"strokes": 10,
+"grade": 1,
+"freq": 294,
+"meaningsEn": [
+"exam",
+"school",
+"printing",
+"proof",
+"correction"
+]
+},
+"生": {
+"strokes": 5,
+"grade": 1,
+"freq": 29,
+"meaningsEn": [
+"life",
+"genuine",
+"birth"
+]
+},
+"本": {
+"strokes": 5,
+"grade": 1,
+"freq": 10,
+"meaningsEn": [
+"book",
+"present",
+"main",
+"origin",
+"true",
+"real",
+"counter for long cylindrical things"
+]
+},
+"書": {
+"strokes": 10,
+"grade": 2,
+"freq": 169,
+"meaningsEn": [
+"write"
+]
+},
+"読": {
+"strokes": 14,
+"grade": 2,
+"freq": 618,
+"meaningsEn": [
+"read"
+]
+},
+"話": {
+"strokes": 13,
+"grade": 2,
+"freq": 134,
+"meaningsEn": [
+"tale",
+"talk"
+]
+},
+"語": {
+"strokes": 14,
+"grade": 2,
+"freq": 301,
+"meaningsEn": [
+"word",
+"speech",
+"language"
+]
+},
+"聞": {
+"strokes": 14,
+"grade": 2,
+"freq": 319,
+"meaningsEn": [
+"hear",
+"ask",
+"listen"
+]
+},
+"見": {
+"strokes": 7,
+"grade": 1,
+"freq": 22,
+"meaningsEn": [
+"see",
+"hopes",
+"chances",
+"idea",
+"opinion",
+"look at",
+"visible"
+]
+},
+"行": {
+"strokes": 6,
+"grade": 2,
+"freq": 20,
+"meaningsEn": [
+"going",
+"journey",
+"carry out",
+"conduct",
+"act",
+"line",
+"row",
+"bank"
+]
+},
+"来": {
+"strokes": 7,
+"grade": 2,
+"freq": 102,
+"meaningsEn": [
+"come",
+"due",
+"next",
+"cause",
+"become"
+]
+},
+"食": {
+"strokes": 9,
+"grade": 2,
+"freq": 328,
+"meaningsEn": [
+"eat",
+"food"
+]
+},
+"休": {
+"strokes": 6,
+"grade": 1,
+"freq": 642,
+"meaningsEn": [
+"rest",
+"day off",
+"retire",
+"sleep"
+]
+},
+"出": {
+"strokes": 5,
+"grade": 1,
+"freq": 13,
+"meaningsEn": [
+"exit",
+"leave",
+"go out",
+"come out",
+"put out",
+"protrude"
+]
+},
+"入": {
+"strokes": 2,
+"grade": 1,
+"freq": 56,
+"meaningsEn": [
+"enter",
+"insert"
+]
+},
+"何": {
+"strokes": 7,
+"grade": 2,
+"freq": 340,
+"meaningsEn": [
+"what"
+]
+},
+"大": {
+"strokes": 3,
+"grade": 1,
+"freq": 7,
+"meaningsEn": [
+"large",
+"big"
+]
+},
+"小": {
+"strokes": 3,
+"grade": 1,
+"freq": 114,
+"meaningsEn": [
+"little",
+"small"
+]
+},
+"高": {
+"strokes": 10,
+"grade": 2,
+"freq": 65,
+"meaningsEn": [
+"tall",
+"high",
+"expensive"
+]
+},
+"長": {
+"strokes": 8,
+"grade": 2,
+"freq": 12,
+"meaningsEn": [
+"long",
+"leader",
+"superior",
+"senior"
+]
+},
+"白": {
+"strokes": 5,
+"grade": 1,
+"freq": 483,
+"meaningsEn": [
+"white"
+]
+},
+"上": {
+"strokes": 3,
+"grade": 1,
+"freq": 35,
+"meaningsEn": [
+"above",
+"up"
+]
+},
+"下": {
+"strokes": 3,
+"grade": 1,
+"freq": 97,
+"meaningsEn": [
+"below",
+"down",
+"descend",
+"give",
+"low",
+"inferior"
+]
+},
+"中": {
+"strokes": 4,
+"grade": 1,
+"freq": 11,
+"meaningsEn": [
+"in",
+"inside",
+"middle",
+"mean",
+"center"
+]
+},
+"外": {
+"strokes": 5,
+"grade": 2,
+"freq": 81,
+"meaningsEn": [
+"outside"
+]
+},
+"左": {
+"strokes": 5,
+"grade": 1,
+"freq": 630,
+"meaningsEn": [
+"left"
+]
+},
+"右": {
+"strokes": 5,
+"grade": 1,
+"freq": 602,
+"meaningsEn": [
+"right"
+]
+},
+"東": {
+"strokes": 8,
+"grade": 2,
+"freq": 37,
+"meaningsEn": [
+"east"
+]
+},
+"西": {
+"strokes": 6,
+"grade": 2,
+"freq": 259,
+"meaningsEn": [
+"west",
+"spain"
+]
+},
+"南": {
+"strokes": 9,
+"grade": 2,
+"freq": 341,
+"meaningsEn": [
+"south"
+]
+},
+"北": {
+"strokes": 5,
+"grade": 2,
+"freq": 153,
+"meaningsEn": [
+"north"
+]
+},
+"国": {
+"strokes": 8,
+"grade": 2,
+"freq": 3,
+"meaningsEn": [
+"country"
+]
+},
+"山": {
+"strokes": 3,
+"grade": 1,
+"freq": 131,
+"meaningsEn": [
+"mountain"
+]
+},
+"川": {
+"strokes": 3,
+"grade": 1,
+"freq": 181,
+"meaningsEn": [
+"stream",
+"river",
+"river or three-stroke river radical (no. 47)"
+]
+},
+"天": {
+"strokes": 4,
+"grade": 1,
+"freq": 512,
+"meaningsEn": [
+"heavens",
+"sky",
+"imperial"
+]
+},
+"気": {
+"strokes": 6,
+"grade": 1,
+"freq": 113,
+"meaningsEn": [
+"spirit",
+"mind",
+"air",
+"atmosphere",
+"mood"
+]
+},
+"雨": {
+"strokes": 8,
+"grade": 1,
+"freq": 950,
+"meaningsEn": [
+"rain"
+]
+},
+"車": {
+"strokes": 7,
+"grade": 1,
+"freq": 333,
+"meaningsEn": [
+"car"
+]
+},
+"電": {
+"strokes": 13,
+"grade": 2,
+"freq": 268,
+"meaningsEn": [
+"electricity"
+]
+}
+}

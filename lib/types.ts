@@ -1,7 +1,7 @@
 import type { Level, RubySegment, Vocabulary } from "../japanese-data/types";
 export type { Level, RubySegment };
 
-export type LevelSlug = "n3" | "n2" | "n1";
+export type LevelSlug = "n5" | "n4" | "n3" | "n2" | "n1";
 
 /** Các loại thẻ học. `t` là khóa phân biệt, `id` là ID gốc trong dữ liệu. */
 export type WordItem = {
@@ -18,6 +18,8 @@ export type Example = {
 };
 export type KanjiItem = {
   t: "kanji"; id: string; kanji: string; hv: string | null; vi: string | null; en: string[];
+  /** Đường nét để tập viết, có ở N5 và N4. */
+  paths?: string[][];
   on: string[]; kun: string[]; strokes: number; level: Level; words: { w: string; r: string; vi: string }[];
 };
 export type GrammarItem = {
@@ -32,7 +34,16 @@ export type KeigoItem = {
 export type VerbSide = { w: string; r: string; vi: string | null };
 export type PairItem = { t: "pair"; id: string; intr: VerbSide; tran: VerbSide };
 export type PhraseItem = { t: "phrase"; id: string; ruby: RubySegment[]; ja: string; vi: string };
-export type Item = WordItem | KanjiItem | GrammarItem | IdiomItem | KeigoItem | PairItem | PhraseItem;
+export type KanaExample = { word: string; romaji: string; vi: string };
+export type KanaItem = {
+  t: "kana"; id: string; char: string; romaji: string; script: "hiragana" | "katakana"; kind: "base" | "dakuten" | "handakuten" | "yoon";
+  hint: string; ex: KanaExample | null; pair: string; similar: { char: string; romaji: string }[];
+  /** Nét của từng chữ; âm ghép có hai chữ. */
+  paths: string[][];
+};
+export type RuleItem = { t: "rule"; id: string; mark: string; title: string; text: string; examples: KanaExample[] };
+export type CounterItem = { t: "counter"; id: string; suffix: string; name: string; usage: string; rows: { w: string; r: string; odd: boolean }[] };
+export type Item = KanaItem | RuleItem | CounterItem | WordItem | KanjiItem | GrammarItem | IdiomItem | KeigoItem | PairItem | PhraseItem;
 
 export type Question = {
   id: string; ref: string;
@@ -53,7 +64,7 @@ export type Section = {
   questions: Question[];
 };
 
-export type LessonKind = "lesson" | "conversation" | "verb_pairs" | "keigo" | "idioms";
+export type LessonKind = "kana" | "counters" | "lesson" | "conversation" | "verb_pairs" | "keigo" | "idioms";
 export type LessonMeta = {
   id: string; no: number; kind: LessonKind; level: LevelSlug;
   title: string; ja: string; part: string | null;
@@ -64,7 +75,7 @@ export type LessonFull = LessonMeta & {
   sectionList: Section[]; stage: number; stageLessonIds: string[]; levelLessonIds: string[]; next: string | null;
   prev: { id: string; no: number; sections: number } | null; prevStageIds: string[];
 };
-export type QuizKind = "vocab" | "reading" | "kanji" | "grammar";
-export type DictFile = { words: WordItem[]; kanji: KanjiItem[]; grammar: GrammarItem[]; idioms: IdiomItem[]; keigo: KeigoItem[]; pairs: PairItem[]; phrases: PhraseItem[] };
+export type QuizKind = "kana" | "vocab" | "reading" | "kanji" | "grammar";
+export type DictFile = { kana: KanaItem[]; rules: RuleItem[]; counters: CounterItem[]; words: WordItem[]; kanji: KanjiItem[]; grammar: GrammarItem[]; idioms: IdiomItem[]; keigo: KeigoItem[]; pairs: PairItem[]; phrases: PhraseItem[] };
 export type ExtraWord = { id: string; word: string; reading: string; en: string; vi?: string; sameAs?: string };
 export type ConjFile = Record<string, Record<string, string>>;

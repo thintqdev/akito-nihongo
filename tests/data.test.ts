@@ -7,8 +7,8 @@ import { addDays, dayKey, daysBetween, grade, newCard, nextJlpt, streak } from "
 
 const lessons = allLessonIds().map(getLesson);
 
-test("362 bài đều có phần học, mỗi phần có câu hỏi hợp lệ", () => {
-  assert.equal(lessons.length, 318 + 44);
+test("507 bài đều có phần học, mỗi phần có câu hỏi hợp lệ", () => {
+  assert.equal(lessons.length, 318 + 44 + 87 + 58);
   for (const l of lessons) {
     assert.equal(l.sectionList.length, l.sections);
     assert.ok(l.sections > 0, l.id);
@@ -40,6 +40,9 @@ test("đáp án đúng khớp với dữ liệu gốc", () => {
     const it = s.items.find((x) => x.id === q.ref);
     const a = q.options[q.answer];
     if (it?.t === "word") assert.ok([it.vi, it.word, it.reading].includes(a), `${q.id} ${a}`);
+    if (it?.t === "kana") assert.ok([it.char, it.romaji, it.ex?.romaji].includes(a), `${q.id} ${a}`);
+    if (it?.t === "counter") assert.equal(a, it.rows.find((r) => r.w === q.prompt)!.r);
+    if (it?.t === "rule") assert.equal(a, it.examples.find((e) => e.word === q.prompt)!.romaji);
     if (it?.t === "idiom") assert.equal(a, it.vi);
     if (it?.t === "phrase") assert.equal(a, it.ja);
     if (it?.t === "keigo") {
@@ -55,7 +58,7 @@ test("mỗi ga có bài, tổng số bài khớp, tên bài không còn hậu t�
     const stages = levelStages(slug);
     assert.equal(stages.length, lineOf(slug).stations.length);
     assert.equal(stages.flatMap((s) => s.lessons).length, levelLessons(slug).length);
-    for (const l of levelLessons(slug)) if (l.kind === "lesson") assert.doesNotMatch(l.title, /N[123]|\(/);
+    for (const l of levelLessons(slug)) if (l.kind === "lesson") assert.doesNotMatch(l.title, /N[1-5]|\(/);
     assert.equal(new Set(levelLessons(slug).map((l) => l.title + l.part)).size, levelLessons(slug).length);
   }
 });
@@ -63,7 +66,7 @@ test("mỗi ga có bài, tổng số bài khớp, tên bài không còn hậu t�
 test("câu luyện đề trỏ về mục có trong tệp tra cứu để ôn lại được", () => {
   for (const slug of LEVEL_SLUGS) {
     const ids = new Set(Object.values(dictFile(slug)).flat().map((x) => x.id));
-    for (const k of ["vocab", "reading", "kanji", "grammar"] as const) for (const q of quizFile(slug, k)) assert.ok(ids.has(q.ref), `${slug} ${q.id} ${q.ref}`);
+    for (const k of ["vocab", "reading", "kanji", "grammar", ...(slug === "n5" ? ["kana" as const] : [])] as const) for (const q of quizFile(slug, k)) assert.ok(ids.has(q.ref), `${slug} ${q.id} ${q.ref}`);
     assert.ok(Object.keys(conjFile(slug)).length > 0);
   }
 });
@@ -91,7 +94,7 @@ test("phần bổ sung N2: đủ 986 từ, không dạy trùng, ga cũ giữ ngu
   const variants = extraFile("n2");
   assert.equal(added.length + variants.length, 986);
   assert.ok(variants.every((v) => v.vi && v.sameAs));
-  const old = new Set(LEVEL_SLUGS.flatMap((s) => dictFile(s).words).filter((w) => !w.draft).map((w) => w.word));
+  const old = new Set(LEVEL_SLUGS.filter((s) => s !== "n5" && s !== "n4").flatMap((s) => dictFile(s).words).filter((w) => !w.draft).map((w) => w.word));
   assert.deepEqual(added.filter((w) => old.has(w.word)).map((w) => w.word), []);
   assert.equal(new Set(added.map((w) => w.word)).size, added.length);
   for (const w of added) {

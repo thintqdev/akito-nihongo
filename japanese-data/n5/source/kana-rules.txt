@@ -1,0 +1,52 @@
+# rule|っ|Âm ngắt (っ nhỏ)|Chữ っ／ッ nhỏ là một nhịp ngừng trước phụ âm kế tiếp. Không đọc là "tsu".
+きって|kitte|con tem
+きて|kite|hãy đến (so với きって)
+ざっし|zasshi|tạp chí
+がっこう|gakkou|trường học
+ベッド|beddo|giường
+# rule|ー|Trường âm|Nguyên âm kéo dài gấp đôi, đổi độ dài là đổi nghĩa. Katakana dùng dấu ー.
+おかあさん|okaasan|mẹ
+おにいさん|oniisan|anh trai
+おばあさん|obaasan|bà (kéo dài)
+おばさん|obasan|cô, dì (không kéo dài)
+コーヒー|koohii|cà phê
+# rule|う|おう và えい|おう đọc là ô kéo dài, えい đọc là ê kéo dài.
+おとうさん|otousan|bố
+きょう|kyou|hôm nay
+せんせい|sensei|giáo viên
+とけい|tokei|đồng hồ
+# rule|は|Trợ từ は, へ, を|Khi làm trợ từ: は đọc là "wa", へ đọc là "e", を đọc là "o".
+わたしは|watashi wa|tôi (chủ đề)
+がっこうへ|gakkou e|đến trường
+みずを|mizu o|nước (tân ngữ)
+# rule|ファ|Katakana cho âm nước ngoài|Chữ nguyên âm nhỏ ghép vào để viết âm mà tiếng Nhật vốn không có.
+パーティー|paatii|bữa tiệc
+ファン|fan|người hâm mộ
+カフェ|kafe|quán cà phê
+チェック|chekku|kiểm tra
+ウェブ|webu|trang web
+# confuse|Dễ nhầm hiragana
+あ お
+い り
+き さ
+さ ち
+ぬ め
+ね れ わ
+は ほ
+ま も
+る ろ
+く へ
+う つ
+# confuse|Dễ nhầm katakana
+シ ツ
+ソ ン
+ク タ
+ク ケ
+ウ ワ
+フ ワ
+ス ヌ
+チ テ
+コ ユ
+ナ メ
+マ ム
+ル レ

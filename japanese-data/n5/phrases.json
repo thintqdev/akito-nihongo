@@ -1,0 +1,8 @@
+[
+{"id":"n5p_greetings","nameVi":"Chào hỏi","level":5,"phraseIds":["n5s0830","n5s0831","n5s0832","n5s0833","n5s0834","n5s0835","n5s0836","n5s0837"]},
+{"id":"n5p_introduce","nameVi":"Giới thiệu bản thân","level":5,"phraseIds":["n5s0838","n5s0839","n5s0840","n5s0841","n5s0842","n5s0843"]},
+{"id":"n5p_thanks","nameVi":"Cảm ơn và xin lỗi","level":5,"phraseIds":["n5s0844","n5s0845","n5s0846","n5s0847","n5s0848","n5s0849"]},
+{"id":"n5p_home","nameVi":"Ở nhà và khi ăn","level":5,"phraseIds":["n5s0850","n5s0851","n5s0852","n5s0853","n5s0854","n5s0855"]},
+{"id":"n5p_class","nameVi":"Trong lớp học","level":5,"phraseIds":["n5s0856","n5s0857","n5s0858","n5s0859","n5s0860","n5s0861"]},
+{"id":"n5p_shop","nameVi":"Mua sắm","level":5,"phraseIds":["n5s0862","n5s0863","n5s0864","n5s0865","n5s0866","n5s0867"]}
+]

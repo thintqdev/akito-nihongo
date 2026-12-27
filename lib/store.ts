@@ -92,6 +92,13 @@ export function finishSection(o: {
   });
   return finished;
 }
+/** Đánh dấu các bài đã biết để đi tiếp. Bài đã học thật thì giữ nguyên kết quả. */
+export const skipLessons = (ids: string[], level: LevelSlug) =>
+  update((s) => ({
+    ...s, level, set: Date.now(),
+    done: { ...Object.fromEntries(ids.map((id) => [id, { at: dayKey(), acc: 100, t: Date.now(), skip: true as const }])), ...s.done },
+    part: Object.fromEntries(Object.entries(s.part).filter(([id]) => !ids.includes(id))),
+  }));
 export const gradeCard = (id: string, g: Grade) =>
   update((s) => (s.srs[id] ? { ...s, srs: { ...s.srs, [id]: stamp(grade(s.srs[id], g, dayKey())) } } : s));
 /** Câu sai khi luyện đề: thêm vào lịch ôn, hoặc kéo về hộp đầu. */

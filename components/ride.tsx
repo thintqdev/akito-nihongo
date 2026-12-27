@@ -9,7 +9,7 @@ const DAY: [Rgb, Rgb][] = [
   [[250, 150, 158], [255, 226, 180]], [[196, 172, 240], [255, 220, 214]], [[116, 196, 240], [222, 244, 240]], [[66, 160, 224], [178, 228, 244]], [[104, 164, 236], [255, 232, 164]],
   [[238, 134, 120], [255, 214, 120]], [[206, 70, 116], [255, 164, 100]], [[104, 58, 140], [240, 120, 130]], [[22, 32, 82], [92, 84, 160]],
 ];
-export const HILLS: Record<LevelSlug, [string, string, string]> = { n3: ["#7f97c9", "#5aa87a", "#f7a8bf"], n2: ["#6f9fc4", "#2f86ad", "#59b57c"], n1: ["#8d86b8", "#c08a3e", "#ee7a3c"] };
+export const HILLS: Record<LevelSlug, [string, string, string]> = { n5: ["#8a9ccb", "#86b04e", "#f8b4c8"], n4: ["#7d97c6", "#b4cbe0", "#ffffff"], n3: ["#7f97c9", "#5aa87a", "#f7a8bf"], n2: ["#6f9fc4", "#2f86ad", "#59b57c"], n1: ["#8d86b8", "#c08a3e", "#ee7a3c"] };
 
 const mix = (a: Rgb, b: Rgb, t: number) => `rgb(${a.map((x, i) => Math.round(x + (b[i] - x) * t)).join(" ")})`;
 export function skyAt(t: number): [string, string] {

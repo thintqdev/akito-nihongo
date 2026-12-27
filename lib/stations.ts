@@ -3,18 +3,55 @@ import type { LevelSlug } from "./types";
 export type Motif =
   | "tower" | "ship" | "buddha" | "castle" | "hakone" | "onsen" | "tea" | "eel" | "lake" | "pagoda" | "deer" | "takoyaki"
   | "port" | "peach" | "momiji" | "torii" | "ramen" | "shrine" | "akabeko" | "star" | "pine" | "lotus" | "bell" | "akita" | "apple"
-  | "lantern" | "snow" | "bear" | "fuji";
+  | "lantern" | "snow" | "bear" | "fuji"
+  | "panda" | "game" | "loco" | "bullet" | "tai" | "crepe" | "city" | "owl" | "mochi" | "cat"
+  | "monkey" | "jade" | "trolley" | "squid" | "kotoji" | "kabuki" | "dino";
 export type Station = { ja: string; kana: string; vi: string; motif: Motif; note: string };
 export type Line = {
-  slug: LevelSlug; level: 3 | 2 | 1; name: string; ja: string; route: string; blurb: string; stations: Station[];
+  slug: LevelSlug; level: 5 | 4 | 3 | 2 | 1; name: string; ja: string; route: string; blurb: string; stations: Station[];
   /** Số ga cuối tuyến dành riêng cho bài bổ sung. */
   extraStations?: number;
+  /** Số ga đầu tuyến dành riêng cho bảng chữ cái. */
+  kanaStations?: number;
 };
 
 const s = (ja: string, kana: string, vi: string, motif: Motif, note: string): Station => ({ ja, kana, vi, motif, note });
 
 /** Mỗi cấp độ là một tuyến tàu, mỗi chặng (khoảng 10 bài) là một ga. */
 export const LINES: Line[] = [
+  {
+    slug: "n5", level: 5, name: "N5", ja: "山手線", route: "Ueno → Nippori", kanaStations: 4,
+    blurb: "Bắt đầu từ con số không: bảng chữ cái, từ và câu đầu tiên",
+    stations: [
+      s("上野", "うえの", "Ueno", "panda", "Công viên Ueno có sở thú, bảo tàng và rất nhiều hoa anh đào."),
+      s("秋葉原", "あきはばら", "Akihabara", "game", "Khu phố điện tử, trò chơi và anime."),
+      s("新橋", "しんばし", "Shimbashi", "loco", "Trước ga trưng bày một đầu máy hơi nước. Tuyến đường sắt đầu tiên của Nhật khởi hành từ vùng này năm 1872."),
+      s("浜松町", "はままつちょう", "Hamamatsucho", "tower", "Xuống đây là đi bộ được tới Tháp Tokyo, cũng là chỗ đổi tàu một ray ra sân bay Haneda."),
+      s("品川", "しながわ", "Shinagawa", "bullet", "Cửa ngõ phía nam Tokyo, nơi tàu Shinkansen dừng đón khách."),
+      s("恵比寿", "えびす", "Ebisu", "tai", "Tên ga đến từ bia Yebisu, đặt theo Ebisu, vị thần may mắn ôm cá tráp."),
+      s("渋谷", "しぶや", "Shibuya", "akita", "Có ngã tư đông người nổi tiếng và tượng chú chó Hachiko chờ chủ."),
+      s("原宿", "はらじゅく", "Harajuku", "crepe", "Phố Takeshita bán bánh crepe, ngay bên kia ga là rừng cây của đền Meiji."),
+      s("新宿", "しんじゅく", "Shinjuku", "city", "Một trong những nhà ga đông khách nhất thế giới, giữa rừng nhà cao tầng."),
+      s("池袋", "いけぶくろ", "Ikebukuro", "owl", "Trong ga có tượng cú Ikefukuro, chỗ hẹn quen thuộc của mọi người."),
+      s("巣鴨", "すがも", "Sugamo", "mochi", "Phố mua sắm được các cụ yêu thích, có món bánh daifuku muối."),
+      s("日暮里", "にっぽり", "Nippori", "cat", "Khu phố cổ Yanaka gần ga nổi tiếng nhiều mèo, họ hàng của Neko-chan! Ga cuối của tuyến N5."),
+    ],
+  },
+  {
+    slug: "n4", level: 4, name: "N4", ja: "北陸", route: "Nagano → Tsuruga",
+    blurb: "Nói được nhiều hơn: chia thể động từ, cho nhận, kính ngữ đầu tiên",
+    stations: [
+      s("長野", "ながの", "Nagano", "monkey", "Vùng núi từng tổ chức Thế vận hội mùa đông 1998, có đàn khỉ tuyết thích ngâm suối nước nóng."),
+      s("糸魚川", "いといがわ", "Itoigawa", "jade", "Xứ sở ngọc bích, đôi khi nhặt được đá ngọc ngay trên bãi biển."),
+      s("宇奈月", "うなづき", "Unazuki", "trolley", "Tàu nhỏ không cửa sổ chạy từ đây vào hẻm núi Kurobe."),
+      s("富山", "とやま", "Toyama", "squid", "Mùa xuân, mực đom đóm phát sáng xanh trong vịnh Toyama."),
+      s("高岡", "たかおか", "Takaoka", "buddha", "Thành phố của nghề đúc đồng, có tượng Đại Phật bằng đồng giữa phố."),
+      s("金沢", "かなざわ", "Kanazawa", "kotoji", "Vườn Kenrokuen có đèn đá hai chân soi bóng xuống hồ. Nơi đây cũng nổi tiếng với vàng lá."),
+      s("小松", "こまつ", "Komatsu", "kabuki", "Bối cảnh của vở kabuki nổi tiếng Kanjincho, kể chuyện Benkei ở cửa ải Ataka."),
+      s("福井", "ふくい", "Fukui", "dino", "Vùng tìm được nhiều hóa thạch khủng long nhất Nhật Bản, trước ga có cả khủng long cử động."),
+      s("敦賀", "つるが", "Tsuruga", "torii", "Đền Kehi có cổng torii gỗ rất lớn. Ga cuối của tuyến N4, cũng là ga cuối của Shinkansen Hokuriku."),
+    ],
+  },
   {
     slug: "n3", level: 3, name: "N3", ja: "東海道", route: "Tokyo → Kyoto",
     blurb: "Nền tảng trung cấp: đời sống, công việc, học tập",

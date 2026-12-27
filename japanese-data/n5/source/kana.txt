@@ -1,0 +1,124 @@
+# base|あ|Hàng a
+あ|a|Có dấu cộng ở trên và một vòng xoắn: chữ "a" viết tay nằm dưới cái thập.|あめ|mưa|ア|Như lưỡi rìu bổ xuống: "Á!"|アイス|kem
+い|i|Hai nét đứng cạnh nhau như hai chữ "i" không dấu chấm.|いぬ|con chó|イ|Người đứng dựa cột, một nét xiên một nét thẳng.|イタリア|nước Ý
+う|u|Người cúi lưng khệ nệ: "u, đau lưng quá!"|うみ|biển|ウ|Mái nhà có ống khói, gió thổi "u u".|ウール|len
+え|e|Người đang chạy vội, chân bước dài: "ê, đợi với!"|えき|nhà ga|エ|Hình thanh thép chữ I nằm: khung thang máy エレベーター.|エアコン|máy điều hòa
+お|o|Giống あ nhưng có thêm một chấm: quả bóng "ô" bay ra ngoài.|おかね|tiền|オ|Người dang tay đứng một chân: "ồ, giữ thăng bằng!"|オレンジ|quả cam
+# base|か|Hàng ka
+か|ka|Lưỡi dao chặt "cạch", bắn ra một mảnh ở bên phải.|かさ|cái ô|カ|Chính là か bỏ mảnh bắn ra.|カメラ|máy ảnh
+き|ki|Hình chiếc chìa khóa: key đọc là "ki".|きって|con tem|キ|Phần răng chìa khóa của き.|キー|phím, chìa khóa
+く|ku|Mỏ chim mở ra kêu "cúc cu".|くつ|giày|ク|Cái mũ đầu bếp nghiêng, gần giống chữ タ thiếu nét.|クラス|lớp học
+け|ke|Cái thùng có quai ở bên trái: "kê" thùng vào tường.|けさ|sáng nay|ケ|Chữ K bị nghiêng.|ケーキ|bánh ngọt
+こ|ko|Hai nét nằm như hai con cá "cô" đơn bơi song song.|こえ|giọng nói|コ|Góc vuông mở bên trái: hai góc của cái hộp.|コーヒー|cà phê
+# base|さ|Hàng sa
+さ|sa|Giống き nhưng ít hơn một gạch ngang.|さかな|cá|サ|Hàng rào hai cọc dựng giữa "sa" mạc.|サラダ|sa lát
+し|shi|Lưỡi câu cá thả xuống: "xì", cá cắn câu.|しお|muối|シ|Mặt cười: hai nét ngắn nằm ngang xếp chồng, nét dài hất từ dưới lên.|シャツ|áo sơ mi
+す|su|Sợi dây có thắt nút rồi thả xuống: cái "xu" treo dây.|すし|sushi|ス|Người trượt tuyết đang xoạc chân: ski đọc là スキー.|スキー|trượt tuyết
+せ|se|Người mẹ bế con ngồi trên lòng.|せかい|thế giới|セ|Giống せ viết vội, bỏ một nét.|セーター|áo len
+そ|so|Đường gấp khúc chữ Z rồi vòng xuống: đường "xo" xoắn.|そら|bầu trời|ソ|Một nét ngắn đứng, nét dài kéo từ trên xuống.|ソース|nước sốt
+# base|た|Hàng ta
+た|ta|Bên trái là chữ "t", bên phải là こ nhỏ: ghép lại thành "ta".|たまご|trứng|タ|Chữ ク thêm một gạch bên trong.|タクシー|taxi
+ち|chi|Số 5 viết liền: "chi" năm đồng.|ちず|bản đồ|チ|Chữ nghìn (千) có đuôi cong.|チーズ|phô mai
+つ|tsu|Con sóng lớn cuộn lên: sóng thần tsunami.|つくえ|cái bàn|ツ|Hai nét ngắn đứng cạnh nhau, nét dài kéo từ trên xuống.|ツアー|chuyến tham quan
+て|te|Bàn tay (て) chìa ra, cũng giống chữ T cong.|てがみ|lá thư|テ|Cột ăng-ten ti vi: テレビ.|テレビ|ti vi
+と|to|Ngón chân (toe) bị cái gai đâm vào.|とり|con chim|ト|Cột cây số có tấm biển nhỏ: đường đi "tô".|トイレ|nhà vệ sinh
+# base|な|Hàng na
+な|na|Người quỳ cầu nguyện trước cây thánh giá.|なつ|mùa hè|ナ|Con dao cắm chéo: ナイフ.|ナイフ|con dao
+に|ni|Cây kim và sợi chỉ: "ni" là chữ い thêm số hai.|にく|thịt|ニ|Chính là số hai: ni (二).|ニュース|tin tức
+ぬ|nu|Sợi mì xoắn có nút ở cuối: "nui" cuộn tròn.|いぬ|con chó|ヌ|Đôi đũa gắp sợi mì.|ヌードル|mì sợi
+ね|ne|Con mèo (neko) cuộn đuôi ở góc phải.|ねこ|con mèo|ネ|Người đeo cà vạt: ネクタイ.|ネクタイ|cà vạt
+の|no|Biển cấm: "no!"|のみもの|đồ uống|ノ|Một nét xiên duy nhất, phần nét của chữ の.|ノート|quyển vở
+# base|は|Hàng ha
+は|ha|Nhìn ra chữ "H" và "a" đứng cạnh nhau.|はな|hoa|ハ|Hai nét tách ra như ria mép người cười "ha ha".|ハム|giăm bông
+ひ|hi|Cái miệng cười rộng: "hi hi".|ひと|người|ヒ|Người ngồi nghiêng cười khúc khích.|ヒーター|máy sưởi
+ふ|fu|Ngọn núi Phú Sĩ (Fuji) có mây hai bên.|ふゆ|mùa đông|フ|Lá cờ (flag) bay về bên trái.|フォーク|cái nĩa
+へ|he|Ngọn đồi thấp, hai bảng chữ viết như nhau.|へや|căn phòng|ヘ|Giống hệt hiragana へ.|ヘルメット|mũ bảo hiểm
+ほ|ho|Giống は nhưng có thêm một gạch ngang trên đầu.|ほん|quyển sách|ホ|Cây thánh giá tỏa sáng hai bên: "hô", thánh thiện.|ホテル|khách sạn
+# base|ま|Hàng ma
+ま|ma|Hai gạch ngang và một vòng xoắn bên dưới: "ma" thuật.|まど|cửa sổ|マ|Cái đầu nghiêng, giống chữ フ có thêm nét chấm chéo.|マスク|khẩu trang
+み|mi|Giống số 21: mi là hai mươi mốt tuổi.|みず|nước|ミ|Ba nét song song: mi là ba (三).|ミルク|sữa
+む|mu|Con bò kêu "mu", có đuôi và đôi mắt bên phải.|むし|côn trùng|ム|Cái mũi con bò kêu "mu".|ゲーム|trò chơi
+め|me|Con mắt (め) có đường kẻ xuyên qua, không có nút cuối như ぬ.|めがね|kính mắt|メ|Dấu X đánh lên con mắt.|メニュー|thực đơn
+も|mo|Lưỡi câu có hai con mồi: câu được "more" cá.|もり|khu rừng|モ|Giống も nhưng không thò lên đầu.|メモ|ghi chú
+# base|や|Hàng ya
+や|ya|Con bò Tây Tạng (yak) có sừng.|やま|ngọn núi|ヤ|Giống や viết gọn còn hai nét.|タイヤ|lốp xe
+ゆ|yu|Con cá đang bơi, có một nét xuyên qua: "you" cá.|ゆき|tuyết|ユ|Chiếc tàu ngầm có ống ngắm.|ユニーク|độc đáo
+よ|yo|Người vẫy ngón tay cái xin đi nhờ: "yo!"|よる|buổi tối|ヨ|Chữ E viết ngược.|ヨーグルト|sữa chua
+# base|ら|Hàng ra
+ら|ra|Chú thỏ (rabbit) ngồi, có cái tai ở trên.|さくら|hoa anh đào|ラ|Giống chữ フ có thêm một gạch trên đầu.|ラーメン|mì ramen
+り|ri|Hai dải ruy băng (ribbon) thả xuống.|りんご|quả táo|リ|Giống り nhưng thẳng và cứng hơn.|リボン|ruy băng
+る|ru|Giống số 3 có vòng nhỏ ở cuối: "ru" ngủ trong nôi.|くるま|ô tô|ル|Rễ cây (root) tách làm hai.|ルール|quy tắc
+れ|re|Người quỳ rồi hất chân ra ngoài, đuôi cong ra.|れきし|lịch sử|レ|Một nét như dấu tích.|レモン|quả chanh
+ろ|ro|Giống số 3, giống る nhưng không có vòng ở cuối.|いろ|màu sắc|ロ|Hình vuông: cái miệng mở ra.|ロボット|người máy
+# base|わ|Hàng wa và n
+わ|wa|Giống ね và れ nhưng đuôi cong tròn vào trong: ong "wasp" bay vòng.|わたし|tôi|ワ|Ly rượu vang (wine).|ワイン|rượu vang
+を|o|Chỉ dùng làm trợ từ, đọc là "o": người bước qua vũng nước kêu "ồ".|ほんを よむ|đọc sách|ヲ|Rất hiếm gặp, chỉ cần nhận ra.|ヲ|(trợ từ, hiếm dùng)
+ん|n|Giống chữ "n" viết tay.|にほん|Nhật Bản|ン|Một nét ngắn nằm ngang, nét dài hất từ dưới lên: ngược với ソ.|パン|bánh mì
+# dakuten|が|Âm đục: hàng ga
+が|ga|か + hai chấm|がくせい|học sinh|ガ|カ + hai chấm|ガラス|thủy tinh
+ぎ|gi|き + hai chấm|かぎ|chìa khóa|ギ|キ + hai chấm|ギター|đàn ghi-ta
+ぐ|gu|く + hai chấm|かぐ|đồ nội thất|グ|ク + hai chấm|グラム|gam
+げ|ge|け + hai chấm|げんき|khỏe mạnh|ゲ|ケ + hai chấm|ゲーム|trò chơi
+ご|go|こ + hai chấm|ごはん|cơm|ゴ|コ + hai chấm|ゴルフ|gôn
+# dakuten|ざ|Âm đục: hàng za
+ざ|za|さ + hai chấm|ざっし|tạp chí|ザ|サ + hai chấm|ピザ|pizza
+じ|ji|し + hai chấm|じかん|thời gian|ジ|シ + hai chấm|ジュース|nước ép
+ず|zu|す + hai chấm|みず|nước|ズ|ス + hai chấm|ズボン|quần dài
+ぜ|ze|せ + hai chấm|かぜ|gió|ゼ|セ + hai chấm|ゼロ|số không
+ぞ|zo|そ + hai chấm|かぞく|gia đình|ゾ|ソ + hai chấm|ゾンビ|xác sống
+# dakuten|だ|Âm đục: hàng da
+だ|da|た + hai chấm|だれ|ai|ダ|タ + hai chấm|ダンス|nhảy
+ぢ|ji|ち + hai chấm, đọc như じ, hiếm gặp|はなぢ|chảy máu cam|ヂ|チ + hai chấm, hầu như không dùng|ヂ|(hiếm dùng)
+づ|zu|つ + hai chấm, đọc như ず|つづく|tiếp tục|ヅ|ツ + hai chấm, hầu như không dùng|ヅ|(hiếm dùng)
+で|de|て + hai chấm|でんしゃ|tàu điện|デ|テ + hai chấm|デパート|trung tâm thương mại
+ど|do|と + hai chấm|どこ|ở đâu|ド|ト + hai chấm|ドア|cửa
+# dakuten|ば|Âm đục: hàng ba
+ば|ba|は + hai chấm|かばん|cặp|バ|ハ + hai chấm|バス|xe buýt
+び|bi|ひ + hai chấm|びょうき|bệnh|ビ|ヒ + hai chấm|ビール|bia
+ぶ|bu|ふ + hai chấm|ぶた|con lợn|ブ|フ + hai chấm|ブラシ|bàn chải
+べ|be|へ + hai chấm|べんり|tiện lợi|ベ|ヘ + hai chấm|ベッド|giường
+ぼ|bo|ほ + hai chấm|ぼうし|mũ|ボ|ホ + hai chấm|ボール|quả bóng
+# handakuten|ぱ|Âm nửa đục: hàng pa
+ぱ|pa|は + vòng tròn|かんぱい|cạn ly|パ|ハ + vòng tròn|パン|bánh mì
+ぴ|pi|ひ + vòng tròn|えんぴつ|bút chì|ピ|ヒ + vòng tròn|ピアノ|đàn piano
+ぷ|pu|ふ + vòng tròn|きっぷ|vé|プ|フ + vòng tròn|プール|bể bơi
+ぺ|pe|へ + vòng tròn|ぺこぺこ|đói meo|ペ|ヘ + vòng tròn|ペン|bút
+ぽ|po|ほ + vòng tròn|さんぽ|đi dạo|ポ|ホ + vòng tròn|ポスト|hòm thư
+# yoon|きゃ|Âm ghép: kya, gya
+きゃ|kya|き + ゃ nhỏ, đọc liền một âm|おきゃくさん|khách|キャ|キ + ャ nhỏ|キャンプ|cắm trại
+きゅ|kyu|き + ゅ nhỏ|きゅうり|dưa chuột|キュ|キ + ュ nhỏ|キュート|dễ thương
+きょ|kyo|き + ょ nhỏ|きょう|hôm nay|キョ|キ + ョ nhỏ|キョロキョロ|nhìn ngó xung quanh
+ぎゃ|gya|ぎ + ゃ nhỏ|ぎゃく|ngược lại|ギャ|ギ + ャ nhỏ|ギャラリー|phòng tranh
+ぎゅ|gyu|ぎ + ゅ nhỏ|ぎゅうにゅう|sữa bò|ギュ|ギ + ュ nhỏ|レギュラー|thông thường
+ぎょ|gyo|ぎ + ょ nhỏ|きんぎょ|cá vàng|ギョ|ギ + ョ nhỏ|ギョーザ|bánh gyoza
+# yoon|しゃ|Âm ghép: sha, ja
+しゃ|sha|し + ゃ nhỏ|しゃしん|bức ảnh|シャ|シ + ャ nhỏ|シャワー|vòi sen
+しゅ|shu|し + ゅ nhỏ|しゅくだい|bài tập|シュ|シ + ュ nhỏ|シュークリーム|bánh su kem
+しょ|sho|し + ょ nhỏ|じしょ|từ điển|ショ|シ + ョ nhỏ|ショー|buổi diễn
+じゃ|ja|じ + ゃ nhỏ|じゃま|vướng, cản trở|ジャ|ジ + ャ nhỏ|ジャム|mứt
+じゅ|ju|じ + ゅ nhỏ|じゅぎょう|giờ học|ジュ|ジ + ュ nhỏ|ジュース|nước ép
+じょ|jo|じ + ょ nhỏ|じょうず|giỏi|ジョ|ジ + ョ nhỏ|ジョギング|chạy bộ
+# yoon|ちゃ|Âm ghép: cha, nya
+ちゃ|cha|ち + ゃ nhỏ|おちゃ|trà|チャ|チ + ャ nhỏ|チャンス|cơ hội
+ちゅ|chu|ち + ゅ nhỏ|ちゅうごく|Trung Quốc|チュ|チ + ュ nhỏ|チューリップ|hoa tulip
+ちょ|cho|ち + ょ nhỏ|ちょっと|một chút|チョ|チ + ョ nhỏ|チョコレート|sô cô la
+にゃ|nya|に + ゃ nhỏ|にゃあ|meo (tiếng mèo)|ニャ|ニ + ャ nhỏ|ニャンコ|bé mèo
+にゅ|nyu|に + ゅ nhỏ|にゅういん|nhập viện|ニュ|ニ + ュ nhỏ|ニュース|tin tức
+にょ|nyo|に + ょ nhỏ|にょうぼう|vợ (cách nói cũ)|ニョ|ニ + ョ nhỏ|ニョロニョロ|bò ngoằn ngoèo
+# yoon|ひゃ|Âm ghép: hya, bya, pya
+ひゃ|hya|ひ + ゃ nhỏ|ひゃく|một trăm|ヒャ|ヒ + ャ nhỏ|ヒャッホー|hoan hô
+ひゅ|hyu|ひ + ゅ nhỏ|ひゅうひゅう|vù vù (gió)|ヒュ|ヒ + ュ nhỏ|ヒューズ|cầu chì
+ひょ|hyo|ひ + ょ nhỏ|ひょう|cái bảng|ヒョ|ヒ + ョ nhỏ|ヒョウ|con báo
+びゃ|bya|び + ゃ nhỏ|さんびゃく|ba trăm|ビャ|ビ + ャ nhỏ|ビャンビャンめん|mì biang biang
+びゅ|byu|び + ゅ nhỏ|びゅうびゅう|vù vù (gió mạnh)|ビュ|ビ + ュ nhỏ|インタビュー|phỏng vấn
+びょ|byo|び + ょ nhỏ|びょういん|bệnh viện|ビョ|ビ + ョ nhỏ|ビョ|(hiếm dùng)
+ぴゃ|pya|ぴ + ゃ nhỏ|ろっぴゃく|sáu trăm|ピャ|ピ + ャ nhỏ|ピャ|(hiếm dùng)
+ぴゅ|pyu|ぴ + ゅ nhỏ|ぴゅうぴゅう|vù vù (gió rít)|ピュ|ピ + ュ nhỏ|コンピューター|máy tính
+ぴょ|pyo|ぴ + ょ nhỏ|ぴょんぴょん|nhảy tung tăng|ピョ|ピ + ョ nhỏ|ピョンピョン|nhảy tung tăng
+# yoon|みゃ|Âm ghép: mya, rya
+みゃ|mya|み + ゃ nhỏ|みゃく|mạch đập|ミャ|ミ + ャ nhỏ|ミャンマー|Myanmar
+みゅ|myu|み + ゅ nhỏ, chủ yếu gặp ở katakana|みゅ|(hiếm dùng)|ミュ|ミ + ュ nhỏ|ミュージック|âm nhạc
+みょ|myo|み + ょ nhỏ|みょうじ|họ (tên)|ミョ|ミ + ョ nhỏ|ミョ|(hiếm dùng)
+りゃ|rya|り + ゃ nhỏ|りゃく|viết tắt|リャ|リ + ャ nhỏ|リャマ|lạc đà không bướu
+りゅ|ryu|り + ゅ nhỏ|りゅうがくせい|du học sinh|リュ|リ + ュ nhỏ|リュック|ba lô
+りょ|ryo|り + ょ nhỏ|りょこう|du lịch|リョ|リ + ョ nhỏ|リョ|(hiếm dùng)

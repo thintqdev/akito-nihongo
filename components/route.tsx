@@ -2,9 +2,9 @@
 import { Lock } from "lucide-react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { LINES, lineOf, type Station } from "@/lib/stations";
-import { useProgress, useReady } from "@/lib/store";
+import { skipLessons, useProgress, useReady } from "@/lib/store";
 import { countDone, lessonOpen, needLessons, stationOpen } from "@/lib/unlock";
 import type { LessonMeta, LevelSlug, StageMeta } from "@/lib/types";
 import { Neko, NekoHead, Daruma } from "./mascot";
@@ -32,6 +32,8 @@ export function Route({ slug, stages }: { slug: LevelSlug; stages: StageMeta[] }
   const doneIn = (s: StageMeta) => s.lessons.filter((l) => p.done[l.id]).length;
   const done = all.filter((l) => p.done[l.id]).length;
   const started = done > 0 || all.some((l) => p.part[l.id]);
+  const abc = line.kanaStations ?? 0;
+  const kana = stages.slice(0, abc).flatMap((s) => s.lessons);
   const go = (i: number) => router.replace(`/${slug}?ga=${i + 1}`, { scroll: false });
 
   // Đưa ga đang xem vào giữa sơ đồ tuyến trên màn hình hẹp.
@@ -44,7 +46,7 @@ export function Route({ slug, stages }: { slug: LevelSlug; stages: StageMeta[] }
   return (
     <div data-line={slug} className="grid gap-6">
       <div className="flex gap-2" role="group" aria-label="Chọn cấp độ">
-        {LINES.map((l) => <Link key={l.slug} href={`/${l.slug}`} data-line={l.slug} aria-current={l.slug === slug ? "true" : undefined} className="chip px-5 text-lg font-extrabold">{l.name}</Link>)}
+        {LINES.map((l) => <Link key={l.slug} href={`/${l.slug}`} data-line={l.slug} aria-current={l.slug === slug ? "true" : undefined} className="chip px-5 text-lg max-[429px]:flex-1 max-[429px]:justify-center max-[429px]:px-0 font-extrabold">{l.name}</Link>)}
       </div>
       <header className="flex items-center gap-5">
         <div className="min-w-0 flex-1">
@@ -82,6 +84,7 @@ export function Route({ slug, stages }: { slug: LevelSlug; stages: StageMeta[] }
           </div>
         </div>
         <div className="grid gap-3">
+        {ready && at < abc && kana.some((l) => !p.done[l.id]) && <SkipKana n={kana.filter((l) => !p.done[l.id]).length} stations={abc} onSkip={() => { skipLessons(kana.map((l) => l.id), slug); go(abc); }} />}
         {ready && !open && (
           <section className="panel grid gap-3 p-5">
             <h2 className="flex items-center gap-2 text-xl"><Lock className="size-5" aria-hidden="true" />Ga {station.vi} chưa mở</h2>
@@ -91,11 +94,27 @@ export function Route({ slug, stages }: { slug: LevelSlug; stages: StageMeta[] }
           </section>
         )}
         <ol className="grid gap-3">
-          {stage.lessons.map((l, k) => <li key={l.id}><Ticket lesson={l} station={station} k={k} n={stage.lessons.length} isNext={ready && lessonIsOpen(l, k) && l.id === next?.id} locked={!lessonIsOpen(l, k)} hint={ready && k === firstLocked ? `Xong 75% bài ${l.no - 1} để mở` : undefined} acc={p.done[l.id]?.acc} part={Object.keys(p.part[l.id] ?? {}).length} /></li>)}
+          {stage.lessons.map((l, k) => <li key={l.id}><Ticket lesson={l} station={station} k={k} n={stage.lessons.length} isNext={ready && lessonIsOpen(l, k) && l.id === next?.id} locked={!lessonIsOpen(l, k)} hint={ready && k === firstLocked ? `Xong 75% bài ${l.no - 1} để mở` : undefined} acc={p.done[l.id]?.skip ? undefined : p.done[l.id]?.acc} skipped={p.done[l.id]?.skip} part={Object.keys(p.part[l.id] ?? {}).length} /></li>)}
         </ol>
         </div>
       </div>
     </div>
+  );
+}
+
+/** Người đã biết chữ cái đi thẳng tới bài từ vựng đầu tiên. */
+function SkipKana({ n, stations, onSkip }: { n: number; stations: number; onSkip: () => void }) {
+  const [asking, setAsking] = useState(false);
+  return (
+    <section className="panel flex flex-wrap items-center gap-x-4 gap-y-3 px-5 py-4">
+      <span lang="ja" aria-hidden="true" className="font-kana text-3xl text-line">あア</span>
+      {asking ? (
+        <>
+          <p className="flex-1 basis-60"><b className="block font-extrabold">Bỏ qua {n} bài chữ cái?</b>{stations} ga đầu được đóng dấu luôn. Bạn vẫn vào học lại được bất cứ lúc nào.</p>
+          <div className="flex flex-wrap gap-2"><button type="button" className="btn btn-quiet" autoFocus onClick={() => setAsking(false)}>Học tiếp</button><button type="button" className="btn" onClick={onSkip}>Bỏ qua</button></div>
+        </>
+      ) : <><p className="flex-1 basis-40"><b className="block font-extrabold">Đã thuộc Hiragana và Katakana?</b>Đi thẳng tới bài từ vựng đầu tiên.</p><button type="button" className="btn btn-quiet" onClick={() => setAsking(true)}>Bỏ qua chữ cái</button></>}
+    </section>
   );
 }
 

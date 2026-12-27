@@ -12,6 +12,10 @@ type Spot = { s: Station; k: number; n: number; total: number; earned: boolean; 
 
 const PRINT: Record<LevelSlug, { base: string; w: number; h: number; d: string }> = {
   // Lá gai 麻の葉, sóng 青海波, lông tên 矢絣: ba hoa văn vải Nhật quen thuộc
+  // Vòng tròn đan nhau 七宝
+  n5: { base: "#5f7d0e", w: 24, h: 24, d: "M12 0a12 12 0 0 1 0 24a12 12 0 0 1 0-24M0-12a12 12 0 0 1 0 24M24-12a12 12 0 0 0 0 24M0 12a12 12 0 0 1 0 24M24 12a12 12 0 0 0 0 24" },
+  // Mai rùa 亀甲
+  n4: { base: "#9a4a0c", w: 24, h: 42, d: "M12 0v14L0 21v14l12 7M12 14l12 7v14l-12 7M12 19l7.500 4.500v9L12 37l-7.500-4.500v-9z" },
   n3: { base: "#2b784c", w: 28, h: 48, d: "M14 0v48M0 8l28 32M28 8L0 40M0 8v32M28 8v32M0 8L14 0l14 8M0 40l14 8l14-8M0 24h28M0 8l14 8l14-8M0 40l14-8l14 8" },
   n2: { base: "#1d5fae", w: 32, h: 16, d: "M0 16a16 16 0 0 1 32 0M6 16a10 10 0 0 1 20 0M12 16a4 4 0 0 1 8 0M-16 8a16 16 0 0 1 32 0M16 8a16 16 0 0 1 32 0M-10 8a10 10 0 0 1 20 0M22 8a10 10 0 0 1 20 0" },
   n1: { base: "#a52f5b", w: 24, h: 40, d: "M0 0l12 10L24 0M0 7l12 10L24 7M0 14l12 10l12-10M0 21l12 10l12-10M12 10v30" },
@@ -23,7 +27,7 @@ function Cover({ line, got, on, onPick }: { line: Line; got: number; on: boolean
     <button type="button" onClick={onPick} aria-pressed={on} aria-label={`Sổ tuyến ${line.name}, ${got}/${line.stations.length} dấu`} className="cover" style={{ background: c.base }}>
       <svg className="absolute inset-0 size-full" aria-hidden="true"><defs><pattern id={`cv-${line.slug}`} width={c.w} height={c.h} patternUnits="userSpaceOnUse"><path d={c.d} fill="none" stroke="#fff" strokeOpacity=".3" strokeWidth="1.500" /></pattern></defs><rect width="100%" height="100%" fill={`url(#cv-${line.slug})`} /></svg>
       <span lang="ja" className="slip">{line.ja}<small>駅印帳</small></span>
-      <span className="absolute right-2 bottom-2 rounded-lg bg-[#fffaf0] px-2 text-right leading-tight font-extrabold text-[#22304f]"><span className="block text-lg">{line.name}</span><span className="block pb-0.5 text-xs">{got}/{line.stations.length}</span></span>
+      <span className="absolute right-2 bottom-2 rounded-lg bg-[#fffaf0] px-2 text-right max-sm:inset-x-1.5 max-sm:right-1 max-sm:bottom-1 max-sm:left-2.5 max-sm:px-0.5 max-sm:text-center leading-tight font-extrabold text-[#22304f]"><span className="block text-lg">{line.name}</span><span className="block pb-0.5 text-xs">{got}/{line.stations.length}</span></span>
     </button>
   );
 }
@@ -68,7 +72,7 @@ export function StampBook({ stages }: { stages: string[][][] }) {
   return (
     <div data-line={line.slug}>
       <div aria-hidden="true" className="tatami fixed inset-0 -z-10" />
-      <div className="mb-7 grid items-end gap-6 md:grid-cols-[1fr_auto]">
+      <div className="mb-7 grid items-end gap-6 lg:grid-cols-[1fr_auto]">
         <div>
           <h1 className="text-4xl">Sổ dấu ga</h1>
           <p className="mt-1 max-w-md">Học hết bài của một ga thì được đóng dấu ga đó vào sổ. Bạn có <b className="font-extrabold">{total}/{LINES.reduce((a, l) => a + l.stations.length, 0)}</b> dấu.</p>
@@ -77,7 +81,7 @@ export function StampBook({ stages }: { stages: string[][][] }) {
             <p className="mb-5 max-w-64 rounded-2xl rounded-bl-sm bg-card px-4 py-2 leading-snug">{goal ? (started ? <>Còn <b className="font-extrabold">{goal.total - goal.n} bài</b> nữa là có dấu {goal.s.vi}!</> : `Con dấu đầu tiên đang chờ bạn ở ${goal.s.vi}!`) : `Sổ tuyến ${line.name} kín dấu rồi, tuyệt quá!`}</p>
           </div>
         </div>
-        <div role="group" aria-label="Chọn sổ" className="grid grid-cols-3 gap-3 sm:gap-4">{LINES.map((l, n) => <Cover key={l.slug} line={l} got={books[n]} on={l.slug === line.slug} onPick={() => setPick(l.slug)} />)}</div>
+        <div role="group" aria-label="Chọn sổ" className="grid grid-cols-5 gap-1.5 sm:gap-4">{LINES.map((l, n) => <Cover key={l.slug} line={l} got={books[n]} on={l.slug === line.slug} onPick={() => setPick(l.slug)} />)}</div>
       </div>
 
       <section key={line.slug} aria-label={`Trang sổ tuyến ${line.name}`} className={`book ${ready ? "" : "invisible"}`} style={{ "--cloth": PRINT[line.slug].base } as CSSProperties}>

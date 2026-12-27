@@ -1,0 +1,1699 @@
+{
+"力": {
+"strokes": 2,
+"grade": 1,
+"freq": 62,
+"meaningsEn": [
+"power",
+"strength",
+"strong",
+"strain",
+"bear up",
+"exert"
+]
+},
+"口": {
+"strokes": 3,
+"grade": 1,
+"freq": 284,
+"meaningsEn": [
+"mouth"
+]
+},
+"手": {
+"strokes": 4,
+"grade": 1,
+"freq": 60,
+"meaningsEn": [
+"hand"
+]
+},
+"目": {
+"strokes": 5,
+"grade": 1,
+"freq": 76,
+"meaningsEn": [
+"eye",
+"class",
+"look",
+"insight",
+"experience",
+"care",
+"favor"
+]
+},
+"足": {
+"strokes": 7,
+"grade": 1,
+"freq": 343,
+"meaningsEn": [
+"leg",
+"foot",
+"be sufficient",
+"counter for pairs of footwear"
+]
+},
+"心": {
+"strokes": 4,
+"grade": 2,
+"freq": 157,
+"meaningsEn": [
+"heart",
+"mind",
+"spirit",
+"heart radical (no. 61)"
+]
+},
+"体": {
+"strokes": 7,
+"grade": 2,
+"freq": 88,
+"meaningsEn": [
+"body",
+"substance",
+"object",
+"reality",
+"counter for images"
+]
+},
+"犬": {
+"strokes": 4,
+"grade": 1,
+"freq": 1326,
+"meaningsEn": [
+"dog"
+]
+},
+"牛": {
+"strokes": 4,
+"grade": 2,
+"freq": 1202,
+"meaningsEn": [
+"cow"
+]
+},
+"鳥": {
+"strokes": 11,
+"grade": 2,
+"freq": 1043,
+"meaningsEn": [
+"bird",
+"chicken"
+]
+},
+"魚": {
+"strokes": 11,
+"grade": 2,
+"freq": 1208,
+"meaningsEn": [
+"fish"
+]
+},
+"肉": {
+"strokes": 6,
+"grade": 2,
+"freq": 986,
+"meaningsEn": [
+"meat"
+]
+},
+"花": {
+"strokes": 7,
+"grade": 1,
+"freq": 578,
+"meaningsEn": [
+"flower"
+]
+},
+"茶": {
+"strokes": 9,
+"grade": 2,
+"freq": 1116,
+"meaningsEn": [
+"tea"
+]
+},
+"飯": {
+"strokes": 12,
+"grade": 4,
+"freq": 1046,
+"meaningsEn": [
+"meal",
+"boiled rice"
+]
+},
+"味": {
+"strokes": 8,
+"grade": 3,
+"freq": 442,
+"meaningsEn": [
+"flavor",
+"taste"
+]
+},
+"田": {
+"strokes": 5,
+"grade": 1,
+"freq": 90,
+"meaningsEn": [
+"rice field",
+"rice paddy"
+]
+},
+"町": {
+"strokes": 7,
+"grade": 1,
+"freq": 292,
+"meaningsEn": [
+"town",
+"village",
+"block",
+"street"
+]
+},
+"家": {
+"strokes": 10,
+"grade": 2,
+"freq": 133,
+"meaningsEn": [
+"house",
+"home",
+"family",
+"professional",
+"expert",
+"performer"
+]
+},
+"室": {
+"strokes": 9,
+"grade": 2,
+"freq": 550,
+"meaningsEn": [
+"room",
+"apartment",
+"chamber",
+"greenhouse",
+"cellar"
+]
+},
+"屋": {
+"strokes": 9,
+"grade": 3,
+"freq": 616,
+"meaningsEn": [
+"roof",
+"house",
+"shop",
+"dealer",
+"seller"
+]
+},
+"店": {
+"strokes": 8,
+"grade": 2,
+"freq": 378,
+"meaningsEn": [
+"store",
+"shop"
+]
+},
+"場": {
+"strokes": 12,
+"grade": 2,
+"freq": 52,
+"meaningsEn": [
+"location",
+"place"
+]
+},
+"地": {
+"strokes": 6,
+"grade": 2,
+"freq": 40,
+"meaningsEn": [
+"ground",
+"earth"
+]
+},
+"図": {
+"strokes": 7,
+"grade": 2,
+"freq": 539,
+"meaningsEn": [
+"map",
+"drawing",
+"plan",
+"extraordinary",
+"audacious"
+]
+},
+"画": {
+"strokes": 8,
+"grade": 2,
+"freq": 199,
+"meaningsEn": [
+"brush-stroke",
+"picture"
+]
+},
+"工": {
+"strokes": 3,
+"grade": 2,
+"freq": 299,
+"meaningsEn": [
+"craft",
+"construction",
+"katakana e radical (no. 48)"
+]
+},
+"文": {
+"strokes": 4,
+"grade": 1,
+"freq": 190,
+"meaningsEn": [
+"sentence",
+"literature",
+"style",
+"art",
+"decoration",
+"figures",
+"plan",
+"literary radical (no. 67)"
+]
+},
+"字": {
+"strokes": 6,
+"grade": 1,
+"freq": 485,
+"meaningsEn": [
+"character",
+"letter",
+"word",
+"section of village"
+]
+},
+"正": {
+"strokes": 5,
+"grade": 1,
+"freq": 143,
+"meaningsEn": [
+"correct",
+"justice",
+"righteous",
+"10**40"
+]
+},
+"立": {
+"strokes": 5,
+"grade": 1,
+"freq": 58,
+"meaningsEn": [
+"stand up",
+"rise",
+"set up",
+"erect"
+]
+},
+"早": {
+"strokes": 6,
+"grade": 1,
+"freq": 402,
+"meaningsEn": [
+"early",
+"fast"
+]
+},
+"夕": {
+"strokes": 3,
+"grade": 1,
+"freq": 924,
+"meaningsEn": [
+"evening"
+]
+},
+"夜": {
+"strokes": 8,
+"grade": 2,
+"freq": 487,
+"meaningsEn": [
+"night",
+"evening"
+]
+},
+"朝": {
+"strokes": 12,
+"grade": 2,
+"freq": 248,
+"meaningsEn": [
+"morning",
+"dynasty",
+"regime",
+"epoch",
+"period",
+"(north) korea"
+]
+},
+"昼": {
+"strokes": 9,
+"grade": 2,
+"freq": 1115,
+"meaningsEn": [
+"daytime",
+"noon"
+]
+},
+"春": {
+"strokes": 9,
+"grade": 2,
+"freq": 579,
+"meaningsEn": [
+"springtime",
+"spring (season)"
+]
+},
+"夏": {
+"strokes": 10,
+"grade": 2,
+"freq": 659,
+"meaningsEn": [
+"summer"
+]
+},
+"秋": {
+"strokes": 9,
+"grade": 2,
+"freq": 635,
+"meaningsEn": [
+"autumn"
+]
+},
+"冬": {
+"strokes": 5,
+"grade": 2,
+"freq": 1090,
+"meaningsEn": [
+"winter"
+]
+},
+"週": {
+"strokes": 11,
+"grade": 2,
+"freq": 540,
+"meaningsEn": [
+"week"
+]
+},
+"曜": {
+"strokes": 18,
+"grade": 2,
+"freq": 940,
+"meaningsEn": [
+"weekday"
+]
+},
+"赤": {
+"strokes": 7,
+"grade": 1,
+"freq": 584,
+"meaningsEn": [
+"red"
+]
+},
+"青": {
+"strokes": 8,
+"grade": 1,
+"freq": 589,
+"meaningsEn": [
+"blue",
+"green"
+]
+},
+"黒": {
+"strokes": 11,
+"grade": 2,
+"freq": 573,
+"meaningsEn": [
+"black"
+]
+},
+"色": {
+"strokes": 6,
+"grade": 2,
+"freq": 621,
+"meaningsEn": [
+"color"
+]
+},
+"空": {
+"strokes": 8,
+"grade": 1,
+"freq": 304,
+"meaningsEn": [
+"empty",
+"sky",
+"void",
+"vacant",
+"vacuum"
+]
+},
+"海": {
+"strokes": 9,
+"grade": 2,
+"freq": 200,
+"meaningsEn": [
+"sea",
+"ocean"
+]
+},
+"野": {
+"strokes": 11,
+"grade": 2,
+"freq": 120,
+"meaningsEn": [
+"plains",
+"field",
+"rustic",
+"civilian life"
+]
+},
+"風": {
+"strokes": 9,
+"grade": 2,
+"freq": 558,
+"meaningsEn": [
+"wind",
+"air",
+"style",
+"manner"
+]
+},
+"明": {
+"strokes": 8,
+"grade": 2,
+"freq": 67,
+"meaningsEn": [
+"bright",
+"light"
+]
+},
+"音": {
+"strokes": 9,
+"grade": 1,
+"freq": 491,
+"meaningsEn": [
+"sound",
+"noise"
+]
+},
+"楽": {
+"strokes": 13,
+"grade": 2,
+"freq": 373,
+"meaningsEn": [
+"music",
+"comfort",
+"ease"
+]
+},
+"歌": {
+"strokes": 14,
+"grade": 2,
+"freq": 519,
+"meaningsEn": [
+"song",
+"sing"
+]
+},
+"兄": {
+"strokes": 5,
+"grade": 2,
+"freq": 1219,
+"meaningsEn": [
+"elder brother",
+"big brother"
+]
+},
+"弟": {
+"strokes": 7,
+"grade": 2,
+"freq": 1161,
+"meaningsEn": [
+"younger brother",
+"faithful service to elders"
+]
+},
+"姉": {
+"strokes": 8,
+"grade": 2,
+"freq": 1473,
+"meaningsEn": [
+"elder sister"
+]
+},
+"妹": {
+"strokes": 8,
+"grade": 2,
+"freq": 1446,
+"meaningsEn": [
+"younger sister"
+]
+},
+"親": {
+"strokes": 16,
+"grade": 2,
+"freq": 406,
+"meaningsEn": [
+"parent",
+"intimacy",
+"relative",
+"familiarity",
+"dealer (cards)"
+]
+},
+"族": {
+"strokes": 11,
+"grade": 3,
+"freq": 393,
+"meaningsEn": [
+"tribe",
+"family"
+]
+},
+"私": {
+"strokes": 7,
+"grade": 6,
+"freq": 242,
+"meaningsEn": [
+"private",
+"i",
+"me"
+]
+},
+"主": {
+"strokes": 5,
+"grade": 3,
+"freq": 95,
+"meaningsEn": [
+"lord",
+"chief",
+"master",
+"main thing",
+"principal"
+]
+},
+"者": {
+"strokes": 8,
+"grade": 3,
+"freq": 38,
+"meaningsEn": [
+"someone",
+"person"
+]
+},
+"員": {
+"strokes": 10,
+"grade": 3,
+"freq": 54,
+"meaningsEn": [
+"employee",
+"member",
+"number",
+"the one in charge"
+]
+},
+"自": {
+"strokes": 6,
+"grade": 2,
+"freq": 19,
+"meaningsEn": [
+"oneself"
+]
+},
+"世": {
+"strokes": 5,
+"grade": 3,
+"freq": 135,
+"meaningsEn": [
+"generation",
+"world",
+"society",
+"public"
+]
+},
+"界": {
+"strokes": 9,
+"grade": 3,
+"freq": 158,
+"meaningsEn": [
+"world",
+"boundary"
+]
+},
+"代": {
+"strokes": 5,
+"grade": 3,
+"freq": 66,
+"meaningsEn": [
+"substitute",
+"change",
+"convert",
+"replace",
+"period",
+"age",
+"counter for decades of ages, eras, etc.",
+"generation",
+"charge",
+"rate",
+"fee"
+]
+},
+"元": {
+"strokes": 4,
+"grade": 2,
+"freq": 192,
+"meaningsEn": [
+"beginning",
+"former time",
+"origin"
+]
+},
+"公": {
+"strokes": 4,
+"grade": 2,
+"freq": 118,
+"meaningsEn": [
+"public",
+"prince",
+"official",
+"governmental"
+]
+},
+"社": {
+"strokes": 7,
+"grade": 2,
+"freq": 21,
+"meaningsEn": [
+"company",
+"firm",
+"office",
+"association",
+"shrine"
+]
+},
+"会": {
+"strokes": 6,
+"grade": 2,
+"freq": 4,
+"meaningsEn": [
+"meeting",
+"meet",
+"party",
+"association",
+"interview",
+"join"
+]
+},
+"京": {
+"strokes": 8,
+"grade": 2,
+"freq": 74,
+"meaningsEn": [
+"capital",
+"10**16"
+]
+},
+"英": {
+"strokes": 8,
+"grade": 4,
+"freq": 430,
+"meaningsEn": [
+"england",
+"english",
+"hero",
+"outstanding",
+"calyx"
+]
+},
+"漢": {
+"strokes": 13,
+"grade": 3,
+"freq": 1487,
+"meaningsEn": [
+"sino-",
+"china"
+]
+},
+"洋": {
+"strokes": 9,
+"grade": 3,
+"freq": 763,
+"meaningsEn": [
+"ocean",
+"sea",
+"foreign",
+"western style"
+]
+},
+"多": {
+"strokes": 6,
+"grade": 2,
+"freq": 139,
+"meaningsEn": [
+"many",
+"frequent",
+"much"
+]
+},
+"少": {
+"strokes": 4,
+"grade": 2,
+"freq": 287,
+"meaningsEn": [
+"few",
+"little"
+]
+},
+"古": {
+"strokes": 5,
+"grade": 2,
+"freq": 509,
+"meaningsEn": [
+"old"
+]
+},
+"新": {
+"strokes": 13,
+"grade": 2,
+"freq": 51,
+"meaningsEn": [
+"new"
+]
+},
+"広": {
+"strokes": 5,
+"grade": 2,
+"freq": 263,
+"meaningsEn": [
+"wide",
+"broad",
+"spacious"
+]
+},
+"近": {
+"strokes": 7,
+"grade": 2,
+"freq": 194,
+"meaningsEn": [
+"near",
+"early",
+"akin",
+"tantamount"
+]
+},
+"強": {
+"strokes": 11,
+"grade": 2,
+"freq": 112,
+"meaningsEn": [
+"strong"
+]
+},
+"重": {
+"strokes": 9,
+"grade": 3,
+"freq": 193,
+"meaningsEn": [
+"heavy",
+"important",
+"esteem",
+"respect",
+"heap up",
+"pile up",
+"nest of boxes",
+"-fold"
+]
+},
+"安": {
+"strokes": 6,
+"grade": 3,
+"freq": 144,
+"meaningsEn": [
+"relax",
+"cheap",
+"low",
+"quiet",
+"rested",
+"contented",
+"peaceful"
+]
+},
+"悪": {
+"strokes": 11,
+"grade": 3,
+"freq": 530,
+"meaningsEn": [
+"bad",
+"vice",
+"rascal",
+"false",
+"evil",
+"wrong"
+]
+},
+"同": {
+"strokes": 6,
+"grade": 2,
+"freq": 15,
+"meaningsEn": [
+"same",
+"agree",
+"equal"
+]
+},
+"別": {
+"strokes": 7,
+"grade": 4,
+"freq": 214,
+"meaningsEn": [
+"separate",
+"branch off",
+"diverge",
+"fork",
+"another",
+"extra",
+"specially"
+]
+},
+"特": {
+"strokes": 10,
+"grade": 4,
+"freq": 234,
+"meaningsEn": [
+"special"
+]
+},
+"不": {
+"strokes": 4,
+"grade": 4,
+"freq": 101,
+"meaningsEn": [
+"negative",
+"non-",
+"bad",
+"ugly",
+"clumsy"
+]
+},
+"真": {
+"strokes": 10,
+"grade": 3,
+"freq": 279,
+"meaningsEn": [
+"true",
+"reality",
+"buddhist sect"
+]
+},
+"方": {
+"strokes": 4,
+"grade": 2,
+"freq": 46,
+"meaningsEn": [
+"direction",
+"person",
+"alternative"
+]
+},
+"台": {
+"strokes": 5,
+"grade": 2,
+"freq": 262,
+"meaningsEn": [
+"pedestal",
+"a stand",
+"counter for machines and vehicles"
+]
+},
+"度": {
+"strokes": 9,
+"grade": 3,
+"freq": 110,
+"meaningsEn": [
+"degrees",
+"occurrence",
+"time",
+"counter for occurrences",
+"consider",
+"attitude"
+]
+},
+"以": {
+"strokes": 5,
+"grade": 4,
+"freq": 126,
+"meaningsEn": [
+"by means of",
+"because",
+"in view of",
+"compared with"
+]
+},
+"言": {
+"strokes": 7,
+"grade": 2,
+"freq": 83,
+"meaningsEn": [
+"say",
+"word"
+]
+},
+"思": {
+"strokes": 9,
+"grade": 2,
+"freq": 132,
+"meaningsEn": [
+"think"
+]
+},
+"考": {
+"strokes": 6,
+"grade": 2,
+"freq": 196,
+"meaningsEn": [
+"consider",
+"think over"
+]
+},
+"知": {
+"strokes": 8,
+"grade": 2,
+"freq": 205,
+"meaningsEn": [
+"know",
+"wisdom"
+]
+},
+"答": {
+"strokes": 12,
+"grade": 2,
+"freq": 486,
+"meaningsEn": [
+"solution",
+"answer"
+]
+},
+"問": {
+"strokes": 11,
+"grade": 3,
+"freq": 64,
+"meaningsEn": [
+"question",
+"ask",
+"problem"
+]
+},
+"題": {
+"strokes": 18,
+"grade": 3,
+"freq": 96,
+"meaningsEn": [
+"topic",
+"subject"
+]
+},
+"意": {
+"strokes": 13,
+"grade": 3,
+"freq": 99,
+"meaningsEn": [
+"idea",
+"mind",
+"heart",
+"taste",
+"thought",
+"desire",
+"care",
+"liking"
+]
+},
+"教": {
+"strokes": 11,
+"grade": 2,
+"freq": 166,
+"meaningsEn": [
+"teach",
+"faith",
+"doctrine"
+]
+},
+"習": {
+"strokes": 11,
+"grade": 3,
+"freq": 706,
+"meaningsEn": [
+"learn"
+]
+},
+"勉": {
+"strokes": 10,
+"grade": 3,
+"freq": 1066,
+"meaningsEn": [
+"exertion",
+"endeavour",
+"encourage",
+"strive",
+"make effort",
+"diligent"
+]
+},
+"研": {
+"strokes": 9,
+"grade": 3,
+"freq": 336,
+"meaningsEn": [
+"polish",
+"study of",
+"sharpen"
+]
+},
+"究": {
+"strokes": 7,
+"grade": 3,
+"freq": 368,
+"meaningsEn": [
+"research",
+"study"
+]
+},
+"理": {
+"strokes": 11,
+"grade": 2,
+"freq": 86,
+"meaningsEn": [
+"logic",
+"arrangement",
+"reason",
+"justice",
+"truth"
+]
+},
+"計": {
+"strokes": 9,
+"grade": 2,
+"freq": 228,
+"meaningsEn": [
+"plot",
+"plan",
+"scheme",
+"measure"
+]
+},
+"試": {
+"strokes": 13,
+"grade": 4,
+"freq": 392,
+"meaningsEn": [
+"test",
+"try",
+"attempt",
+"experiment",
+"ordeal"
+]
+},
+"験": {
+"strokes": 18,
+"grade": 4,
+"freq": 410,
+"meaningsEn": [
+"verification",
+"effect",
+"testing"
+]
+},
+"質": {
+"strokes": 15,
+"grade": 5,
+"freq": 389,
+"meaningsEn": [
+"substance",
+"quality",
+"matter",
+"temperament"
+]
+},
+"紙": {
+"strokes": 10,
+"grade": 2,
+"freq": 559,
+"meaningsEn": [
+"paper"
+]
+},
+"写": {
+"strokes": 5,
+"grade": 3,
+"freq": 453,
+"meaningsEn": [
+"copy",
+"be photographed",
+"describe"
+]
+},
+"映": {
+"strokes": 9,
+"grade": 6,
+"freq": 404,
+"meaningsEn": [
+"reflect",
+"reflection",
+"projection"
+]
+},
+"走": {
+"strokes": 7,
+"grade": 2,
+"freq": 626,
+"meaningsEn": [
+"run"
+]
+},
+"歩": {
+"strokes": 8,
+"grade": 2,
+"freq": 554,
+"meaningsEn": [
+"walk",
+"counter for steps"
+]
+},
+"止": {
+"strokes": 4,
+"grade": 2,
+"freq": 310,
+"meaningsEn": [
+"stop",
+"halt"
+]
+},
+"起": {
+"strokes": 10,
+"grade": 3,
+"freq": 374,
+"meaningsEn": [
+"rouse",
+"wake up",
+"get up"
+]
+},
+"急": {
+"strokes": 9,
+"grade": 3,
+"freq": 309,
+"meaningsEn": [
+"hurry",
+"emergency",
+"sudden",
+"steep"
+]
+},
+"待": {
+"strokes": 9,
+"grade": 3,
+"freq": 391,
+"meaningsEn": [
+"wait",
+"depend on"
+]
+},
+"持": {
+"strokes": 9,
+"grade": 3,
+"freq": 119,
+"meaningsEn": [
+"hold",
+"have"
+]
+},
+"使": {
+"strokes": 8,
+"grade": 3,
+"freq": 219,
+"meaningsEn": [
+"use",
+"send on a mission",
+"order",
+"messenger",
+"envoy",
+"ambassador",
+"cause"
+]
+},
+"作": {
+"strokes": 7,
+"grade": 2,
+"freq": 103,
+"meaningsEn": [
+"make",
+"production",
+"prepare",
+"build"
+]
+},
+"切": {
+"strokes": 4,
+"grade": 2,
+"freq": 324,
+"meaningsEn": [
+"cut",
+"cutoff",
+"be sharp"
+]
+},
+"着": {
+"strokes": 12,
+"grade": 3,
+"freq": 376,
+"meaningsEn": [
+"don",
+"arrive",
+"wear",
+"counter for suits of clothing"
+]
+},
+"服": {
+"strokes": 8,
+"grade": 3,
+"freq": 873,
+"meaningsEn": [
+"clothing",
+"admit",
+"obey",
+"discharge"
+]
+},
+"飲": {
+"strokes": 12,
+"grade": 3,
+"freq": 969,
+"meaningsEn": [
+"drink",
+"smoke",
+"take"
+]
+},
+"料": {
+"strokes": 10,
+"grade": 4,
+"freq": 295,
+"meaningsEn": [
+"fee",
+"materials"
+]
+},
+"買": {
+"strokes": 12,
+"grade": 2,
+"freq": 520,
+"meaningsEn": [
+"buy"
+]
+},
+"売": {
+"strokes": 7,
+"grade": 2,
+"freq": 202,
+"meaningsEn": [
+"sell"
+]
+},
+"貸": {
+"strokes": 12,
+"grade": 5,
+"freq": 995,
+"meaningsEn": [
+"lend"
+]
+},
+"借": {
+"strokes": 10,
+"grade": 4,
+"freq": 932,
+"meaningsEn": [
+"borrow",
+"rent"
+]
+},
+"品": {
+"strokes": 9,
+"grade": 3,
+"freq": 225,
+"meaningsEn": [
+"goods",
+"refinement",
+"dignity",
+"article",
+"counter for meal courses"
+]
+},
+"物": {
+"strokes": 8,
+"grade": 3,
+"freq": 215,
+"meaningsEn": [
+"thing",
+"object",
+"matter"
+]
+},
+"事": {
+"strokes": 8,
+"grade": 3,
+"freq": 18,
+"meaningsEn": [
+"matter",
+"thing",
+"fact",
+"business",
+"reason",
+"possibly"
+]
+},
+"仕": {
+"strokes": 5,
+"grade": 3,
+"freq": 439,
+"meaningsEn": [
+"attend",
+"doing",
+"official",
+"serve"
+]
+},
+"業": {
+"strokes": 13,
+"grade": 3,
+"freq": 43,
+"meaningsEn": [
+"business",
+"vocation",
+"arts",
+"performance"
+]
+},
+"用": {
+"strokes": 5,
+"grade": 2,
+"freq": 107,
+"meaningsEn": [
+"utilize",
+"business",
+"service",
+"use",
+"employ"
+]
+},
+"注": {
+"strokes": 8,
+"grade": 3,
+"freq": 497,
+"meaningsEn": [
+"pour",
+"irrigate",
+"shed (tears)",
+"flow into",
+"concentrate on",
+"notes",
+"comment",
+"annotate"
+]
+},
+"送": {
+"strokes": 9,
+"grade": 3,
+"freq": 311,
+"meaningsEn": [
+"escort",
+"send"
+]
+},
+"集": {
+"strokes": 12,
+"grade": 3,
+"freq": 210,
+"meaningsEn": [
+"gather",
+"meet",
+"congregate",
+"swarm",
+"flock"
+]
+},
+"始": {
+"strokes": 8,
+"grade": 3,
+"freq": 244,
+"meaningsEn": [
+"commence",
+"begin"
+]
+},
+"終": {
+"strokes": 11,
+"grade": 3,
+"freq": 256,
+"meaningsEn": [
+"end",
+"finish"
+]
+},
+"開": {
+"strokes": 12,
+"grade": 3,
+"freq": 59,
+"meaningsEn": [
+"open",
+"unfold",
+"unseal"
+]
+},
+"通": {
+"strokes": 10,
+"grade": 2,
+"freq": 80,
+"meaningsEn": [
+"traffic",
+"pass through",
+"avenue",
+"commute",
+"counter for letters, notes, documents, etc."
+]
+},
+"帰": {
+"strokes": 10,
+"grade": 2,
+"freq": 504,
+"meaningsEn": [
+"homecoming",
+"arrive at",
+"lead to",
+"result in"
+]
+},
+"去": {
+"strokes": 5,
+"grade": 3,
+"freq": 440,
+"meaningsEn": [
+"gone",
+"past",
+"quit",
+"leave",
+"elapse",
+"eliminate",
+"divorce"
+]
+},
+"発": {
+"strokes": 9,
+"grade": 3,
+"freq": 32,
+"meaningsEn": [
+"departure",
+"discharge",
+"publish",
+"emit",
+"start from",
+"disclose",
+"counter for gunshots"
+]
+},
+"動": {
+"strokes": 11,
+"grade": 3,
+"freq": 73,
+"meaningsEn": [
+"move",
+"motion",
+"change",
+"confusion",
+"shift",
+"shake"
+]
+},
+"運": {
+"strokes": 12,
+"grade": 3,
+"freq": 255,
+"meaningsEn": [
+"carry",
+"luck",
+"destiny",
+"fate",
+"lot",
+"transport",
+"progress",
+"advance"
+]
+},
+"転": {
+"strokes": 11,
+"grade": 3,
+"freq": 327,
+"meaningsEn": [
+"revolve",
+"turn around",
+"change"
+]
+},
+"建": {
+"strokes": 9,
+"grade": 4,
+"freq": 300,
+"meaningsEn": [
+"build"
+]
+},
+"住": {
+"strokes": 7,
+"grade": 3,
+"freq": 270,
+"meaningsEn": [
+"dwell",
+"reside",
+"live",
+"inhabit"
+]
+},
+"有": {
+"strokes": 6,
+"grade": 3,
+"freq": 282,
+"meaningsEn": [
+"possess",
+"have",
+"exist",
+"happen",
+"occur",
+"approx"
+]
+},
+"死": {
+"strokes": 6,
+"grade": 3,
+"freq": 229,
+"meaningsEn": [
+"death",
+"die"
+]
+},
+"医": {
+"strokes": 7,
+"grade": 3,
+"freq": 437,
+"meaningsEn": [
+"doctor",
+"medicine"
+]
+},
+"病": {
+"strokes": 10,
+"grade": 3,
+"freq": 384,
+"meaningsEn": [
+"ill",
+"sick"
+]
+},
+"院": {
+"strokes": 10,
+"grade": 3,
+"freq": 150,
+"meaningsEn": [
+"inst.",
+"institution",
+"temple",
+"mansion",
+"school"
+]
+},
+"館": {
+"strokes": 16,
+"grade": 3,
+"freq": 613,
+"meaningsEn": [
+"building",
+"mansion",
+"large building",
+"palace"
+]
+},
+"堂": {
+"strokes": 11,
+"grade": 4,
+"freq": 1010,
+"meaningsEn": [
+"public chamber",
+"hall"
+]
+},
+"銀": {
+"strokes": 14,
+"grade": 3,
+"freq": 395,
+"meaningsEn": [
+"silver"
+]
+},
+"駅": {
+"strokes": 14,
+"grade": 3,
+"freq": 724,
+"meaningsEn": [
+"station"
+]
+},
+"道": {
+"strokes": 12,
+"grade": 2,
+"freq": 207,
+"meaningsEn": [
+"road-way",
+"street",
+"district",
+"journey",
+"course",
+"moral",
+"teachings"
+]
+},
+"旅": {
+"strokes": 10,
+"grade": 3,
+"freq": 783,
+"meaningsEn": [
+"trip",
+"travel"
+]
+}
+}

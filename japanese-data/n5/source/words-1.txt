@@ -1,0 +1,351 @@
+# people|Tôi, bạn và mọi người|人
+私[わたし]|pr|tôi|tư|私[わたし]は 学生[がくせい]です。|Tôi là học sinh.
+あなた|pr|bạn, anh, chị||あなたの お 名前[なまえ]は 何[なん]ですか。|Tên bạn là gì?
+人[ひと]|n|người|nhân|あの 人[ひと]は だれですか。|Người kia là ai?
+方[かた]|n|vị, người (lịch sự)|phương|あの 方[かた]は 先生[せんせい]です。|Vị kia là giáo viên.
+皆[みな]さん|n|mọi người, các bạn|giai|皆[みな]さん、おはようございます。|Chào buổi sáng các bạn.
+みんな|n|tất cả mọi người||みんなで 歌[うた]を 歌[うた]います。|Mọi người cùng hát.
+自分[じぶん]|n|bản thân, tự mình|tự phân|自分[じぶん]で 料理[りょうり]を します。|Tôi tự nấu ăn.
+男[おとこ]|n|đàn ông, nam|nam|あの 男[おとこ]の 人[ひと]は 医者[いしゃ]です。|Người đàn ông kia là bác sĩ.
+女[おんな]|n|phụ nữ, nữ|nữ|女[おんな]の 人[ひと]が 二人[ふたり] います。|Có hai người phụ nữ.
+男[おとこ]の 子[こ]|n|bé trai|nam tử|男[おとこ]の 子[こ]が 公園[こうえん]で 遊[あそ]んで います。|Bé trai đang chơi ở công viên.
+女[おんな]の 子[こ]|n|bé gái|nữ tử|あの 女[おんな]の 子[こ]は かわいいです。|Bé gái kia dễ thương.
+子供[こども]|n|trẻ con, con cái|tử|子供[こども]が 三人[さんにん] います。|Tôi có ba đứa con.
+大人[おとな]|n|người lớn|đại nhân|大人[おとな]は 千円[せんえん]です。|Người lớn giá một nghìn yên.
+友達[ともだち]|n|bạn bè|hữu đạt|友達[ともだち]と 映画[えいが]を 見[み]ます。|Tôi xem phim với bạn.
+名前[なまえ]|n|tên|danh tiền|ここに 名前[なまえ]を 書[か]いて ください。|Hãy viết tên vào đây.
+誰[だれ]|pr|ai|thùy|誰[だれ]が 来[き]ましたか。|Ai đã đến vậy?
+誰[だれ]か|pr|ai đó, có ai|thùy|部屋[へや]に 誰[だれ]か いますか。|Có ai trong phòng không?
+どなた|pr|vị nào (lịch sự của だれ)||失礼[しつれい]ですが、どなたですか。|Xin lỗi, ai đấy ạ?
+〜さん|ex|anh, chị, ông, bà (gắn sau tên)||田中[たなか]さんは 日本人[にほんじん]です。|Anh Tanaka là người Nhật.
+〜人[じん]|ex|người (nước nào)|nhân|私[わたし]は ベトナム 人[じん]です。|Tôi là người Việt Nam.
+〜たち|ex|những, các (chỉ người)||私[わたし]たちは 日本語[にほんご]を 勉強[べんきょう]して います。|Chúng tôi đang học tiếng Nhật.
+# family|Gia đình|家族
+家族[かぞく]|n|gia đình|gia tộc|家族[かぞく]は 五人[ごにん]です。|Gia đình tôi có năm người.
+両親[りょうしん]|n|bố mẹ|lưỡng thân|両親[りょうしん]は ハノイに 住[す]んで います。|Bố mẹ tôi sống ở Hà Nội.
+父[ちち]|n|bố (tôi)|phụ|父[ちち]は 会社員[かいしゃいん]です。|Bố tôi là nhân viên công ty.
+母[はは]|n|mẹ (tôi)|mẫu|母[はは]は 料理[りょうり]が 上手[じょうず]です。|Mẹ tôi nấu ăn giỏi.
+お 父[とう]さん|n|bố, bố (của người khác)|phụ|お 父[とう]さんは お 元気[げんき]ですか。|Bố bạn có khỏe không?
+お 母[かあ]さん|n|mẹ, mẹ (của người khác)|mẫu|お 母[かあ]さん、おなかが すきました。|Mẹ ơi, con đói rồi.
+兄[あに]|n|anh trai (tôi)|huynh|兄[あに]は 東京[とうきょう]で 働[はたら]いて います。|Anh trai tôi làm việc ở Tokyo.
+姉[あね]|n|chị gái (tôi)|tỷ|姉[あね]は 二十歳[はたち]です。|Chị gái tôi hai mươi tuổi.
+お 兄[にい]さん|n|anh trai (của người khác), anh|huynh|お 兄[にい]さんは 何歳[なんさい]ですか。|Anh trai bạn bao nhiêu tuổi?
+お 姉[ねえ]さん|n|chị gái (của người khác), chị|tỷ|お 姉[ねえ]さんは きれいですね。|Chị gái bạn đẹp nhỉ.
+弟[おとうと]|n|em trai|đệ|弟[おとうと]は サッカーが 好[す]きです。|Em trai tôi thích bóng đá.
+妹[いもうと]|n|em gái|muội|妹[いもうと]は 小学生[しょうがくせい]です。|Em gái tôi là học sinh tiểu học.
+兄弟[きょうだい]|n|anh chị em|huynh đệ|兄弟[きょうだい]が いますか。|Bạn có anh chị em không?
+おじいさん|n|ông||おじいさんは 八十歳[はちじゅっさい]です。|Ông tôi tám mươi tuổi.
+おばあさん|n|bà||おばあさんは 毎朝[まいあさ] 散歩[さんぽ]します。|Bà đi dạo mỗi sáng.
+おじさん|n|chú, bác, cậu; ông (trung niên)||おじさんは 車[くるま]を 三台[さんだい] 持[も]って います。|Chú tôi có ba chiếc ô tô.
+おばさん|n|cô, dì, bác gái; bà (trung niên)||おばさんに 手紙[てがみ]を 書[か]きました。|Tôi đã viết thư cho cô.
+奥[おく]さん|n|vợ (của người khác)|áo|田中[たなか]さんの 奥[おく]さんは 先生[せんせい]です。|Vợ anh Tanaka là giáo viên.
+結婚[けっこん]|n+|kết hôn|kết hôn|姉[あね]は 去年[きょねん] 結婚[けっこん]しました。|Chị tôi đã kết hôn năm ngoái.
+家庭[かてい]|n|gia đình, tổ ấm|gia đình|田中[たなか]さんの 家庭[かてい]は 明[あか]るいです。|Gia đình anh Tanaka vui vẻ.
+# numbers|Số đếm|数字
+ゼロ|n|số không||ゼロから 日本語[にほんご]を 始[はじ]めました。|Tôi bắt đầu học tiếng Nhật từ con số không.
+一[いち]|n|một|nhất|一[いち]から 十[じゅう]まで 数[かぞ]えます。|Tôi đếm từ một đến mười.
+二[に]|n|hai|nhị|二[に]と 三[さん]で 五[ご]です。|Hai với ba là năm.
+三[さん]|n|ba|tam|三[さん]ページを 見[み]て ください。|Hãy xem trang ba.
+四[よん]|n|bốn (cũng đọc し)|tứ|電話番号[でんわばんごう]は 四[よん]から 始[はじ]まります。|Số điện thoại bắt đầu bằng số bốn.
+五[ご]|n|năm|ngũ|五[ご]ひく 二[に]は 三[さん]です。|Năm trừ hai bằng ba.
+六[ろく]|n|sáu|lục|六番[ろくばん]の バスに 乗[の]ります。|Tôi lên xe buýt số sáu.
+七[なな]|n|bảy (cũng đọc しち)|thất|七[なな]は いい 数字[すうじ]です。|Bảy là con số đẹp.
+八[はち]|n|tám|bát|答[こた]えは 八[はち]です。|Đáp án là tám.
+九[きゅう]|n|chín (cũng đọc く)|cửu|九[きゅう]たす 一[いち]は 十[じゅう]です。|Chín cộng một bằng mười.
+十[じゅう]|n|mười|thập|十[じゅう]まで 数[かぞ]えて ください。|Hãy đếm đến mười.
+百[ひゃく]|n|một trăm|bách|テストは 百点[ひゃくてん]でした。|Bài kiểm tra được một trăm điểm.
+千[せん]|n|một nghìn|thiên|この 本[ほん]は 千円[せんえん]です。|Quyển sách này giá một nghìn yên.
+万[まん]|n|mười nghìn, vạn|vạn|時計[とけい]は 一万円[いちまんえん]でした。|Đồng hồ giá mười nghìn yên.
+一[ひと]つ|n|một cái|nhất|りんごを 一[ひと]つ ください。|Cho tôi một quả táo.
+二[ふた]つ|n|hai cái|nhị|ケーキを 二[ふた]つ 買[か]いました。|Tôi đã mua hai cái bánh.
+三[みっ]つ|n|ba cái|tam|卵[たまご]が 三[みっ]つ あります。|Có ba quả trứng.
+四[よっ]つ|n|bốn cái|tứ|いすが 四[よっ]つ あります。|Có bốn cái ghế.
+五[いつ]つ|n|năm cái|ngũ|みかんを 五[いつ]つ 食[た]べました。|Tôi đã ăn năm quả quýt.
+六[むっ]つ|n|sáu cái|lục|コップを 六[むっ]つ 出[だ]して ください。|Hãy lấy ra sáu cái cốc.
+七[なな]つ|n|bảy cái|thất|みかんが 七[なな]つ あります。|Có bảy quả quýt.
+八[やっ]つ|n|tám cái|bát|箱[はこ]が 八[やっ]つ あります。|Có tám cái hộp.
+九[ここの]つ|n|chín cái|cửu|お 菓子[かし]は 九[ここの]つです。|Có chín cái bánh kẹo.
+十[とお]|n|mười cái|thập|みかんを 十[とお] 買[か]いました。|Tôi đã mua mười quả quýt.
+半分[はんぶん]|n|một nửa|bán phân|ケーキを 半分[はんぶん] 食[た]べました。|Tôi đã ăn nửa cái bánh.
+番号[ばんごう]|n|số, số hiệu|phiên hiệu|電話[でんわ]の 番号[ばんごう]を 教[おし]えて ください。|Cho tôi biết số điện thoại.
+いくつ|pr|mấy cái; mấy tuổi||りんごは いくつ ありますか。|Có mấy quả táo?
+いくら|pr|bao nhiêu tiền||これは いくらですか。|Cái này bao nhiêu tiền?
+# counters|Từ để đếm|助数詞
+〜円[えん]|ex|yên (tiền Nhật)|viên|コーヒーは 三百円[さんびゃくえん]です。|Cà phê giá ba trăm yên.
+〜人[にん]|ex|(đếm người) người|nhân|学生[がくせい]が 十人[じゅうにん] います。|Có mười học sinh.
+一人[ひとり]|n|một người, một mình|nhất nhân|一人[ひとり]で 日本[にほん]へ 行[い]きます。|Tôi đi Nhật một mình.
+二人[ふたり]|n|hai người|nhị nhân|子供[こども]は 二人[ふたり]です。|Tôi có hai con.
+〜個[こ]|ex|(đếm vật nhỏ) cái, quả|cá|卵[たまご]を 六個[ろっこ] 使[つか]います。|Dùng sáu quả trứng.
+〜本[ほん]|ex|(đếm vật dài) cây, chai|bản|ペンを 二本[にほん] 買[か]いました。|Tôi đã mua hai cây bút.
+〜枚[まい]|ex|(đếm vật mỏng) tờ, tấm|mai|切手[きって]を 五枚[ごまい] ください。|Cho tôi năm con tem.
+〜冊[さつ]|ex|(đếm sách) quyển|sách|本[ほん]を 三冊[さんさつ] 読[よ]みました。|Tôi đã đọc ba quyển sách.
+〜杯[はい]|ex|(đếm đồ uống) cốc, chén|bôi|お 茶[ちゃ]を 二杯[にはい] 飲[の]みました。|Tôi đã uống hai cốc trà.
+〜匹[ひき]|ex|(đếm con vật nhỏ) con|thất|猫[ねこ]が 二匹[にひき] います。|Có hai con mèo.
+〜台[だい]|ex|(đếm xe, máy) chiếc|đài|車[くるま]が 二台[にだい] あります。|Có hai chiếc ô tô.
+〜階[かい]|ex|tầng|giai|トイレは 二階[にかい]です。|Nhà vệ sinh ở tầng hai.
+〜回[かい]|ex|lần|hồi|一日[いちにち]に 三回[さんかい] 薬[くすり]を 飲[の]みます。|Uống thuốc một ngày ba lần.
+〜歳[さい]|ex|tuổi|tuế|弟[おとうと]は 十歳[じゅっさい]です。|Em trai tôi mười tuổi.
+二十歳[はたち]|n|hai mươi tuổi|nhị thập tuế|来年[らいねん] 二十歳[はたち]に なります。|Năm sau tôi tròn hai mươi tuổi.
+〜番[ばん]|ex|số, thứ|phiên|三番[さんばん]の 人[ひと]、どうぞ。|Mời người số ba.
+〜度[ど]|ex|lần; độ (nhiệt độ)|độ|もう 一度[いちど] 言[い]って ください。|Hãy nói lại một lần nữa.
+キロ|n|ki-lô-gam; ki-lô-mét||駅[えき]まで 二[に]キロです。|Đến ga hai ki-lô-mét.
+グラム|n|gam||肉[にく]を 二百[にひゃく]グラム ください。|Cho tôi hai trăm gam thịt.
+メートル|n|mét||プールは 二十五[にじゅうご]メートルです。|Bể bơi dài hai mươi lăm mét.
+〜くらい|ex|khoảng, chừng||一時間[いちじかん]くらい 待[ま]ちました。|Tôi đã đợi khoảng một tiếng.
+〜ずつ|ex|mỗi (lần, người) từng||一人[ひとり] 二[ふた]つずつ 取[と]って ください。|Mỗi người lấy hai cái nhé.
+# time|Giờ giấc|時間
+今[いま]|n|bây giờ|kim|今[いま]、何時[なんじ]ですか。|Bây giờ là mấy giờ?
+〜時[じ]|ex|giờ|thời|七時[しちじ]に 起[お]きます。|Tôi dậy lúc bảy giờ.
+〜分[ふん]|ex|phút|phân|十時[じゅうじ] 五分[ごふん]です。|Mười giờ năm phút.
+〜時間[じかん]|ex|tiếng, giờ đồng hồ|thời gian|八時間[はちじかん] 寝[ね]ました。|Tôi đã ngủ tám tiếng.
+時間[じかん]|n|thời gian|thời gian|今日[きょう]は 時間[じかん]が ありません。|Hôm nay tôi không có thời gian.
+半[はん]|n|rưỡi, một nửa|bán|九時[くじ] 半[はん]に 始[はじ]まります。|Bắt đầu lúc chín giờ rưỡi.
+午前[ごぜん]|n|buổi sáng, a.m.|ngọ tiền|午前[ごぜん] 八時[はちじ]に 会社[かいしゃ]へ 行[い]きます。|Tôi đến công ty lúc tám giờ sáng.
+午後[ごご]|n|buổi chiều, p.m.|ngọ hậu|午後[ごご]は 暇[ひま]です。|Buổi chiều tôi rảnh.
+朝[あさ]|n|buổi sáng|triêu|朝[あさ]、パンを 食[た]べます。|Buổi sáng tôi ăn bánh mì.
+昼[ひる]|n|buổi trưa, ban ngày|trú|昼[ひる]は 学校[がっこう]で 食[た]べます。|Buổi trưa tôi ăn ở trường.
+夕方[ゆうがた]|n|chiều tối|tịch phương|夕方[ゆうがた]、雨[あめ]が 降[ふ]りました。|Chiều tối trời đã mưa.
+晩[ばん]|n|buổi tối|vãn|晩[ばん]は 家[いえ]に います。|Buổi tối tôi ở nhà.
+夜[よる]|n|đêm, tối|dạ|夜[よる]は 静[しず]かです。|Ban đêm yên tĩnh.
+今朝[けさ]|n|sáng nay|kim triêu|今朝[けさ]は 六時[ろくじ]に 起[お]きました。|Sáng nay tôi dậy lúc sáu giờ.
+今晩[こんばん]|n|tối nay|kim vãn|今晩[こんばん]、一緒[いっしょ]に 食[た]べませんか。|Tối nay cùng ăn nhé?
+昨夜[ゆうべ]|n|tối qua, đêm qua|tạc dạ|昨夜[ゆうべ]は よく 寝[ね]ました。|Đêm qua tôi ngủ ngon.
+〜頃[ごろ]|ex|khoảng (thời điểm)|khoảnh|六時頃[ろくじごろ] 帰[かえ]ります。|Tôi về khoảng sáu giờ.
+時[とき]|n|khi, lúc|thời|子供[こども]の 時[とき]、海[うみ]の 近[ちか]くに 住[す]んで いました。|Hồi nhỏ tôi sống gần biển.
+いつ|pr|khi nào, bao giờ||誕生日[たんじょうび]は いつですか。|Sinh nhật bạn là khi nào?
+# days|Ngày, tuần, tháng, năm|日と月
+今日[きょう]|n|hôm nay|kim nhật|今日[きょう]は いい 天気[てんき]です。|Hôm nay trời đẹp.
+明日[あした]|n|ngày mai|minh nhật|明日[あした] テストが あります。|Ngày mai có bài kiểm tra.
+昨日[きのう]|n|hôm qua|tạc nhật|昨日[きのう] 映画[えいが]を 見[み]ました。|Hôm qua tôi đã xem phim.
+明後日[あさって]|n|ngày kia|minh hậu nhật|明後日[あさって] 国[くに]へ 帰[かえ]ります。|Ngày kia tôi về nước.
+一昨日[おととい]|n|hôm kia|nhất tạc nhật|一昨日[おととい]は 日曜日[にちようび]でした。|Hôm kia là chủ nhật.
+毎日[まいにち]|n|mỗi ngày|mỗi nhật|毎日[まいにち] 日本語[にほんご]を 勉強[べんきょう]します。|Tôi học tiếng Nhật mỗi ngày.
+毎朝[まいあさ]|n|mỗi sáng|mỗi triêu|毎朝[まいあさ] 牛乳[ぎゅうにゅう]を 飲[の]みます。|Tôi uống sữa mỗi sáng.
+毎晩[まいばん]|n|mỗi tối|mỗi vãn|毎晩[まいばん] お 風呂[ふろ]に 入[はい]ります。|Tôi tắm bồn mỗi tối.
+月曜日[げつようび]|n|thứ hai|nguyệt diệu nhật|月曜日[げつようび]から 金曜日[きんようび]まで 働[はたら]きます。|Tôi làm việc từ thứ hai đến thứ sáu.
+火曜日[かようび]|n|thứ ba|hỏa diệu nhật|火曜日[かようび]に 会議[かいぎ]が あります。|Có cuộc họp vào thứ ba.
+水曜日[すいようび]|n|thứ tư|thủy diệu nhật|水曜日[すいようび]は 早[はや]く 帰[かえ]ります。|Thứ tư tôi về sớm.
+木曜日[もくようび]|n|thứ năm|mộc diệu nhật|木曜日[もくようび]に 友達[ともだち]に 会[あ]います。|Thứ năm tôi gặp bạn.
+金曜日[きんようび]|n|thứ sáu|kim diệu nhật|金曜日[きんようび]の 夜[よる]は 楽[たの]しいです。|Tối thứ sáu thật vui.
+土曜日[どようび]|n|thứ bảy|thổ diệu nhật|土曜日[どようび]に 掃除[そうじ]を します。|Thứ bảy tôi dọn dẹp.
+日曜日[にちようび]|n|chủ nhật|nhật diệu nhật|日曜日[にちようび]は 休[やす]みです。|Chủ nhật được nghỉ.
+今週[こんしゅう]|n|tuần này|kim chu|今週[こんしゅう]は 忙[いそが]しいです。|Tuần này tôi bận.
+来週[らいしゅう]|n|tuần sau|lai chu|来週[らいしゅう] 旅行[りょこう]に 行[い]きます。|Tuần sau tôi đi du lịch.
+先週[せんしゅう]|n|tuần trước|tiên chu|先週[せんしゅう] 雪[ゆき]が 降[ふ]りました。|Tuần trước tuyết đã rơi.
+毎週[まいしゅう]|n|mỗi tuần|mỗi chu|毎週[まいしゅう] プールへ 行[い]きます。|Tuần nào tôi cũng đi bơi.
+今月[こんげつ]|n|tháng này|kim nguyệt|今月[こんげつ]は 休[やす]みが 多[おお]いです。|Tháng này có nhiều ngày nghỉ.
+来月[らいげつ]|n|tháng sau|lai nguyệt|来月[らいげつ] 日本[にほん]へ 行[い]きます。|Tháng sau tôi đi Nhật.
+先月[せんげつ]|n|tháng trước|tiên nguyệt|先月[せんげつ] 会社[かいしゃ]に 入[はい]りました。|Tháng trước tôi vào công ty.
+毎月[まいつき]|n|mỗi tháng (cũng đọc まいげつ)|mỗi nguyệt|毎月[まいつき] 本[ほん]を 二冊[にさつ] 読[よ]みます。|Mỗi tháng tôi đọc hai quyển sách.
+今年[ことし]|n|năm nay|kim niên|今年[ことし]は 雨[あめ]が 少[すく]ないです。|Năm nay ít mưa.
+来年[らいねん]|n|năm sau|lai niên|来年[らいねん] 大学[だいがく]に 入[はい]ります。|Năm sau tôi vào đại học.
+去年[きょねん]|n|năm ngoái|khứ niên|去年[きょねん] 日本[にほん]に 来[き]ました。|Năm ngoái tôi đã đến Nhật.
+一昨年[おととし]|n|năm kia|nhất tạc niên|一昨年[おととし] この 家[いえ]を 買[か]いました。|Năm kia tôi đã mua căn nhà này.
+毎年[まいとし]|n|mỗi năm (cũng đọc まいねん)|mỗi niên|毎年[まいとし] 海[うみ]へ 行[い]きます。|Năm nào tôi cũng đi biển.
+年[とし]|n|năm; tuổi|niên|新[あたら]しい 年[とし]が 始[はじ]まりました。|Năm mới đã bắt đầu.
+〜年[ねん]|ex|năm|niên|日本[にほん]に 三年[さんねん] 住[す]んで います。|Tôi sống ở Nhật ba năm rồi.
+〜月[がつ]|ex|tháng (trong năm)|nguyệt|四月[しがつ]に 学校[がっこう]が 始[はじ]まります。|Tháng tư trường học bắt đầu.
+〜か 月[げつ]|ex|tháng (khoảng thời gian)|nguyệt|三[さん]か 月[げつ] 日本語[にほんご]を 習[なら]いました。|Tôi đã học tiếng Nhật ba tháng.
+〜週間[しゅうかん]|ex|tuần (khoảng thời gian)|chu gian|二週間[にしゅうかん] 休[やす]みました。|Tôi đã nghỉ hai tuần.
+〜日[にち]|ex|ngày|nhật|テストは 十五日[じゅうごにち]です。|Bài kiểm tra vào ngày mười lăm.
+一日[ついたち]|n|ngày mùng một|nhất nhật|一月[いちがつ] 一日[ついたち]は 休[やす]みです。|Ngày một tháng một được nghỉ.
+二日[ふつか]|n|ngày mùng hai; hai ngày|nhị nhật|五月[ごがつ] 二日[ふつか]に 会[あ]いましょう。|Gặp nhau ngày hai tháng năm nhé.
+三日[みっか]|n|ngày mùng ba; ba ngày|tam nhật|三日[みっか] 休[やす]みました。|Tôi đã nghỉ ba ngày.
+四日[よっか]|n|ngày mùng bốn; bốn ngày|tứ nhật|四日[よっか]は 金曜日[きんようび]です。|Ngày mùng bốn là thứ sáu.
+五日[いつか]|n|ngày mùng năm; năm ngày|ngũ nhật|五月[ごがつ] 五日[いつか]は 子供[こども]の 日[ひ]です。|Ngày năm tháng năm là ngày trẻ em.
+六日[むいか]|n|ngày mùng sáu; sáu ngày|lục nhật|六日[むいか]に 荷物[にもつ]が 来[き]ます。|Ngày mùng sáu hành lý sẽ đến.
+七日[なのか]|n|ngày mùng bảy; bảy ngày|thất nhật|七月[しちがつ] 七日[なのか]は 七夕[たなばた]です。|Ngày bảy tháng bảy là lễ Thất Tịch.
+八日[ようか]|n|ngày mùng tám; tám ngày|bát nhật|八日[ようか]に 病院[びょういん]へ 行[い]きます。|Ngày mùng tám tôi đi bệnh viện.
+九日[ここのか]|n|ngày mùng chín; chín ngày|cửu nhật|九日[ここのか]から 夏休[なつやす]みです。|Từ ngày mùng chín là nghỉ hè.
+十日[とおか]|n|ngày mùng mười; mười ngày|thập nhật|十日[とおか]に お 金[かね]を 払[はら]います。|Ngày mùng mười tôi trả tiền.
+二十日[はつか]|n|ngày hai mươi; hai mươi ngày|nhị thập nhật|二十日[はつか]は 母[はは]の 誕生日[たんじょうび]です。|Ngày hai mươi là sinh nhật mẹ tôi.
+一日[いちにち]|n|một ngày, cả ngày|nhất nhật|一日[いちにち]に 十時間[じゅうじかん] 働[はたら]きました。|Tôi đã làm việc mười tiếng một ngày.
+誕生日[たんじょうび]|n|sinh nhật|đản sinh nhật|誕生日[たんじょうび]、おめでとう ございます。|Chúc mừng sinh nhật.
+再来年[さらいねん]|n|năm sau nữa|tái lai niên|再来年[さらいねん]、日本[にほん]へ 行[い]きます。|Năm sau nữa tôi đi Nhật.
+初[はじ]め|n|lúc đầu, đầu (tháng, năm)|sơ|来月[らいげつ]の 初[はじ]めに 帰[かえ]ります。|Đầu tháng sau tôi về.
+# demonstratives|Này, kia, đó|こそあど
+これ|pr|cái này||これは 私[わたし]の かばんです。|Đây là cặp của tôi.
+それ|pr|cái đó (gần người nghe)||それは 何[なん]ですか。|Cái đó là gì?
+あれ|pr|cái kia||あれは 学校[がっこう]です。|Kia là trường học.
+どれ|pr|cái nào||あなたの 傘[かさ]は どれですか。|Ô của bạn là cái nào?
+この|ad|… này||この 本[ほん]は 面白[おもしろ]いです。|Quyển sách này thú vị.
+その|ad|… đó||その ペンを 貸[か]して ください。|Cho tôi mượn cái bút đó.
+あの|ad|… kia||あの 山[やま]は 高[たか]いです。|Ngọn núi kia cao.
+どの|ad|… nào||どの 人[ひと]が 田中[たなか]さんですか。|Người nào là anh Tanaka?
+ここ|pr|chỗ này, đây||ここは 図書館[としょかん]です。|Đây là thư viện.
+そこ|pr|chỗ đó||そこに 座[すわ]って ください。|Hãy ngồi vào chỗ đó.
+あそこ|pr|chỗ kia||銀行[ぎんこう]は あそこです。|Ngân hàng ở đằng kia.
+どこ|pr|ở đâu, chỗ nào||トイレは どこですか。|Nhà vệ sinh ở đâu?
+こちら|pr|phía này; vị này (lịch sự)||こちらは 山田[やまだ]さんです。|Đây là anh Yamada.
+そちら|pr|phía đó (lịch sự)||そちらは 寒[さむ]いですか。|Bên đó có lạnh không?
+あちら|pr|phía kia (lịch sự)||お 手洗[てあら]いは あちらです。|Nhà vệ sinh ở phía kia ạ.
+どちら|pr|phía nào, cái nào (trong hai)||お 国[くに]は どちらですか。|Bạn là người nước nào ạ?
+こっち|pr|phía này (thân mật)||こっちへ 来[き]て。|Lại đây.
+どっち|pr|bên nào (thân mật)||犬[いぬ]と 猫[ねこ]と どっちが 好[す]き？|Chó với mèo thích con nào?
+こんな|ad|như thế này||こんな 家[いえ]に 住[す]みたいです。|Tôi muốn sống trong ngôi nhà như thế này.
+どんな|ad|như thế nào||どんな 音楽[おんがく]が 好[す]きですか。|Bạn thích loại nhạc nào?
+# school|Trường học|学校
+学校[がっこう]|n|trường học|học hiệu|学校[がっこう]は 八時[はちじ]に 始[はじ]まります。|Trường bắt đầu lúc tám giờ.
+大学[だいがく]|n|đại học|đại học|兄[あに]は 大学[だいがく]で 勉強[べんきょう]して います。|Anh tôi đang học đại học.
+教室[きょうしつ]|n|phòng học, lớp học|giáo thất|教室[きょうしつ]に 学生[がくせい]が います。|Trong lớp có học sinh.
+クラス|n|lớp||クラスに 二十人[にじゅうにん] います。|Lớp có hai mươi người.
+先生[せんせい]|n|giáo viên, thầy cô|tiên sinh|先生[せんせい]は とても 親切[しんせつ]です。|Thầy rất tốt bụng.
+学生[がくせい]|n|học sinh, sinh viên|học sinh|私[わたし]は 学生[がくせい]では ありません。|Tôi không phải là học sinh.
+生徒[せいと]|n|học trò|sinh đồ|この クラスの 生徒[せいと]は 元気[げんき]です。|Học trò lớp này hoạt bát.
+留学生[りゅうがくせい]|n|du học sinh|lưu học sinh|留学生[りゅうがくせい]は 国[くに]へ 帰[かえ]りました。|Du học sinh đã về nước.
+勉強[べんきょう]|n+|việc học, học|miễn cưỡng|図書館[としょかん]で 勉強[べんきょう]します。|Tôi học ở thư viện.
+授業[じゅぎょう]|n|giờ học, buổi học|thụ nghiệp|授業[じゅぎょう]は 三時[さんじ]に 終[お]わります。|Giờ học kết thúc lúc ba giờ.
+宿題[しゅくだい]|n|bài tập về nhà|túc đề|宿題[しゅくだい]を 忘[わす]れました。|Tôi quên làm bài tập.
+テスト|n|bài kiểm tra||テストは 難[むずか]しかったです。|Bài kiểm tra đã rất khó.
+問題[もんだい]|n|câu hỏi, vấn đề|vấn đề|この 問題[もんだい]は 易[やさ]しいです。|Câu hỏi này dễ.
+質問[しつもん]|n+|câu hỏi, hỏi|chất vấn|質問[しつもん]が ありますか。|Có câu hỏi nào không?
+練習[れんしゅう]|n+|luyện tập|luyện tập|毎日[まいにち] 漢字[かんじ]を 練習[れんしゅう]します。|Tôi luyện kanji mỗi ngày.
+言葉[ことば]|n|từ ngữ, lời nói|ngôn diệp|新[あたら]しい 言葉[ことば]を 覚[おぼ]えます。|Tôi học thuộc từ mới.
+意味[いみ]|n|ý nghĩa|ý vị|この 言葉[ことば]の 意味[いみ]は 何[なん]ですか。|Từ này nghĩa là gì?
+文章[ぶんしょう]|n|đoạn văn, bài văn|văn chương|短[みじか]い 文章[ぶんしょう]を 読[よ]みます。|Tôi đọc đoạn văn ngắn.
+作文[さくぶん]|n|bài tập làm văn|tác văn|作文[さくぶん]を 書[か]きました。|Tôi đã viết bài văn.
+漢字[かんじ]|n|chữ Hán, kanji|hán tự|漢字[かんじ]は 面白[おもしろ]いです。|Kanji thú vị.
+平仮名[ひらがな]|n|chữ hiragana|bình giả danh|平仮名[ひらがな]で 書[か]いて ください。|Hãy viết bằng hiragana.
+片仮名[かたかな]|n|chữ katakana|phiến giả danh|片仮名[かたかな]も 覚[おぼ]えました。|Tôi cũng đã thuộc katakana.
+英語[えいご]|n|tiếng Anh|anh ngữ|英語[えいご]が 分[わ]かりますか。|Bạn có hiểu tiếng Anh không?
+日本語[にほんご]|n|tiếng Nhật|nhật bản ngữ|日本語[にほんご]で 話[はな]しましょう。|Hãy nói chuyện bằng tiếng Nhật.
+〜語[ご]|ex|tiếng (nước nào)|ngữ|ベトナム 語[ご]を 教[おし]えます。|Tôi dạy tiếng Việt.
+辞書[じしょ]|n|từ điển|từ thư|辞書[じしょ]を 引[ひ]きます。|Tôi tra từ điển.
+本[ほん]|n|quyển sách|bản|毎晩[まいばん] 本[ほん]を 読[よ]みます。|Tối nào tôi cũng đọc sách.
+ノート|n|quyển vở||ノートに 字[じ]を 書[か]きます。|Tôi viết chữ vào vở.
+紙[かみ]|n|giấy|chỉ|白[しろ]い 紙[かみ]を 一枚[いちまい] ください。|Cho tôi một tờ giấy trắng.
+鉛筆[えんぴつ]|n|bút chì|duyên bút|鉛筆[えんぴつ]で 書[か]いて ください。|Hãy viết bằng bút chì.
+ペン|n|bút||青[あお]い ペンが ありますか。|Có bút màu xanh không?
+ボールペン|n|bút bi||ボールペンを 貸[か]して ください。|Cho tôi mượn bút bi.
+ページ|n|trang (sách)||十[じゅっ]ページを 開[あ]けて ください。|Hãy mở trang mười.
+図書館[としょかん]|n|thư viện|đồ thư quán|図書館[としょかん]で 本[ほん]を 借[か]ります。|Tôi mượn sách ở thư viện.
+夏休[なつやす]み|n|kỳ nghỉ hè|hạ hưu|夏休[なつやす]みに 国[くに]へ 帰[かえ]ります。|Nghỉ hè tôi về nước.
+# jobs|Công việc|仕事
+仕事[しごと]|n+|công việc, làm việc|sĩ sự|父[ちち]の 仕事[しごと]は 忙[いそが]しいです。|Công việc của bố tôi bận rộn.
+会社[かいしゃ]|n|công ty|hội xã|会社[かいしゃ]まで 電車[でんしゃ]で 行[い]きます。|Tôi đi tàu điện đến công ty.
+会社員[かいしゃいん]|n|nhân viên công ty|hội xã viên|兄[あに]は 会社員[かいしゃいん]です。|Anh tôi là nhân viên công ty.
+医者[いしゃ]|n|bác sĩ|y giả|医者[いしゃ]に なりたいです。|Tôi muốn trở thành bác sĩ.
+警官[けいかん]|n|cảnh sát|cảnh quan|警官[けいかん]に 道[みち]を 聞[き]きました。|Tôi đã hỏi đường cảnh sát.
+お 巡[まわ]りさん|n|chú cảnh sát, cảnh sát khu vực|tuần|お 巡[まわ]りさんが 交番[こうばん]に います。|Chú cảnh sát ở trong đồn.
+外国人[がいこくじん]|n|người nước ngoài|ngoại quốc nhân|この 町[まち]は 外国人[がいこくじん]が 多[おお]いです。|Thị trấn này nhiều người nước ngoài.
+電話[でんわ]|n+|điện thoại, gọi điện|điện thoại|母[はは]に 電話[でんわ]を かけます。|Tôi gọi điện cho mẹ.
+手紙[てがみ]|n|lá thư|thủ chỉ|友達[ともだち]に 手紙[てがみ]を 書[か]きます。|Tôi viết thư cho bạn.
+葉書[はがき]|n|bưu thiếp|diệp thư|旅行[りょこう]の 葉書[はがき]を 出[だ]しました。|Tôi đã gửi bưu thiếp du lịch.
+切手[きって]|n|con tem|thiết thủ|封筒[ふうとう]に 切手[きって]を 貼[は]ります。|Tôi dán tem lên phong bì.
+封筒[ふうとう]|n|phong bì|phong đồng|封筒[ふうとう]を 三枚[さんまい] 買[か]いました。|Tôi đã mua ba chiếc phong bì.
+新聞[しんぶん]|n|báo|tân văn|父[ちち]は 毎朝[まいあさ] 新聞[しんぶん]を 読[よ]みます。|Bố tôi đọc báo mỗi sáng.
+パソコン|n|máy tính cá nhân||パソコンで 仕事[しごと]を します。|Tôi làm việc bằng máy tính.
+コピー|n+|bản sao, photo||これを コピーして ください。|Hãy photo cái này.
+# home|Nhà cửa|家
+家[いえ]|n|ngôi nhà|gia|私[わたし]の 家[いえ]は 駅[えき]から 近[ちか]いです。|Nhà tôi gần ga.
+うち|n|nhà (mình)||うちへ 帰[かえ]りましょう。|Về nhà thôi.
+アパート|n|căn hộ, nhà trọ||アパートに 一人[ひとり]で 住[す]んで います。|Tôi sống một mình ở căn hộ.
+部屋[へや]|n|căn phòng|bộ ốc|部屋[へや]が 三[みっ]つ あります。|Có ba căn phòng.
+台所[だいどころ]|n|nhà bếp|đài sở|母[はは]は 台所[だいどころ]に います。|Mẹ tôi ở trong bếp.
+お 風呂[ふろ]|n|bồn tắm, việc tắm bồn|phong lữ|お 風呂[ふろ]に 入[はい]りたいです。|Tôi muốn đi tắm.
+シャワー|n|vòi sen||朝[あさ]、シャワーを 浴[あ]びます。|Buổi sáng tôi tắm vòi sen.
+トイレ|n|nhà vệ sinh||すみません、トイレは どこですか。|Xin lỗi, nhà vệ sinh ở đâu?
+お 手洗[てあら]い|n|nhà vệ sinh (lịch sự)|thủ tẩy|お 手洗[てあら]いを 借[か]りても いいですか。|Tôi dùng nhờ nhà vệ sinh được không?
+玄関[げんかん]|n|lối vào nhà, sảnh cởi giày|huyền quan|玄関[げんかん]で 靴[くつ]を 脱[ぬ]ぎます。|Cởi giày ở lối vào nhà.
+庭[にわ]|n|sân vườn|đình|庭[にわ]に 花[はな]が 咲[さ]いて います。|Hoa đang nở trong vườn.
+窓[まど]|n|cửa sổ|song|窓[まど]を 開[あ]けて ください。|Hãy mở cửa sổ.
+ドア|n|cửa ra vào||ドアを 閉[し]めて ください。|Hãy đóng cửa lại.
+戸[と]|n|cửa (kéo)|hộ|戸[と]が 開[あ]いて います。|Cửa đang mở.
+門[もん]|n|cổng|môn|学校[がっこう]の 門[もん]の 前[まえ]で 待[ま]ちます。|Tôi đợi trước cổng trường.
+階段[かいだん]|n|cầu thang|giai đoạn|階段[かいだん]を 上[あ]がって ください。|Hãy đi lên cầu thang.
+廊下[ろうか]|n|hành lang|lang hạ|廊下[ろうか]を 走[はし]らないで ください。|Đừng chạy trong hành lang.
+エレベーター|n|thang máy||エレベーターで 五階[ごかい]へ 行[い]きます。|Tôi đi thang máy lên tầng năm.
+机[つくえ]|n|cái bàn (học, làm việc)|kỷ|机[つくえ]の 上[うえ]に 本[ほん]が あります。|Trên bàn có quyển sách.
+テーブル|n|cái bàn (ăn)||テーブルに 花[はな]を 置[お]きます。|Tôi đặt hoa lên bàn.
+椅子[いす]|n|cái ghế|ỷ tử|椅子[いす]に 座[すわ]って ください。|Hãy ngồi vào ghế.
+ベッド|n|cái giường||ベッドで 寝[ね]ます。|Tôi ngủ trên giường.
+本棚[ほんだな]|n|kệ sách|bản bằng|本棚[ほんだな]に 辞書[じしょ]が あります。|Trên kệ sách có từ điển.
+冷蔵庫[れいぞうこ]|n|tủ lạnh|lãnh tàng khố|冷蔵庫[れいぞうこ]に 牛乳[ぎゅうにゅう]が あります。|Trong tủ lạnh có sữa.
+テレビ|n|ti vi||夜[よる]、テレビを 見[み]ます。|Buổi tối tôi xem ti vi.
+電気[でんき]|n|điện, đèn điện|điện khí|電気[でんき]を 消[け]して ください。|Hãy tắt đèn.
+ストーブ|n|lò sưởi||寒[さむ]いから、ストーブを つけましょう。|Lạnh rồi, bật lò sưởi thôi.
+鍵[かぎ]|n|chìa khóa|kiện|鍵[かぎ]を なくしました。|Tôi làm mất chìa khóa rồi.
+せっけん|n|xà phòng||せっけんで 手[て]を 洗[あら]います。|Tôi rửa tay bằng xà phòng.
+掃除[そうじ]|n+|dọn dẹp|tảo trừ|毎週[まいしゅう] 部屋[へや]を 掃除[そうじ]します。|Tuần nào tôi cũng dọn phòng.
+洗濯[せんたく]|n+|giặt giũ|tẩy trạc|日曜日[にちようび]に 洗濯[せんたく]します。|Tôi giặt đồ vào chủ nhật.
+# things|Đồ dùng|物
+物[もの]|n|đồ vật, thứ|vật|好[す]きな 物[もの]を 買[か]います。|Tôi mua thứ mình thích.
+かばん|n|cặp, túi xách||かばんに 財布[さいふ]が あります。|Trong túi có ví.
+財布[さいふ]|n|cái ví|tài bố|財布[さいふ]を 忘[わす]れました。|Tôi quên ví rồi.
+お 金[かね]|n|tiền|kim|お 金[かね]が ありません。|Tôi không có tiền.
+時計[とけい]|n|đồng hồ|thời kế|この 時計[とけい]は 高[たか]いです。|Chiếc đồng hồ này đắt.
+眼鏡[めがね]|n|kính mắt|nhãn kính|父[ちち]は 眼鏡[めがね]を かけて います。|Bố tôi đeo kính.
+傘[かさ]|n|cái ô, dù|tán|雨[あめ]ですから、傘[かさ]を 持[も]って 行[い]きます。|Trời mưa nên tôi mang ô đi.
+箱[はこ]|n|cái hộp|tương|箱[はこ]の 中[なか]に 何[なに]が ありますか。|Trong hộp có gì vậy?
+荷物[にもつ]|n|hành lý|hà vật|荷物[にもつ]が 重[おも]いです。|Hành lý nặng.
+写真[しゃしん]|n|bức ảnh|tả chân|写真[しゃしん]を 撮[と]りましょう。|Chụp ảnh nào.
+カメラ|n|máy ảnh||新[あたら]しい カメラが 欲[ほ]しいです。|Tôi muốn có máy ảnh mới.
+カレンダー|n|lịch||カレンダーに 予定[よてい]を 書[か]きます。|Tôi viết lịch trình lên lịch.
+ラジオ|n|radio||祖父[そふ]は ラジオを 聞[き]きます。|Ông tôi nghe radio.
+雑誌[ざっし]|n|tạp chí|tạp chí|雑誌[ざっし]を 三冊[さんさつ] 買[か]いました。|Tôi đã mua ba quyển tạp chí.
+絵[え]|n|bức tranh|hội|妹[いもうと]は 絵[え]が 上手[じょうず]です。|Em gái tôi vẽ giỏi.
+地図[ちず]|n|bản đồ|địa đồ|地図[ちず]を 見[み]て 行[い]きます。|Tôi xem bản đồ để đi.
+切符[きっぷ]|n|vé|thiết phù|京都[きょうと]までの 切符[きっぷ]を 買[か]います。|Tôi mua vé đến Kyoto.
+花瓶[かびん]|n|lọ hoa|hoa bình|花瓶[かびん]に 花[はな]を 入[い]れます。|Tôi cắm hoa vào lọ.
+ボタン|n|nút bấm, cúc áo||この ボタンを 押[お]して ください。|Hãy bấm nút này.
+たばこ|n|thuốc lá||ここで たばこを 吸[す]わないで ください。|Xin đừng hút thuốc ở đây.
+# food|Đồ ăn|食べ物
+食[た]べ 物[もの]|n|đồ ăn|thực vật|好[す]きな 食[た]べ 物[もの]は 何[なん]ですか。|Món ăn yêu thích của bạn là gì?
+ご 飯[はん]|n|cơm; bữa ăn|phạn|ご 飯[はん]を 食[た]べましたか。|Bạn ăn cơm chưa?
+朝[あさ]ご 飯[はん]|n|bữa sáng|triêu phạn|朝[あさ]ご 飯[はん]を 作[つく]ります。|Tôi làm bữa sáng.
+昼[ひる]ご 飯[はん]|n|bữa trưa|trú phạn|昼[ひる]ご 飯[はん]は ラーメンでした。|Bữa trưa là mì ramen.
+晩[ばん]ご 飯[はん]|n|bữa tối|vãn phạn|晩[ばん]ご 飯[はん]は 七時[しちじ]です。|Bữa tối lúc bảy giờ.
+夕飯[ゆうはん]|n|bữa tối|tịch phạn|家族[かぞく]と 夕飯[ゆうはん]を 食[た]べます。|Tôi ăn tối với gia đình.
+お 弁当[べんとう]|n|cơm hộp|biện đương|母[はは]が お 弁当[べんとう]を 作[つく]りました。|Mẹ đã làm cơm hộp.
+パン|n|bánh mì||パンと 卵[たまご]を 食[た]べます。|Tôi ăn bánh mì và trứng.
+肉[にく]|n|thịt|nhục|肉[にく]は あまり 食[た]べません。|Tôi không ăn thịt mấy.
+牛肉[ぎゅうにく]|n|thịt bò|ngưu nhục|牛肉[ぎゅうにく]は 高[たか]いです。|Thịt bò đắt.
+豚肉[ぶたにく]|n|thịt lợn|đồn nhục|豚肉[ぶたにく]を 五百[ごひゃく]グラム 買[か]います。|Tôi mua năm trăm gam thịt lợn.
+鶏肉[とりにく]|n|thịt gà|kê nhục|鶏肉[とりにく]で カレーを 作[つく]ります。|Tôi nấu cà ri bằng thịt gà.
+魚[さかな]|n|cá|ngư|日本人[にほんじん]は 魚[さかな]を よく 食[た]べます。|Người Nhật hay ăn cá.
+野菜[やさい]|n|rau|dã thái|野菜[やさい]を たくさん 食[た]べて ください。|Hãy ăn nhiều rau.
+果物[くだもの]|n|trái cây|quả vật|果物[くだもの]は 体[からだ]に いいです。|Trái cây tốt cho cơ thể.
+りんご|n|quả táo||りんごは 赤[あか]いです。|Quả táo màu đỏ.
+卵[たまご]|n|trứng|noãn|卵[たまご]を 二[ふた]つ 使[つか]います。|Tôi dùng hai quả trứng.
+カレー|n|cà ri||カレーは 辛[から]いです。|Cà ri cay.
+お 菓子[かし]|n|bánh kẹo|quả tử|子供[こども]は お 菓子[かし]が 好[す]きです。|Trẻ con thích bánh kẹo.
+あめ|n|kẹo||あめを 一[ひと]つ どうぞ。|Mời bạn một viên kẹo.
+砂糖[さとう]|n|đường|sa đường|コーヒーに 砂糖[さとう]を 入[い]れますか。|Bạn có cho đường vào cà phê không?
+塩[しお]|n|muối|diêm|塩[しお]を 少[すこ]し 入[い]れて ください。|Hãy cho một ít muối.
+醤油[しょうゆ]|n|xì dầu, nước tương|tương du|魚[さかな]に 醤油[しょうゆ]を かけます。|Tôi chan xì dầu lên cá.
+バター|n|bơ||パンに バターを 塗[ぬ]ります。|Tôi phết bơ lên bánh mì.
+料理[りょうり]|n+|món ăn, nấu ăn|liệu lý|日本[にほん]の 料理[りょうり]は おいしいです。|Món Nhật ngon.
+# drink|Đồ uống và bàn ăn|飲み物
+飲[の]み 物[もの]|n|đồ uống|ẩm vật|飲[の]み 物[もの]は 何[なに]が いいですか。|Bạn muốn uống gì?
+水[みず]|n|nước|thủy|水[みず]を 一杯[いっぱい] ください。|Cho tôi một cốc nước.
+お 茶[ちゃ]|n|trà|trà|お 茶[ちゃ]を どうぞ。|Mời bạn dùng trà.
+紅茶[こうちゃ]|n|hồng trà|hồng trà|紅茶[こうちゃ]が 好[す]きです。|Tôi thích hồng trà.
+コーヒー|n|cà phê||毎朝[まいあさ] コーヒーを 飲[の]みます。|Tôi uống cà phê mỗi sáng.
+牛乳[ぎゅうにゅう]|n|sữa bò|ngưu nhũ|冷[つめ]たい 牛乳[ぎゅうにゅう]を 飲[の]みます。|Tôi uống sữa lạnh.
+お 酒[さけ]|n|rượu|tửu|父[ちち]は お 酒[さけ]を 飲[の]みません。|Bố tôi không uống rượu.
+お 皿[さら]|n|cái đĩa|mãnh|お 皿[さら]を 洗[あら]います。|Tôi rửa đĩa.
+茶碗[ちゃわん]|n|bát ăn cơm|trà oản|茶碗[ちゃわん]に ご 飯[はん]を 入[い]れます。|Tôi xới cơm vào bát.
+コップ|n|cốc, ly||コップに 水[みず]を 入[い]れます。|Tôi rót nước vào cốc.
+箸[はし]|n|đũa|trợ|箸[はし]で 食[た]べます。|Tôi ăn bằng đũa.
+スプーン|n|thìa, muỗng||スプーンで カレーを 食[た]べます。|Tôi ăn cà ri bằng thìa.
+フォーク|n|cái nĩa||フォークは ありますか。|Có nĩa không?
+ナイフ|n|con dao||ナイフで 肉[にく]を 切[き]ります。|Tôi cắt thịt bằng dao.
+レストラン|n|nhà hàng||駅[えき]の 前[まえ]に レストランが あります。|Trước ga có nhà hàng.
+食堂[しょくどう]|n|nhà ăn, quán ăn|thực đường|大学[だいがく]の 食堂[しょくどう]は 安[やす]いです。|Nhà ăn đại học rẻ.
+喫茶店[きっさてん]|n|quán cà phê|khiết trà điếm|喫茶店[きっさてん]で 友達[ともだち]と 話[はな]しました。|Tôi nói chuyện với bạn ở quán cà phê.
+# clothes|Quần áo|服
+服[ふく]|n|quần áo|phục|新[あたら]しい 服[ふく]を 買[か]いました。|Tôi đã mua quần áo mới.
+洋服[ようふく]|n|quần áo (kiểu Tây)|dương phục|姉[あね]は 洋服[ようふく]が 好[す]きです。|Chị tôi thích quần áo.
+シャツ|n|áo sơ mi||白[しろ]い シャツを 着[き]ます。|Tôi mặc áo sơ mi trắng.
+上着[うわぎ]|n|áo khoác ngoài|thượng trước|暑[あつ]いですから、上着[うわぎ]を 脱[ぬ]ぎます。|Nóng nên tôi cởi áo khoác.
+コート|n|áo khoác dài||冬[ふゆ]は コートを 着[き]ます。|Mùa đông tôi mặc áo khoác.
+セーター|n|áo len||母[はは]に セーターを もらいました。|Tôi được mẹ cho áo len.
+ズボン|n|quần dài||黒[くろ]い ズボンを はきます。|Tôi mặc quần đen.
+スカート|n|váy||赤[あか]い スカートは かわいいです。|Chiếc váy đỏ dễ thương.
+靴[くつ]|n|giày|ngoa|この 靴[くつ]は 小[ちい]さいです。|Đôi giày này nhỏ.
+靴下[くつした]|n|tất, vớ|ngoa hạ|靴下[くつした]を はいて ください。|Hãy đi tất vào.
+帽子[ぼうし]|n|mũ, nón|mạo tử|外[そと]は 暑[あつ]いから、帽子[ぼうし]を かぶります。|Ngoài trời nóng nên tôi đội mũ.
+ネクタイ|n|cà vạt||父[ちち]に ネクタイを あげました。|Tôi đã tặng bố cà vạt.
+ハンカチ|n|khăn tay||ハンカチを 持[も]って いますか。|Bạn có mang khăn tay không?
+ポケット|n|túi (quần áo)||ポケットに 鍵[かぎ]が あります。|Trong túi có chìa khóa.
+ワイシャツ|n|áo sơ mi trắng (mặc với com lê)||白[しろ]い ワイシャツを 着[き]ます。|Tôi mặc áo sơ mi trắng.
