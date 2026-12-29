@@ -441,3 +441,13 @@
 @keyframes gate-show { 0% { opacity: 0; } 45%, 100% { opacity: 1; } }
 @keyframes gate-slam { from { transform: scale(2.6); opacity: 0; } 60% { transform: scale(0.92); opacity: 1; } }
 @keyframes gate-lamp { 0% { background: #94a3bd; box-shadow: none; } 99%, 100% { background: #6fe09a; box-shadow: 0 0 14px #6fe09a; } }
+
+/* Mời cà phê */
+.coffee-btn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.5rem 1rem; font-weight: 800; color: #3b2a12; background: #ffd98a; border: 2px solid #fffaf0; border-radius: 999px; cursor: pointer; transition: transform 0.15s; }
+.coffee-btn:hover { transform: translateY(-2px); }
+.coffee-dialog { position: fixed; inset: 0; margin: auto; width: min(22rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); overflow: auto; padding: 1.25rem; text-align: center; color: #22304f; background: #fbf4e2; border: 3px solid #c9a24a; border-radius: 1rem; }
+.coffee-dialog::backdrop { background: #0a1030b3; }
+.coffee-title { font-size: 1.25rem; font-weight: 800; }
+.coffee-sub { margin: 0.25rem 0 0.75rem; font-size: 0.9rem; }
+.coffee-img { display: block; width: 100%; height: auto; border-radius: 0.75rem; background: #fff; }
+.coffee-x { position: absolute; top: 0.5rem; right: 0.5rem; padding: 0.25rem; border-radius: 999px; cursor: pointer; }

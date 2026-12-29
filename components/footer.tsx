@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { LINES } from "@/lib/stations";
+import { CoffeeButton } from "./coffee";
 import { Neko } from "./mascot";
 import { Train } from "./ride";
 
@@ -40,6 +41,7 @@ export function Footer() {
         <div className="mx-auto max-w-5xl px-4 sm:px-6">
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 border-t-2 border-dashed border-[#ffffff33] py-5">
             <p className="flex items-center gap-3"><span lang="ja" aria-hidden="true" className="maker">作</span><span>Thiết kế và phát triển bởi <b className="block text-lg leading-tight font-extrabold text-[#ffd98a] sm:inline">{AUTHOR}</b></span></p>
+            <CoffeeButton />
             <p className="text-sm">© {new Date().getFullYear()} {AUTHOR}. <Link href="/licenses" className="underline underline-offset-4 hover:text-white">Giấy phép</Link></p>
           </div>
         </div>
